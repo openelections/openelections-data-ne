@@ -1,6 +1,5 @@
 county,precinct,office,district,party,candidate,votes
 Merrick,Countywide,President,3,LIB,Gary Johnson and James P. Gray,0
-Merrick,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Merrick,SILVER CREEK,President,3,LIB,Gary Johnson and James P. Gray,8
 Merrick,CLARKSVILLE EAST,President,3,LIB,Gary Johnson and James P. Gray,0
 Merrick,CLARKSVILLE WEST,President,3,LIB,Gary Johnson and James P. Gray,0
@@ -20,7 +19,6 @@ Merrick,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,9
 Merrick,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Merrick,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Merrick,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Merrick,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Merrick,SILVER CREEK,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",63
 Merrick,CLARKSVILLE EAST,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",31
 Merrick,CLARKSVILLE WEST,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",25
@@ -40,7 +38,6 @@ Merrick,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",177
 Merrick,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Merrick,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Merrick,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Merrick,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Merrick,SILVER CREEK,President,3,ZZZ,Randall A. Terry and Marjorie Smith,6
 Merrick,CLARKSVILLE EAST,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Merrick,CLARKSVILLE WEST,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -60,7 +57,6 @@ Merrick,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Merrick,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Merrick,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Merrick,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
-Merrick,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Merrick,SILVER CREEK,President,3,REP,Mitt Romney and Paul Ryan,169
 Merrick,CLARKSVILLE EAST,President,3,REP,Mitt Romney and Paul Ryan,91
 Merrick,CLARKSVILLE WEST,President,3,REP,Mitt Romney and Paul Ryan,87
@@ -80,7 +76,6 @@ Merrick,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,319
 Merrick,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Merrick,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Merrick,Countywide,Senator,3,REP,Deb Fischer,0
-Merrick,EV/AB,Senator,3,REP,Deb Fischer,0
 Merrick,SILVER CREEK,Senator,3,REP,Deb Fischer,159
 Merrick,CLARKSVILLE EAST,Senator,3,REP,Deb Fischer,93
 Merrick,CLARKSVILLE WEST,Senator,3,REP,Deb Fischer,77
@@ -100,7 +95,6 @@ Merrick,EV/AB,Senator,3,REP,Deb Fischer,330
 Merrick,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Merrick,Provisional,Senator,3,REP,Deb Fischer,0
 Merrick,Countywide,Senator,3,DEM,Bob Kerrey,0
-Merrick,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Merrick,SILVER CREEK,Senator,3,DEM,Bob Kerrey,85
 Merrick,CLARKSVILLE EAST,Senator,3,DEM,Bob Kerrey,33
 Merrick,CLARKSVILLE WEST,Senator,3,DEM,Bob Kerrey,35
@@ -120,7 +114,6 @@ Merrick,EV/AB,Senator,3,DEM,Bob Kerrey,190
 Merrick,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Merrick,Provisional,Senator,3,DEM,Bob Kerrey,0
 Merrick,Countywide,Representative,3,REP,Adrian Smith,0
-Merrick,EV/AB,Representative,3,REP,Adrian Smith,0
 Merrick,SILVER CREEK,Representative,3,REP,Adrian Smith,180
 Merrick,CLARKSVILLE EAST,Representative,3,REP,Adrian Smith,86
 Merrick,CLARKSVILLE WEST,Representative,3,REP,Adrian Smith,92
@@ -140,7 +133,6 @@ Merrick,EV/AB,Representative,3,REP,Adrian Smith,337
 Merrick,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Merrick,Provisional,Representative,3,REP,Adrian Smith,0
 Merrick,Countywide,Representative,3,DEM,Mark Sullivan,0
-Merrick,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Merrick,SILVER CREEK,Representative,3,DEM,Mark Sullivan,59
 Merrick,CLARKSVILLE EAST,Representative,3,DEM,Mark Sullivan,31
 Merrick,CLARKSVILLE WEST,Representative,3,DEM,Mark Sullivan,21

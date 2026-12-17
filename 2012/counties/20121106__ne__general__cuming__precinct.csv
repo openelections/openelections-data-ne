@@ -8,7 +8,6 @@ Cuming,SW401,President,1,LIB,Gary Johnson and James P. Gray,1
 Cuming,WP201,President,1,LIB,Gary Johnson and James P. Gray,4
 Cuming,BGW01,President,1,LIB,Gary Johnson and James P. Gray,7
 Cuming,WP1&301,President,1,LIB,Gary Johnson and James P. Gray,9
-Cuming,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Cuming,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Cuming,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Cuming,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -20,7 +19,6 @@ Cuming,SW401,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",48
 Cuming,WP201,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",109
 Cuming,BGW01,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",184
 Cuming,WP1&301,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",179
-Cuming,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cuming,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cuming,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cuming,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -32,7 +30,6 @@ Cuming,SW401,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Cuming,WP201,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Cuming,BGW01,President,1,ZZZ,Randall A. Terry and Marjorie Smith,3
 Cuming,WP1&301,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
-Cuming,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cuming,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cuming,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cuming,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -44,7 +41,6 @@ Cuming,SW401,President,1,REP,Mitt Romney and Paul Ryan,263
 Cuming,WP201,President,1,REP,Mitt Romney and Paul Ryan,334
 Cuming,BGW01,President,1,REP,Mitt Romney and Paul Ryan,442
 Cuming,WP1&301,President,1,REP,Mitt Romney and Paul Ryan,461
-Cuming,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Cuming,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,1
 Cuming,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Cuming,Countywide,Senator,1,REP,Deb Fischer,0
@@ -56,7 +52,6 @@ Cuming,SW401,Senator,1,REP,Deb Fischer,261
 Cuming,WP201,Senator,1,REP,Deb Fischer,316
 Cuming,BGW01,Senator,1,REP,Deb Fischer,459
 Cuming,WP1&301,Senator,1,REP,Deb Fischer,470
-Cuming,EV/AB,Senator,1,REP,Deb Fischer,0
 Cuming,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Cuming,Provisional,Senator,1,REP,Deb Fischer,0
 Cuming,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -68,7 +63,6 @@ Cuming,SW401,Senator,1,DEM,Bob Kerrey,58
 Cuming,WP201,Senator,1,DEM,Bob Kerrey,130
 Cuming,BGW01,Senator,1,DEM,Bob Kerrey,185
 Cuming,WP1&301,Senator,1,DEM,Bob Kerrey,187
-Cuming,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Cuming,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Cuming,Provisional,Senator,1,DEM,Bob Kerrey,0
 Cuming,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -80,7 +74,6 @@ Cuming,SW401,Representative,1,REP,Jeff Fortenberry,279
 Cuming,WP201,Representative,1,REP,Jeff Fortenberry,364
 Cuming,BGW01,Representative,1,REP,Jeff Fortenberry,519
 Cuming,WP1&301,Representative,1,REP,Jeff Fortenberry,536
-Cuming,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Cuming,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Cuming,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Cuming,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -92,6 +85,5 @@ Cuming,SW401,Representative,1,DEM,Korey L. Reiman,33
 Cuming,WP201,Representative,1,DEM,Korey L. Reiman,71
 Cuming,BGW01,Representative,1,DEM,Korey L. Reiman,108
 Cuming,WP1&301,Representative,1,DEM,Korey L. Reiman,88
-Cuming,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Cuming,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Cuming,Provisional,Representative,1,DEM,Korey L. Reiman,0

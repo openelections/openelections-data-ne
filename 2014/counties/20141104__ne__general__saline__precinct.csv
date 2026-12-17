@@ -13,7 +13,6 @@ Saline,Wilber 2,U.S. Senate,3,DEM,Dave Domina,80
 Saline,Olive,U.S. Senate,3,DEM,Dave Domina,38
 Saline,South Fork,U.S. Senate,3,DEM,Dave Domina,45
 Saline,DeWitt,U.S. Senate,3,DEM,Dave Domina,84
-Saline,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Saline,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Saline,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Saline,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,19
@@ -29,7 +28,6 @@ Saline,Wilber 2,U.S. Senate,3,,Jim Jenkins,7
 Saline,Olive,U.S. Senate,3,,Jim Jenkins,1
 Saline,South Fork,U.S. Senate,3,,Jim Jenkins,4
 Saline,DeWitt,U.S. Senate,3,,Jim Jenkins,6
-Saline,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Saline,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Saline,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Saline,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,213
@@ -45,7 +43,6 @@ Saline,Wilber 2,U.S. Senate,3,REP,Ben Sasse,159
 Saline,Olive,U.S. Senate,3,REP,Ben Sasse,75
 Saline,South Fork,U.S. Senate,3,REP,Ben Sasse,122
 Saline,DeWitt,U.S. Senate,3,REP,Ben Sasse,162
-Saline,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Saline,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Saline,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Saline,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,4
@@ -61,7 +58,6 @@ Saline,Wilber 2,U.S. Senate,3,,Todd F. Watson,5
 Saline,Olive,U.S. Senate,3,,Todd F. Watson,3
 Saline,South Fork,U.S. Senate,3,,Todd F. Watson,2
 Saline,DeWitt,U.S. Senate,3,,Todd F. Watson,2
-Saline,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Saline,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Saline,Countywide,Representative,3,REP,Adrian Smith,0
 Saline,Absentee/Early Vote,Representative,3,REP,Adrian Smith,217
@@ -77,7 +73,6 @@ Saline,Wilber 2,Representative,3,REP,Adrian Smith,156
 Saline,Olive,Representative,3,REP,Adrian Smith,75
 Saline,South Fork,Representative,3,REP,Adrian Smith,104
 Saline,DeWitt,Representative,3,REP,Adrian Smith,153
-Saline,Absentee/Early Vote,Representative,3,REP,Adrian Smith,0
 Saline,Provisional,Representative,3,REP,Adrian Smith,0
 Saline,Countywide,Representative,3,DEM,Mark Sullivan,0
 Saline,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,233
@@ -93,7 +88,6 @@ Saline,Wilber 2,Representative,3,DEM,Mark Sullivan,92
 Saline,Olive,Representative,3,DEM,Mark Sullivan,41
 Saline,South Fork,Representative,3,DEM,Mark Sullivan,61
 Saline,DeWitt,Representative,3,DEM,Mark Sullivan,92
-Saline,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,0
 Saline,Provisional,Representative,3,DEM,Mark Sullivan,0
 Saline,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Saline,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,298
@@ -109,7 +103,6 @@ Saline,Wilber 2,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,125
 Saline,Olive,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,61
 Saline,South Fork,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,80
 Saline,DeWitt,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,127
-Saline,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Saline,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Saline,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Saline,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,150
@@ -125,7 +118,6 @@ Saline,Wilber 2,Governor,3,REP,Pete Ricketts and Mike Foley,112
 Saline,Olive,Governor,3,REP,Pete Ricketts and Mike Foley,55
 Saline,South Fork,Governor,3,REP,Pete Ricketts and Mike Foley,83
 Saline,DeWitt,Governor,3,REP,Pete Ricketts and Mike Foley,113
-Saline,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Saline,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Saline,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Saline,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,8
@@ -141,7 +133,6 @@ Saline,Wilber 2,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,17
 Saline,Olive,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Saline,South Fork,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,10
 Saline,DeWitt,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,16
-Saline,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Saline,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Saline,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Saline,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,114
@@ -157,7 +148,6 @@ Saline,Wilber 2,Secretary of State,3,LIB,Ben Backus,56
 Saline,Olive,Secretary of State,3,LIB,Ben Backus,24
 Saline,South Fork,Secretary of State,3,LIB,Ben Backus,43
 Saline,DeWitt,Secretary of State,3,LIB,Ben Backus,60
-Saline,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Saline,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Saline,Countywide,Secretary of State,3,REP,John A. Gale,0
 Saline,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,277
@@ -173,7 +163,6 @@ Saline,Wilber 2,Secretary of State,3,REP,John A. Gale,167
 Saline,Olive,Secretary of State,3,REP,John A. Gale,80
 Saline,South Fork,Secretary of State,3,REP,John A. Gale,105
 Saline,DeWitt,Secretary of State,3,REP,John A. Gale,173
-Saline,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Saline,Provisional,Secretary of State,3,REP,John A. Gale,0
 Saline,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Saline,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,17
@@ -189,7 +178,6 @@ Saline,Wilber 2,State Treasurer,3,LIB,Michael Knebel,21
 Saline,Olive,State Treasurer,3,LIB,Michael Knebel,3
 Saline,South Fork,State Treasurer,3,LIB,Michael Knebel,7
 Saline,DeWitt,State Treasurer,3,LIB,Michael Knebel,16
-Saline,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Saline,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Saline,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Saline,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,182
@@ -205,7 +193,6 @@ Saline,Wilber 2,State Treasurer,3,DEM,Michael J. O'Hara,52
 Saline,Olive,State Treasurer,3,DEM,Michael J. O'Hara,28
 Saline,South Fork,State Treasurer,3,DEM,Michael J. O'Hara,37
 Saline,DeWitt,State Treasurer,3,DEM,Michael J. O'Hara,66
-Saline,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Saline,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Saline,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Saline,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,246
@@ -221,7 +208,6 @@ Saline,Wilber 2,State Treasurer,3,REP,Don Stenberg,171
 Saline,Olive,State Treasurer,3,REP,Don Stenberg,83
 Saline,South Fork,State Treasurer,3,REP,Don Stenberg,118
 Saline,DeWitt,State Treasurer,3,REP,Don Stenberg,165
-Saline,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Saline,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Saline,Countywide,Attorney General,3,REP,Doug Peterson,0
 Saline,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,194
@@ -237,7 +223,6 @@ Saline,Wilber 2,Attorney General,3,REP,Doug Peterson,152
 Saline,Olive,Attorney General,3,REP,Doug Peterson,73
 Saline,South Fork,Attorney General,3,REP,Doug Peterson,94
 Saline,DeWitt,Attorney General,3,REP,Doug Peterson,154
-Saline,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Saline,Provisional,Attorney General,3,REP,Doug Peterson,0
 Saline,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Saline,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,236
@@ -253,7 +238,6 @@ Saline,Wilber 2,Attorney General,3,DEM,Janet Stewart,83
 Saline,Olive,Attorney General,3,DEM,Janet Stewart,42
 Saline,South Fork,Attorney General,3,DEM,Janet Stewart,60
 Saline,DeWitt,Attorney General,3,DEM,Janet Stewart,89
-Saline,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Saline,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Saline,Countywide,Auditor,3,REP,Charlie Janssen,0
 Saline,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,161
@@ -269,7 +253,6 @@ Saline,Wilber 2,Auditor,3,REP,Charlie Janssen,116
 Saline,Olive,Auditor,3,REP,Charlie Janssen,53
 Saline,South Fork,Auditor,3,REP,Charlie Janssen,83
 Saline,DeWitt,Auditor,3,REP,Charlie Janssen,108
-Saline,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Saline,Provisional,Auditor,3,REP,Charlie Janssen,0
 Saline,Countywide,Auditor,3,DEM,Amanda McGill,0
 Saline,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,263
@@ -285,7 +268,6 @@ Saline,Wilber 2,Auditor,3,DEM,Amanda McGill,110
 Saline,Olive,Auditor,3,DEM,Amanda McGill,52
 Saline,South Fork,Auditor,3,DEM,Amanda McGill,69
 Saline,DeWitt,Auditor,3,DEM,Amanda McGill,126
-Saline,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Saline,Provisional,Auditor,3,DEM,Amanda McGill,0
 Saline,Countywide,Legislature,LD0032,NON,Laura Ebke,0
 Saline,Absentee/Early Vote,Legislature,LD0032,NON,Laura Ebke,165
@@ -301,7 +283,6 @@ Saline,Wilber 2,Legislature,LD0032,NON,Laura Ebke,105
 Saline,Olive,Legislature,LD0032,NON,Laura Ebke,53
 Saline,South Fork,Legislature,LD0032,NON,Laura Ebke,75
 Saline,DeWitt,Legislature,LD0032,NON,Laura Ebke,107
-Saline,Absentee/Early Vote,Legislature,LD0032,NON,Laura Ebke,0
 Saline,Provisional,Legislature,LD0032,NON,Laura Ebke,0
 Saline,Countywide,Legislature,LD0032,NON,Phil Hardenburger,0
 Saline,Absentee/Early Vote,Legislature,LD0032,NON,Phil Hardenburger,277
@@ -317,5 +298,4 @@ Saline,Wilber 2,Legislature,LD0032,NON,Phil Hardenburger,138
 Saline,Olive,Legislature,LD0032,NON,Phil Hardenburger,65
 Saline,South Fork,Legislature,LD0032,NON,Phil Hardenburger,96
 Saline,DeWitt,Legislature,LD0032,NON,Phil Hardenburger,143
-Saline,Absentee/Early Vote,Legislature,LD0032,NON,Phil Hardenburger,0
 Saline,Provisional,Legislature,LD0032,NON,Phil Hardenburger,0

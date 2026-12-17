@@ -14,7 +14,6 @@ Antelope,Elgin Precinct,U.S. Senate,3,DEM,Dave Domina,16
 Antelope,Royal Precinct,U.S. Senate,3,DEM,Dave Domina,16
 Antelope,Clearwater Precinct,U.S. Senate,3,DEM,Dave Domina,71
 Antelope,Orchard Precinct,U.S. Senate,3,DEM,Dave Domina,31
-Antelope,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Antelope,Provisional,U.S. Senate,3,DEM,Dave Domina,2
 Antelope,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Antelope,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,6
@@ -31,7 +30,6 @@ Antelope,Elgin Precinct,U.S. Senate,3,,Jim Jenkins,5
 Antelope,Royal Precinct,U.S. Senate,3,,Jim Jenkins,2
 Antelope,Clearwater Precinct,U.S. Senate,3,,Jim Jenkins,3
 Antelope,Orchard Precinct,U.S. Senate,3,,Jim Jenkins,4
-Antelope,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Antelope,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Antelope,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Antelope,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,242
@@ -48,7 +46,6 @@ Antelope,Elgin Precinct,U.S. Senate,3,REP,Ben Sasse,107
 Antelope,Royal Precinct,U.S. Senate,3,REP,Ben Sasse,69
 Antelope,Clearwater Precinct,U.S. Senate,3,REP,Ben Sasse,184
 Antelope,Orchard Precinct,U.S. Senate,3,REP,Ben Sasse,148
-Antelope,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Antelope,Provisional,U.S. Senate,3,REP,Ben Sasse,11
 Antelope,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Antelope,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,1
@@ -65,7 +62,6 @@ Antelope,Elgin Precinct,U.S. Senate,3,,Todd F. Watson,0
 Antelope,Royal Precinct,U.S. Senate,3,,Todd F. Watson,1
 Antelope,Clearwater Precinct,U.S. Senate,3,,Todd F. Watson,0
 Antelope,Orchard Precinct,U.S. Senate,3,,Todd F. Watson,0
-Antelope,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Antelope,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Antelope,Countywide,U.S. House,3,REP,Adrian Smith,0
 Antelope,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,251
@@ -82,7 +78,6 @@ Antelope,Elgin Precinct,U.S. House,3,REP,Adrian Smith,109
 Antelope,Royal Precinct,U.S. House,3,REP,Adrian Smith,73
 Antelope,Clearwater Precinct,U.S. House,3,REP,Adrian Smith,224
 Antelope,Orchard Precinct,U.S. House,3,REP,Adrian Smith,148
-Antelope,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Antelope,Provisional,U.S. House,3,REP,Adrian Smith,8
 Antelope,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Antelope,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,75
@@ -99,7 +94,6 @@ Antelope,Elgin Precinct,U.S. House,3,DEM,Mark Sullivan,15
 Antelope,Royal Precinct,U.S. House,3,DEM,Mark Sullivan,13
 Antelope,Clearwater Precinct,U.S. House,3,DEM,Mark Sullivan,25
 Antelope,Orchard Precinct,U.S. House,3,DEM,Mark Sullivan,30
-Antelope,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Antelope,Provisional,U.S. House,3,DEM,Mark Sullivan,4
 Antelope,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Antelope,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,109
@@ -116,7 +110,6 @@ Antelope,Elgin Precinct,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,36
 Antelope,Royal Precinct,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,23
 Antelope,Clearwater Precinct,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,78
 Antelope,Orchard Precinct,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,57
-Antelope,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Antelope,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,1
 Antelope,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Antelope,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,203
@@ -133,7 +126,6 @@ Antelope,Elgin Precinct,Governor,3,REP,Pete Ricketts and Mike Foley,90
 Antelope,Royal Precinct,Governor,3,REP,Pete Ricketts and Mike Foley,58
 Antelope,Clearwater Precinct,Governor,3,REP,Pete Ricketts and Mike Foley,169
 Antelope,Orchard Precinct,Governor,3,REP,Pete Ricketts and Mike Foley,116
-Antelope,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Antelope,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,10
 Antelope,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Antelope,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,15
@@ -150,7 +142,6 @@ Antelope,Elgin Precinct,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,1
 Antelope,Royal Precinct,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Antelope,Clearwater Precinct,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,11
 Antelope,Orchard Precinct,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,6
-Antelope,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Antelope,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,1
 Antelope,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Antelope,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,50
@@ -167,7 +158,6 @@ Antelope,Elgin Precinct,Secretary of State,3,LIB,Ben Backus,10
 Antelope,Royal Precinct,Secretary of State,3,LIB,Ben Backus,10
 Antelope,Clearwater Precinct,Secretary of State,3,LIB,Ben Backus,21
 Antelope,Orchard Precinct,Secretary of State,3,LIB,Ben Backus,29
-Antelope,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Antelope,Provisional,Secretary of State,3,LIB,Ben Backus,2
 Antelope,Countywide,Secretary of State,3,REP,John A. Gale,0
 Antelope,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,232
@@ -184,7 +174,6 @@ Antelope,Elgin Precinct,Secretary of State,3,REP,John A. Gale,100
 Antelope,Royal Precinct,Secretary of State,3,REP,John A. Gale,66
 Antelope,Clearwater Precinct,Secretary of State,3,REP,John A. Gale,211
 Antelope,Orchard Precinct,Secretary of State,3,REP,John A. Gale,146
-Antelope,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Antelope,Provisional,Secretary of State,3,REP,John A. Gale,11
 Antelope,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Antelope,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,18
@@ -201,7 +190,6 @@ Antelope,Elgin Precinct,State Treasurer,3,LIB,Michael Knebel,2
 Antelope,Royal Precinct,State Treasurer,3,LIB,Michael Knebel,7
 Antelope,Clearwater Precinct,State Treasurer,3,LIB,Michael Knebel,6
 Antelope,Orchard Precinct,State Treasurer,3,LIB,Michael Knebel,10
-Antelope,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Antelope,Provisional,State Treasurer,3,LIB,Michael Knebel,1
 Antelope,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Antelope,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,44
@@ -218,7 +206,6 @@ Antelope,Elgin Precinct,State Treasurer,3,DEM,Michael J. O'Hara,9
 Antelope,Royal Precinct,State Treasurer,3,DEM,Michael J. O'Hara,6
 Antelope,Clearwater Precinct,State Treasurer,3,DEM,Michael J. O'Hara,21
 Antelope,Orchard Precinct,State Treasurer,3,DEM,Michael J. O'Hara,20
-Antelope,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Antelope,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Antelope,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Antelope,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,248
@@ -235,7 +222,6 @@ Antelope,Elgin Precinct,State Treasurer,3,REP,Don Stenberg,111
 Antelope,Royal Precinct,State Treasurer,3,REP,Don Stenberg,68
 Antelope,Clearwater Precinct,State Treasurer,3,REP,Don Stenberg,223
 Antelope,Orchard Precinct,State Treasurer,3,REP,Don Stenberg,148
-Antelope,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Antelope,Provisional,State Treasurer,3,REP,Don Stenberg,12
 Antelope,Countywide,Attorney General,3,REP,Doug Peterson,0
 Antelope,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,219
@@ -252,7 +238,6 @@ Antelope,Elgin Precinct,Attorney General,3,REP,Doug Peterson,91
 Antelope,Royal Precinct,Attorney General,3,REP,Doug Peterson,69
 Antelope,Clearwater Precinct,Attorney General,3,REP,Doug Peterson,193
 Antelope,Orchard Precinct,Attorney General,3,REP,Doug Peterson,149
-Antelope,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Antelope,Provisional,Attorney General,3,REP,Doug Peterson,10
 Antelope,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Antelope,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,71
@@ -269,7 +254,6 @@ Antelope,Elgin Precinct,Attorney General,3,DEM,Janet Stewart,22
 Antelope,Royal Precinct,Attorney General,3,DEM,Janet Stewart,11
 Antelope,Clearwater Precinct,Attorney General,3,DEM,Janet Stewart,40
 Antelope,Orchard Precinct,Attorney General,3,DEM,Janet Stewart,26
-Antelope,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Antelope,Provisional,Attorney General,3,DEM,Janet Stewart,3
 Antelope,Countywide,Auditor,3,REP,Charlie Janssen,0
 Antelope,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,192
@@ -286,7 +270,6 @@ Antelope,Elgin Precinct,Auditor,3,REP,Charlie Janssen,78
 Antelope,Royal Precinct,Auditor,3,REP,Charlie Janssen,54
 Antelope,Clearwater Precinct,Auditor,3,REP,Charlie Janssen,164
 Antelope,Orchard Precinct,Auditor,3,REP,Charlie Janssen,134
-Antelope,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Antelope,Provisional,Auditor,3,REP,Charlie Janssen,9
 Antelope,Countywide,Auditor,3,DEM,Amanda McGill,0
 Antelope,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,84
@@ -303,5 +286,4 @@ Antelope,Elgin Precinct,Auditor,3,DEM,Amanda McGill,25
 Antelope,Royal Precinct,Auditor,3,DEM,Amanda McGill,21
 Antelope,Clearwater Precinct,Auditor,3,DEM,Amanda McGill,58
 Antelope,Orchard Precinct,Auditor,3,DEM,Amanda McGill,41
-Antelope,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Antelope,Provisional,Auditor,3,DEM,Amanda McGill,3

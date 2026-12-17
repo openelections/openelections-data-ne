@@ -12,7 +12,6 @@ Wayne,Second Ward,U.S. Senate,3,DEM,Dave Domina,90
 Wayne,Third Ward,U.S. Senate,3,DEM,Dave Domina,123
 Wayne,Fourth Ward,U.S. Senate,3,DEM,Dave Domina,180
 Wayne,CUMING RETAIL POWER,U.S. Senate,3,DEM,Dave Domina,0
-Wayne,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Wayne,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Wayne,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Wayne,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,9
@@ -27,7 +26,6 @@ Wayne,Second Ward,U.S. Senate,3,,Jim Jenkins,2
 Wayne,Third Ward,U.S. Senate,3,,Jim Jenkins,7
 Wayne,Fourth Ward,U.S. Senate,3,,Jim Jenkins,8
 Wayne,CUMING RETAIL POWER,U.S. Senate,3,,Jim Jenkins,0
-Wayne,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Wayne,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Wayne,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Wayne,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,247
@@ -42,7 +40,6 @@ Wayne,Second Ward,U.S. Senate,3,REP,Ben Sasse,141
 Wayne,Third Ward,U.S. Senate,3,REP,Ben Sasse,146
 Wayne,Fourth Ward,U.S. Senate,3,REP,Ben Sasse,230
 Wayne,CUMING RETAIL POWER,U.S. Senate,3,REP,Ben Sasse,0
-Wayne,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Wayne,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Wayne,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Wayne,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,5
@@ -57,7 +54,6 @@ Wayne,Second Ward,U.S. Senate,3,,Todd F. Watson,6
 Wayne,Third Ward,U.S. Senate,3,,Todd F. Watson,10
 Wayne,Fourth Ward,U.S. Senate,3,,Todd F. Watson,6
 Wayne,CUMING RETAIL POWER,U.S. Senate,3,,Todd F. Watson,0
-Wayne,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Wayne,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Wayne,Countywide,Representative,3,REP,Adrian Smith,0
 Wayne,Absentee/Early Vote,Representative,3,REP,Adrian Smith,288
@@ -72,7 +68,6 @@ Wayne,Second Ward,Representative,3,REP,Adrian Smith,174
 Wayne,Third Ward,Representative,3,REP,Adrian Smith,191
 Wayne,Fourth Ward,Representative,3,REP,Adrian Smith,280
 Wayne,CUMING RETAIL POWER,Representative,3,REP,Adrian Smith,0
-Wayne,Absentee/Early Vote,Representative,3,REP,Adrian Smith,0
 Wayne,Provisional,Representative,3,REP,Adrian Smith,0
 Wayne,Countywide,Representative,3,DEM,Mark Sullivan,0
 Wayne,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,93
@@ -87,7 +82,6 @@ Wayne,Second Ward,Representative,3,DEM,Mark Sullivan,59
 Wayne,Third Ward,Representative,3,DEM,Mark Sullivan,82
 Wayne,Fourth Ward,Representative,3,DEM,Mark Sullivan,137
 Wayne,CUMING RETAIL POWER,Representative,3,DEM,Mark Sullivan,0
-Wayne,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,0
 Wayne,Provisional,Representative,3,DEM,Mark Sullivan,0
 Wayne,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Wayne,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,135
@@ -102,7 +96,6 @@ Wayne,Second Ward,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,80
 Wayne,Third Ward,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,130
 Wayne,Fourth Ward,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,178
 Wayne,CUMING RETAIL POWER,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
-Wayne,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Wayne,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Wayne,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Wayne,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,248
@@ -117,7 +110,6 @@ Wayne,Second Ward,Governor,3,REP,Pete Ricketts and Mike Foley,159
 Wayne,Third Ward,Governor,3,REP,Pete Ricketts and Mike Foley,142
 Wayne,Fourth Ward,Governor,3,REP,Pete Ricketts and Mike Foley,234
 Wayne,CUMING RETAIL POWER,Governor,3,REP,Pete Ricketts and Mike Foley,0
-Wayne,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Wayne,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Wayne,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Wayne,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,7
@@ -132,7 +124,6 @@ Wayne,Second Ward,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,5
 Wayne,Third Ward,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 Wayne,Fourth Ward,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,19
 Wayne,CUMING RETAIL POWER,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
-Wayne,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Wayne,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Wayne,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Wayne,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,56
@@ -147,7 +138,6 @@ Wayne,Second Ward,Secretary of State,3,LIB,Ben Backus,39
 Wayne,Third Ward,Secretary of State,3,LIB,Ben Backus,68
 Wayne,Fourth Ward,Secretary of State,3,LIB,Ben Backus,90
 Wayne,CUMING RETAIL POWER,Secretary of State,3,LIB,Ben Backus,0
-Wayne,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Wayne,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Wayne,Countywide,Secretary of State,3,REP,John A. Gale,0
 Wayne,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,292
@@ -162,7 +152,6 @@ Wayne,Second Ward,Secretary of State,3,REP,John A. Gale,177
 Wayne,Third Ward,Secretary of State,3,REP,John A. Gale,194
 Wayne,Fourth Ward,Secretary of State,3,REP,John A. Gale,301
 Wayne,CUMING RETAIL POWER,Secretary of State,3,REP,John A. Gale,0
-Wayne,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Wayne,Provisional,Secretary of State,3,REP,John A. Gale,0
 Wayne,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Wayne,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,13
@@ -177,7 +166,6 @@ Wayne,Second Ward,State Treasurer,3,LIB,Michael Knebel,10
 Wayne,Third Ward,State Treasurer,3,LIB,Michael Knebel,26
 Wayne,Fourth Ward,State Treasurer,3,LIB,Michael Knebel,27
 Wayne,CUMING RETAIL POWER,State Treasurer,3,LIB,Michael Knebel,0
-Wayne,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Wayne,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Wayne,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Wayne,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,81
@@ -192,7 +180,6 @@ Wayne,Second Ward,State Treasurer,3,DEM,Michael J. O'Hara,47
 Wayne,Third Ward,State Treasurer,3,DEM,Michael J. O'Hara,60
 Wayne,Fourth Ward,State Treasurer,3,DEM,Michael J. O'Hara,104
 Wayne,CUMING RETAIL POWER,State Treasurer,3,DEM,Michael J. O'Hara,0
-Wayne,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Wayne,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Wayne,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Wayne,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,282
@@ -207,7 +194,6 @@ Wayne,Second Ward,State Treasurer,3,REP,Don Stenberg,170
 Wayne,Third Ward,State Treasurer,3,REP,Don Stenberg,187
 Wayne,Fourth Ward,State Treasurer,3,REP,Don Stenberg,286
 Wayne,CUMING RETAIL POWER,State Treasurer,3,REP,Don Stenberg,0
-Wayne,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Wayne,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Wayne,Countywide,Attorney General,3,REP,Doug Peterson,0
 Wayne,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,254
@@ -222,7 +208,6 @@ Wayne,Second Ward,Attorney General,3,REP,Doug Peterson,159
 Wayne,Third Ward,Attorney General,3,REP,Doug Peterson,171
 Wayne,Fourth Ward,Attorney General,3,REP,Doug Peterson,268
 Wayne,CUMING RETAIL POWER,Attorney General,3,REP,Doug Peterson,0
-Wayne,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Wayne,Provisional,Attorney General,3,REP,Doug Peterson,0
 Wayne,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Wayne,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,101
@@ -237,7 +222,6 @@ Wayne,Second Ward,Attorney General,3,DEM,Janet Stewart,64
 Wayne,Third Ward,Attorney General,3,DEM,Janet Stewart,92
 Wayne,Fourth Ward,Attorney General,3,DEM,Janet Stewart,140
 Wayne,CUMING RETAIL POWER,Attorney General,3,DEM,Janet Stewart,0
-Wayne,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Wayne,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Wayne,Countywide,Auditor,3,REP,Charlie Janssen,0
 Wayne,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,241
@@ -252,7 +236,6 @@ Wayne,Second Ward,Auditor,3,REP,Charlie Janssen,146
 Wayne,Third Ward,Auditor,3,REP,Charlie Janssen,153
 Wayne,Fourth Ward,Auditor,3,REP,Charlie Janssen,241
 Wayne,CUMING RETAIL POWER,Auditor,3,REP,Charlie Janssen,0
-Wayne,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Wayne,Provisional,Auditor,3,REP,Charlie Janssen,0
 Wayne,Countywide,Auditor,3,DEM,Amanda McGill,0
 Wayne,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,111
@@ -267,5 +250,4 @@ Wayne,Second Ward,Auditor,3,DEM,Amanda McGill,71
 Wayne,Third Ward,Auditor,3,DEM,Amanda McGill,105
 Wayne,Fourth Ward,Auditor,3,DEM,Amanda McGill,156
 Wayne,CUMING RETAIL POWER,Auditor,3,DEM,Amanda McGill,0
-Wayne,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Wayne,Provisional,Auditor,3,DEM,Amanda McGill,0

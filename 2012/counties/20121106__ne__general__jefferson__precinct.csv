@@ -13,8 +13,6 @@ Jefferson,Ward III,President,3,LIB,Gary Johnson and James P. Gray,6
 Jefferson,Ward IV,President,3,LIB,Gary Johnson and James P. Gray,8
 Jefferson,Absentee,President,3,LIB,Gary Johnson and James P. Gray,0
 Jefferson,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
-Jefferson,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
-Jefferson,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Jefferson,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Jefferson,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Jefferson,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",281
@@ -29,8 +27,6 @@ Jefferson,Ward II,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",93
 Jefferson,Ward III,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",120
 Jefferson,Ward IV,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",106
 Jefferson,Absentee,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Jefferson,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Jefferson,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Jefferson,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Jefferson,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",10
 Jefferson,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -47,8 +43,6 @@ Jefferson,Ward III,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Jefferson,Ward IV,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Jefferson,Absentee,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Jefferson,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Jefferson,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Jefferson,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Jefferson,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Jefferson,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
 Jefferson,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,317
@@ -63,8 +57,6 @@ Jefferson,Ward II,President,3,REP,Mitt Romney and Paul Ryan,124
 Jefferson,Ward III,President,3,REP,Mitt Romney and Paul Ryan,232
 Jefferson,Ward IV,President,3,REP,Mitt Romney and Paul Ryan,213
 Jefferson,Absentee,President,3,REP,Mitt Romney and Paul Ryan,0
-Jefferson,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
-Jefferson,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Jefferson,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Jefferson,Provisional,President,3,REP,Mitt Romney and Paul Ryan,10
 Jefferson,Countywide,Senator,3,REP,Deb Fischer,0
@@ -81,8 +73,6 @@ Jefferson,Ward III,Senator,3,REP,Deb Fischer,217
 Jefferson,Ward IV,Senator,3,REP,Deb Fischer,210
 Jefferson,Absentee,Senator,3,REP,Deb Fischer,0
 Jefferson,New/Former Resident,Senator,3,REP,Deb Fischer,0
-Jefferson,EV/AB,Senator,3,REP,Deb Fischer,0
-Jefferson,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Jefferson,Provisional,Senator,3,REP,Deb Fischer,5
 Jefferson,Countywide,Senator,3,DEM,Bob Kerrey,0
 Jefferson,EV/AB,Senator,3,DEM,Bob Kerrey,304
@@ -97,8 +87,6 @@ Jefferson,Ward II,Senator,3,DEM,Bob Kerrey,109
 Jefferson,Ward III,Senator,3,DEM,Bob Kerrey,141
 Jefferson,Ward IV,Senator,3,DEM,Bob Kerrey,123
 Jefferson,Absentee,Senator,3,DEM,Bob Kerrey,0
-Jefferson,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
-Jefferson,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Jefferson,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Jefferson,Provisional,Senator,3,DEM,Bob Kerrey,13
 Jefferson,Countywide,Representative,3,REP,Adrian Smith,0
@@ -115,8 +103,6 @@ Jefferson,Ward III,Representative,3,REP,Adrian Smith,272
 Jefferson,Ward IV,Representative,3,REP,Adrian Smith,240
 Jefferson,Absentee,Representative,3,REP,Adrian Smith,0
 Jefferson,New/Former Resident,Representative,3,REP,Adrian Smith,0
-Jefferson,EV/AB,Representative,3,REP,Adrian Smith,0
-Jefferson,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Jefferson,Provisional,Representative,3,REP,Adrian Smith,13
 Jefferson,Countywide,Representative,3,DEM,Mark Sullivan,0
 Jefferson,EV/AB,Representative,3,DEM,Mark Sullivan,170
@@ -131,7 +117,5 @@ Jefferson,Ward II,Representative,3,DEM,Mark Sullivan,66
 Jefferson,Ward III,Representative,3,DEM,Mark Sullivan,79
 Jefferson,Ward IV,Representative,3,DEM,Mark Sullivan,73
 Jefferson,Absentee,Representative,3,DEM,Mark Sullivan,0
-Jefferson,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
-Jefferson,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Jefferson,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Jefferson,Provisional,Representative,3,DEM,Mark Sullivan,4

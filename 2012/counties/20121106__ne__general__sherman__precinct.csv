@@ -7,7 +7,6 @@ Sherman,North LC,President,3,LIB,Gary Johnson and James P. Gray,3
 Sherman,Central LC,President,3,LIB,Gary Johnson and James P. Gray,4
 Sherman,South LC,President,3,LIB,Gary Johnson and James P. Gray,2
 Sherman,Harrison,President,3,LIB,Gary Johnson and James P. Gray,6
-Sherman,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Sherman,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Sherman,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Sherman,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -18,7 +17,6 @@ Sherman,North LC,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",123
 Sherman,Central LC,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",60
 Sherman,South LC,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",88
 Sherman,Harrison,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",36
-Sherman,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Sherman,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Sherman,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",3
 Sherman,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -29,7 +27,6 @@ Sherman,North LC,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Sherman,Central LC,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Sherman,South LC,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Sherman,Harrison,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
-Sherman,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Sherman,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Sherman,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Sherman,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -40,7 +37,6 @@ Sherman,North LC,President,3,REP,Mitt Romney and Paul Ryan,141
 Sherman,Central LC,President,3,REP,Mitt Romney and Paul Ryan,86
 Sherman,South LC,President,3,REP,Mitt Romney and Paul Ryan,110
 Sherman,Harrison,President,3,REP,Mitt Romney and Paul Ryan,238
-Sherman,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Sherman,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Sherman,Provisional,President,3,REP,Mitt Romney and Paul Ryan,8
 Sherman,Countywide,Senator,3,REP,Deb Fischer,0
@@ -51,7 +47,6 @@ Sherman,North LC,Senator,3,REP,Deb Fischer,143
 Sherman,Central LC,Senator,3,REP,Deb Fischer,95
 Sherman,South LC,Senator,3,REP,Deb Fischer,110
 Sherman,Harrison,Senator,3,REP,Deb Fischer,242
-Sherman,EV/AB,Senator,3,REP,Deb Fischer,0
 Sherman,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Sherman,Provisional,Senator,3,REP,Deb Fischer,10
 Sherman,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -62,7 +57,6 @@ Sherman,North LC,Senator,3,DEM,Bob Kerrey,128
 Sherman,Central LC,Senator,3,DEM,Bob Kerrey,57
 Sherman,South LC,Senator,3,DEM,Bob Kerrey,93
 Sherman,Harrison,Senator,3,DEM,Bob Kerrey,38
-Sherman,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Sherman,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Sherman,Provisional,Senator,3,DEM,Bob Kerrey,2
 Sherman,Countywide,Representative,3,REP,Adrian Smith,0
@@ -73,7 +67,6 @@ Sherman,North LC,Representative,3,REP,Adrian Smith,150
 Sherman,Central LC,Representative,3,REP,Adrian Smith,92
 Sherman,South LC,Representative,3,REP,Adrian Smith,118
 Sherman,Harrison,Representative,3,REP,Adrian Smith,237
-Sherman,EV/AB,Representative,3,REP,Adrian Smith,0
 Sherman,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Sherman,Provisional,Representative,3,REP,Adrian Smith,8
 Sherman,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -84,7 +77,6 @@ Sherman,North LC,Representative,3,DEM,Mark Sullivan,115
 Sherman,Central LC,Representative,3,DEM,Mark Sullivan,58
 Sherman,South LC,Representative,3,DEM,Mark Sullivan,77
 Sherman,Harrison,Representative,3,DEM,Mark Sullivan,39
-Sherman,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Sherman,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Sherman,Provisional,Representative,3,DEM,Mark Sullivan,4
 Sherman,Countywide,Legislature,LD0041,NON,Brook Curtiss,0
@@ -95,7 +87,6 @@ Sherman,North LC,Legislature,LD0041,NON,Brook Curtiss,42
 Sherman,Central LC,Legislature,LD0041,NON,Brook Curtiss,35
 Sherman,South LC,Legislature,LD0041,NON,Brook Curtiss,35
 Sherman,Harrison,Legislature,LD0041,NON,Brook Curtiss,34
-Sherman,EV/AB,Legislature,LD0041,NON,Brook Curtiss,0
 Sherman,New/Former Resident,Legislature,LD0041,NON,Brook Curtiss,0
 Sherman,Provisional,Legislature,LD0041,NON,Brook Curtiss,2
 Sherman,Countywide,Legislature,LD0041,NON,Kate Sullivan,0
@@ -106,6 +97,5 @@ Sherman,North LC,Legislature,LD0041,NON,Kate Sullivan,209
 Sherman,Central LC,Legislature,LD0041,NON,Kate Sullivan,106
 Sherman,South LC,Legislature,LD0041,NON,Kate Sullivan,151
 Sherman,Harrison,Legislature,LD0041,NON,Kate Sullivan,202
-Sherman,EV/AB,Legislature,LD0041,NON,Kate Sullivan,0
 Sherman,New/Former Resident,Legislature,LD0041,NON,Kate Sullivan,0
 Sherman,Provisional,Legislature,LD0041,NON,Kate Sullivan,10

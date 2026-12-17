@@ -21,7 +21,6 @@ Butler,Platte,President,1,LIB,Gary Johnson and James P. Gray,2
 Butler,First Ward,President,1,LIB,Gary Johnson and James P. Gray,6
 Butler,Second Ward,President,1,LIB,Gary Johnson and James P. Gray,5
 Butler,Third Ward,President,1,LIB,Gary Johnson and James P. Gray,2
-Butler,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Butler,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Butler,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Butler,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -46,7 +45,6 @@ Butler,Platte,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",16
 Butler,First Ward,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",87
 Butler,Second Ward,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",86
 Butler,Third Ward,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",76
-Butler,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Butler,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Butler,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Butler,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -71,7 +69,6 @@ Butler,Platte,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Butler,First Ward,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Butler,Second Ward,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Butler,Third Ward,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
-Butler,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Butler,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Butler,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Butler,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -96,7 +93,6 @@ Butler,Platte,President,1,REP,Mitt Romney and Paul Ryan,42
 Butler,First Ward,President,1,REP,Mitt Romney and Paul Ryan,184
 Butler,Second Ward,President,1,REP,Mitt Romney and Paul Ryan,243
 Butler,Third Ward,President,1,REP,Mitt Romney and Paul Ryan,270
-Butler,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Butler,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
 Butler,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Butler,Countywide,Senator,1,REP,Deb Fischer,0
@@ -121,7 +117,6 @@ Butler,Platte,Senator,1,REP,Deb Fischer,45
 Butler,First Ward,Senator,1,REP,Deb Fischer,185
 Butler,Second Ward,Senator,1,REP,Deb Fischer,214
 Butler,Third Ward,Senator,1,REP,Deb Fischer,259
-Butler,EV/AB,Senator,1,REP,Deb Fischer,0
 Butler,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Butler,Provisional,Senator,1,REP,Deb Fischer,0
 Butler,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -146,7 +141,6 @@ Butler,Platte,Senator,1,DEM,Bob Kerrey,19
 Butler,First Ward,Senator,1,DEM,Bob Kerrey,90
 Butler,Second Ward,Senator,1,DEM,Bob Kerrey,111
 Butler,Third Ward,Senator,1,DEM,Bob Kerrey,93
-Butler,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Butler,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Butler,Provisional,Senator,1,DEM,Bob Kerrey,0
 Butler,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -171,7 +165,6 @@ Butler,Platte,Representative,1,REP,Jeff Fortenberry,54
 Butler,First Ward,Representative,1,REP,Jeff Fortenberry,223
 Butler,Second Ward,Representative,1,REP,Jeff Fortenberry,256
 Butler,Third Ward,Representative,1,REP,Jeff Fortenberry,292
-Butler,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Butler,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Butler,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Butler,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -196,7 +189,6 @@ Butler,Platte,Representative,1,DEM,Korey L. Reiman,9
 Butler,First Ward,Representative,1,DEM,Korey L. Reiman,45
 Butler,Second Ward,Representative,1,DEM,Korey L. Reiman,61
 Butler,Third Ward,Representative,1,DEM,Korey L. Reiman,50
-Butler,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Butler,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Butler,Provisional,Representative,1,DEM,Korey L. Reiman,0
 Butler,Countywide,Legislature,LD0023,NON,Vern Barrett,0
@@ -221,7 +213,6 @@ Butler,Platte,Legislature,LD0023,NON,Vern Barrett,32
 Butler,First Ward,Legislature,LD0023,NON,Vern Barrett,130
 Butler,Second Ward,Legislature,LD0023,NON,Vern Barrett,142
 Butler,Third Ward,Legislature,LD0023,NON,Vern Barrett,153
-Butler,EV/AB,Legislature,LD0023,NON,Vern Barrett,0
 Butler,New/Former Resident,Legislature,LD0023,NON,Vern Barrett,0
 Butler,Provisional,Legislature,LD0023,NON,Vern Barrett,0
 Butler,Countywide,Legislature,LD0023,NON,Jerry Johnson,0
@@ -246,6 +237,5 @@ Butler,Platte,Legislature,LD0023,NON,Jerry Johnson,27
 Butler,First Ward,Legislature,LD0023,NON,Jerry Johnson,125
 Butler,Second Ward,Legislature,LD0023,NON,Jerry Johnson,154
 Butler,Third Ward,Legislature,LD0023,NON,Jerry Johnson,176
-Butler,EV/AB,Legislature,LD0023,NON,Jerry Johnson,0
 Butler,New/Former Resident,Legislature,LD0023,NON,Jerry Johnson,0
 Butler,Provisional,Legislature,LD0023,NON,Jerry Johnson,0

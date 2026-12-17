@@ -10,7 +10,6 @@ Boone,North Manchester,President,3,LIB,Gary Johnson and James P. Gray,5
 Boone,Oakland,President,3,LIB,Gary Johnson and James P. Gray,3
 Boone,Southeast Manchester,President,3,LIB,Gary Johnson and James P. Gray,1
 Boone,Southwest Manchester,President,3,LIB,Gary Johnson and James P. Gray,2
-Boone,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Boone,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Boone,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Boone,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -24,7 +23,6 @@ Boone,North Manchester,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",7
 Boone,Oakland,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",53
 Boone,Southeast Manchester,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",88
 Boone,Southwest Manchester,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",65
-Boone,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Boone,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",1
 Boone,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Boone,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -38,7 +36,6 @@ Boone,North Manchester,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Boone,Oakland,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Boone,Southeast Manchester,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Boone,Southwest Manchester,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Boone,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Boone,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Boone,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Boone,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -52,7 +49,6 @@ Boone,North Manchester,President,3,REP,Mitt Romney and Paul Ryan,249
 Boone,Oakland,President,3,REP,Mitt Romney and Paul Ryan,210
 Boone,Southeast Manchester,President,3,REP,Mitt Romney and Paul Ryan,336
 Boone,Southwest Manchester,President,3,REP,Mitt Romney and Paul Ryan,274
-Boone,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Boone,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Boone,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Boone,Countywide,Senator,3,REP,Deb Fischer,0
@@ -66,7 +62,6 @@ Boone,North Manchester,Senator,3,REP,Deb Fischer,266
 Boone,Oakland,Senator,3,REP,Deb Fischer,211
 Boone,Southeast Manchester,Senator,3,REP,Deb Fischer,337
 Boone,Southwest Manchester,Senator,3,REP,Deb Fischer,271
-Boone,EV/AB,Senator,3,REP,Deb Fischer,0
 Boone,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Boone,Provisional,Senator,3,REP,Deb Fischer,0
 Boone,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -80,7 +75,6 @@ Boone,North Manchester,Senator,3,DEM,Bob Kerrey,65
 Boone,Oakland,Senator,3,DEM,Bob Kerrey,60
 Boone,Southeast Manchester,Senator,3,DEM,Bob Kerrey,90
 Boone,Southwest Manchester,Senator,3,DEM,Bob Kerrey,75
-Boone,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Boone,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Boone,Provisional,Senator,3,DEM,Bob Kerrey,0
 Boone,Countywide,Representative,3,REP,Adrian Smith,0
@@ -94,7 +88,6 @@ Boone,North Manchester,Representative,3,REP,Adrian Smith,255
 Boone,Oakland,Representative,3,REP,Adrian Smith,192
 Boone,Southeast Manchester,Representative,3,REP,Adrian Smith,338
 Boone,Southwest Manchester,Representative,3,REP,Adrian Smith,266
-Boone,EV/AB,Representative,3,REP,Adrian Smith,0
 Boone,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Boone,Provisional,Representative,3,REP,Adrian Smith,0
 Boone,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -108,7 +101,6 @@ Boone,North Manchester,Representative,3,DEM,Mark Sullivan,65
 Boone,Oakland,Representative,3,DEM,Mark Sullivan,58
 Boone,Southeast Manchester,Representative,3,DEM,Mark Sullivan,71
 Boone,Southwest Manchester,Representative,3,DEM,Mark Sullivan,68
-Boone,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Boone,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Boone,Provisional,Representative,3,DEM,Mark Sullivan,0
 Boone,Countywide,Legislature,LD0041,NON,Brook Curtiss,0
@@ -122,7 +114,6 @@ Boone,North Manchester,Legislature,LD0041,NON,Brook Curtiss,42
 Boone,Oakland,Legislature,LD0041,NON,Brook Curtiss,31
 Boone,Southeast Manchester,Legislature,LD0041,NON,Brook Curtiss,43
 Boone,Southwest Manchester,Legislature,LD0041,NON,Brook Curtiss,37
-Boone,EV/AB,Legislature,LD0041,NON,Brook Curtiss,0
 Boone,New/Former Resident,Legislature,LD0041,NON,Brook Curtiss,0
 Boone,Provisional,Legislature,LD0041,NON,Brook Curtiss,0
 Boone,Countywide,Legislature,LD0041,NON,Kate Sullivan,0
@@ -136,6 +127,5 @@ Boone,North Manchester,Legislature,LD0041,NON,Kate Sullivan,276
 Boone,Oakland,Legislature,LD0041,NON,Kate Sullivan,230
 Boone,Southeast Manchester,Legislature,LD0041,NON,Kate Sullivan,364
 Boone,Southwest Manchester,Legislature,LD0041,NON,Kate Sullivan,296
-Boone,EV/AB,Legislature,LD0041,NON,Kate Sullivan,0
 Boone,New/Former Resident,Legislature,LD0041,NON,Kate Sullivan,0
 Boone,Provisional,Legislature,LD0041,NON,Kate Sullivan,0

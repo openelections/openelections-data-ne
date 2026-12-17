@@ -8,8 +8,6 @@ Johnson,Spring Creek,President,3,LIB,Gary Johnson and James P. Gray,6
 Johnson,Todd Creek,President,3,LIB,Gary Johnson and James P. Gray,3
 Johnson,Western,President,3,LIB,Gary Johnson and James P. Gray,0
 Johnson,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
-Johnson,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
-Johnson,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Johnson,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Johnson,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Johnson,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",191
@@ -19,8 +17,6 @@ Johnson,Sterling,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",171
 Johnson,Spring Creek,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",76
 Johnson,Todd Creek,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",39
 Johnson,Western,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",34
-Johnson,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Johnson,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Johnson,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Johnson,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Johnson,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -32,8 +28,6 @@ Johnson,Spring Creek,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Johnson,Todd Creek,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Johnson,Western,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Johnson,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Johnson,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Johnson,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Johnson,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Johnson,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
 Johnson,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,202
@@ -43,8 +37,6 @@ Johnson,Sterling,President,3,REP,Mitt Romney and Paul Ryan,284
 Johnson,Spring Creek,President,3,REP,Mitt Romney and Paul Ryan,151
 Johnson,Todd Creek,President,3,REP,Mitt Romney and Paul Ryan,89
 Johnson,Western,President,3,REP,Mitt Romney and Paul Ryan,53
-Johnson,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
-Johnson,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Johnson,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Johnson,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Johnson,Countywide,Senator,3,REP,Deb Fischer,0
@@ -56,8 +48,6 @@ Johnson,Spring Creek,Senator,3,REP,Deb Fischer,148
 Johnson,Todd Creek,Senator,3,REP,Deb Fischer,98
 Johnson,Western,Senator,3,REP,Deb Fischer,60
 Johnson,New/Former Resident,Senator,3,REP,Deb Fischer,0
-Johnson,EV/AB,Senator,3,REP,Deb Fischer,0
-Johnson,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Johnson,Provisional,Senator,3,REP,Deb Fischer,0
 Johnson,Countywide,Senator,3,DEM,Bob Kerrey,0
 Johnson,EV/AB,Senator,3,DEM,Bob Kerrey,226
@@ -67,8 +57,6 @@ Johnson,Sterling,Senator,3,DEM,Bob Kerrey,219
 Johnson,Spring Creek,Senator,3,DEM,Bob Kerrey,81
 Johnson,Todd Creek,Senator,3,DEM,Bob Kerrey,32
 Johnson,Western,Senator,3,DEM,Bob Kerrey,29
-Johnson,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
-Johnson,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Johnson,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Johnson,Provisional,Senator,3,DEM,Bob Kerrey,0
 Johnson,Countywide,Representative,3,REP,Adrian Smith,0
@@ -80,8 +68,6 @@ Johnson,Spring Creek,Representative,3,REP,Adrian Smith,156
 Johnson,Todd Creek,Representative,3,REP,Adrian Smith,93
 Johnson,Western,Representative,3,REP,Adrian Smith,59
 Johnson,New/Former Resident,Representative,3,REP,Adrian Smith,0
-Johnson,EV/AB,Representative,3,REP,Adrian Smith,0
-Johnson,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Johnson,Provisional,Representative,3,REP,Adrian Smith,0
 Johnson,Countywide,Representative,3,DEM,Mark Sullivan,0
 Johnson,EV/AB,Representative,3,DEM,Mark Sullivan,173
@@ -91,8 +77,6 @@ Johnson,Sterling,Representative,3,DEM,Mark Sullivan,138
 Johnson,Spring Creek,Representative,3,DEM,Mark Sullivan,54
 Johnson,Todd Creek,Representative,3,DEM,Mark Sullivan,25
 Johnson,Western,Representative,3,DEM,Mark Sullivan,25
-Johnson,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
-Johnson,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Johnson,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Johnson,Provisional,Representative,3,DEM,Mark Sullivan,0
 Johnson,Countywide,Legislature,LD0001,NON,Jerry Joy,0
@@ -104,8 +88,6 @@ Johnson,Spring Creek,Legislature,LD0001,NON,Jerry Joy,83
 Johnson,Todd Creek,Legislature,LD0001,NON,Jerry Joy,28
 Johnson,Western,Legislature,LD0001,NON,Jerry Joy,40
 Johnson,New/Former Resident,Legislature,LD0001,NON,Jerry Joy,0
-Johnson,EV/AB,Legislature,LD0001,NON,Jerry Joy,0
-Johnson,New/Former Resident,Legislature,LD0001,NON,Jerry Joy,0
 Johnson,Provisional,Legislature,LD0001,NON,Jerry Joy,0
 Johnson,Countywide,Legislature,LD0001,NON,Dan Watermeier,0
 Johnson,EV/AB,Legislature,LD0001,NON,Dan Watermeier,213
@@ -115,7 +97,5 @@ Johnson,Sterling,Legislature,LD0001,NON,Dan Watermeier,286
 Johnson,Spring Creek,Legislature,LD0001,NON,Dan Watermeier,147
 Johnson,Todd Creek,Legislature,LD0001,NON,Dan Watermeier,101
 Johnson,Western,Legislature,LD0001,NON,Dan Watermeier,42
-Johnson,New/Former Resident,Legislature,LD0001,NON,Dan Watermeier,0
-Johnson,EV/AB,Legislature,LD0001,NON,Dan Watermeier,0
 Johnson,New/Former Resident,Legislature,LD0001,NON,Dan Watermeier,0
 Johnson,Provisional,Legislature,LD0001,NON,Dan Watermeier,0

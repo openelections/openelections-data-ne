@@ -12,7 +12,6 @@ Burt,OAKLAND II,U.S. Senate,1,DEM,Dave Domina,59
 Burt,SILVERCREEK-SUMMIT,U.S. Senate,1,DEM,Dave Domina,66
 Burt,TEKAMAH I,U.S. Senate,1,DEM,Dave Domina,116
 Burt,TEKAMAH II,U.S. Senate,1,DEM,Dave Domina,121
-Burt,Absentee/Early Vote,U.S. Senate,1,DEM,Dave Domina,0
 Burt,Provisional,U.S. Senate,1,DEM,Dave Domina,2
 Burt,Countywide,U.S. Senate,1,,Jim Jenkins,0
 Burt,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,12
@@ -27,7 +26,6 @@ Burt,OAKLAND II,U.S. Senate,1,,Jim Jenkins,2
 Burt,SILVERCREEK-SUMMIT,U.S. Senate,1,,Jim Jenkins,3
 Burt,TEKAMAH I,U.S. Senate,1,,Jim Jenkins,5
 Burt,TEKAMAH II,U.S. Senate,1,,Jim Jenkins,7
-Burt,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,0
 Burt,Provisional,U.S. Senate,1,,Jim Jenkins,0
 Burt,Countywide,U.S. Senate,1,REP,Ben Sasse,0
 Burt,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,225
@@ -42,7 +40,6 @@ Burt,OAKLAND II,U.S. Senate,1,REP,Ben Sasse,158
 Burt,SILVERCREEK-SUMMIT,U.S. Senate,1,REP,Ben Sasse,123
 Burt,TEKAMAH I,U.S. Senate,1,REP,Ben Sasse,229
 Burt,TEKAMAH II,U.S. Senate,1,REP,Ben Sasse,203
-Burt,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,0
 Burt,Provisional,U.S. Senate,1,REP,Ben Sasse,2
 Burt,Countywide,U.S. Senate,1,,Todd F. Watson,0
 Burt,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,5
@@ -57,7 +54,6 @@ Burt,OAKLAND II,U.S. Senate,1,,Todd F. Watson,1
 Burt,SILVERCREEK-SUMMIT,U.S. Senate,1,,Todd F. Watson,1
 Burt,TEKAMAH I,U.S. Senate,1,,Todd F. Watson,2
 Burt,TEKAMAH II,U.S. Senate,1,,Todd F. Watson,1
-Burt,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,0
 Burt,Provisional,U.S. Senate,1,,Todd F. Watson,0
 Burt,Countywide,U.S. House,1,DEM,Dennis P. Crawford,0
 Burt,Absentee/Early Vote,U.S. House,1,DEM,Dennis P. Crawford,117
@@ -72,7 +68,6 @@ Burt,OAKLAND II,U.S. House,1,DEM,Dennis P. Crawford,44
 Burt,SILVERCREEK-SUMMIT,U.S. House,1,DEM,Dennis P. Crawford,45
 Burt,TEKAMAH I,U.S. House,1,DEM,Dennis P. Crawford,84
 Burt,TEKAMAH II,U.S. House,1,DEM,Dennis P. Crawford,102
-Burt,Absentee/Early Vote,U.S. House,1,DEM,Dennis P. Crawford,0
 Burt,Provisional,U.S. House,1,DEM,Dennis P. Crawford,0
 Burt,Countywide,U.S. House,1,REP,Jeff Fortenberry,0
 Burt,Absentee/Early Vote,U.S. House,1,REP,Jeff Fortenberry,256
@@ -87,7 +82,6 @@ Burt,OAKLAND II,U.S. House,1,REP,Jeff Fortenberry,175
 Burt,SILVERCREEK-SUMMIT,U.S. House,1,REP,Jeff Fortenberry,146
 Burt,TEKAMAH I,U.S. House,1,REP,Jeff Fortenberry,263
 Burt,TEKAMAH II,U.S. House,1,REP,Jeff Fortenberry,225
-Burt,Absentee/Early Vote,U.S. House,1,REP,Jeff Fortenberry,0
 Burt,Provisional,U.S. House,1,REP,Jeff Fortenberry,4
 Burt,Countywide,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Burt,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,203
@@ -102,7 +96,6 @@ Burt,OAKLAND II,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,84
 Burt,SILVERCREEK-SUMMIT,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,89
 Burt,TEKAMAH I,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,175
 Burt,TEKAMAH II,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,175
-Burt,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Burt,Provisional,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,2
 Burt,Countywide,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Burt,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,167
@@ -117,7 +110,6 @@ Burt,OAKLAND II,Governor,1,REP,Pete Ricketts and Mike Foley,125
 Burt,SILVERCREEK-SUMMIT,Governor,1,REP,Pete Ricketts and Mike Foley,106
 Burt,TEKAMAH I,Governor,1,REP,Pete Ricketts and Mike Foley,157
 Burt,TEKAMAH II,Governor,1,REP,Pete Ricketts and Mike Foley,150
-Burt,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Burt,Provisional,Governor,1,REP,Pete Ricketts and Mike Foley,2
 Burt,Countywide,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Burt,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,11
@@ -132,7 +124,6 @@ Burt,OAKLAND II,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
 Burt,SILVERCREEK-SUMMIT,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Burt,TEKAMAH I,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,20
 Burt,TEKAMAH II,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
-Burt,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Burt,Provisional,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Burt,Countywide,Secretary of State,1,LIB,Ben Backus,0
 Burt,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,78
@@ -147,7 +138,6 @@ Burt,OAKLAND II,Secretary of State,1,LIB,Ben Backus,37
 Burt,SILVERCREEK-SUMMIT,Secretary of State,1,LIB,Ben Backus,35
 Burt,TEKAMAH I,Secretary of State,1,LIB,Ben Backus,78
 Burt,TEKAMAH II,Secretary of State,1,LIB,Ben Backus,91
-Burt,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,0
 Burt,Provisional,Secretary of State,1,LIB,Ben Backus,0
 Burt,Countywide,Secretary of State,1,REP,John A. Gale,0
 Burt,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,243
@@ -162,7 +152,6 @@ Burt,OAKLAND II,Secretary of State,1,REP,John A. Gale,157
 Burt,SILVERCREEK-SUMMIT,Secretary of State,1,REP,John A. Gale,135
 Burt,TEKAMAH I,Secretary of State,1,REP,John A. Gale,231
 Burt,TEKAMAH II,Secretary of State,1,REP,John A. Gale,202
-Burt,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,0
 Burt,Provisional,Secretary of State,1,REP,John A. Gale,4
 Burt,Countywide,State Treasurer,1,LIB,Michael Knebel,0
 Burt,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,10
@@ -177,7 +166,6 @@ Burt,OAKLAND II,State Treasurer,1,LIB,Michael Knebel,6
 Burt,SILVERCREEK-SUMMIT,State Treasurer,1,LIB,Michael Knebel,8
 Burt,TEKAMAH I,State Treasurer,1,LIB,Michael Knebel,8
 Burt,TEKAMAH II,State Treasurer,1,LIB,Michael Knebel,19
-Burt,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,0
 Burt,Provisional,State Treasurer,1,LIB,Michael Knebel,0
 Burt,Countywide,State Treasurer,1,DEM,Michael J. O'Hara,0
 Burt,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,95
@@ -192,7 +180,6 @@ Burt,OAKLAND II,State Treasurer,1,DEM,Michael J. O'Hara,39
 Burt,SILVERCREEK-SUMMIT,State Treasurer,1,DEM,Michael J. O'Hara,32
 Burt,TEKAMAH I,State Treasurer,1,DEM,Michael J. O'Hara,74
 Burt,TEKAMAH II,State Treasurer,1,DEM,Michael J. O'Hara,75
-Burt,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,0
 Burt,Provisional,State Treasurer,1,DEM,Michael J. O'Hara,1
 Burt,Countywide,State Treasurer,1,REP,Don Stenberg,0
 Burt,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,264
@@ -207,7 +194,6 @@ Burt,OAKLAND II,State Treasurer,1,REP,Don Stenberg,161
 Burt,SILVERCREEK-SUMMIT,State Treasurer,1,REP,Don Stenberg,145
 Burt,TEKAMAH I,State Treasurer,1,REP,Don Stenberg,263
 Burt,TEKAMAH II,State Treasurer,1,REP,Don Stenberg,236
-Burt,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,0
 Burt,Provisional,State Treasurer,1,REP,Don Stenberg,3
 Burt,Countywide,Attorney General,1,REP,Doug Peterson,0
 Burt,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,204
@@ -222,7 +208,6 @@ Burt,OAKLAND II,Attorney General,1,REP,Doug Peterson,150
 Burt,SILVERCREEK-SUMMIT,Attorney General,1,REP,Doug Peterson,124
 Burt,TEKAMAH I,Attorney General,1,REP,Doug Peterson,217
 Burt,TEKAMAH II,Attorney General,1,REP,Doug Peterson,203
-Burt,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,0
 Burt,Provisional,Attorney General,1,REP,Doug Peterson,3
 Burt,Countywide,Attorney General,1,DEM,Janet Stewart,0
 Burt,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,133
@@ -237,7 +222,6 @@ Burt,OAKLAND II,Attorney General,1,DEM,Janet Stewart,52
 Burt,SILVERCREEK-SUMMIT,Attorney General,1,DEM,Janet Stewart,51
 Burt,TEKAMAH I,Attorney General,1,DEM,Janet Stewart,108
 Burt,TEKAMAH II,Attorney General,1,DEM,Janet Stewart,111
-Burt,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,0
 Burt,Provisional,Attorney General,1,DEM,Janet Stewart,1
 Burt,Countywide,Auditor,1,REP,Charlie Janssen,0
 Burt,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,196
@@ -252,7 +236,6 @@ Burt,OAKLAND II,Auditor,1,REP,Charlie Janssen,134
 Burt,SILVERCREEK-SUMMIT,Auditor,1,REP,Charlie Janssen,114
 Burt,TEKAMAH I,Auditor,1,REP,Charlie Janssen,190
 Burt,TEKAMAH II,Auditor,1,REP,Charlie Janssen,170
-Burt,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,0
 Burt,Provisional,Auditor,1,REP,Charlie Janssen,2
 Burt,Countywide,Auditor,1,DEM,Amanda McGill,0
 Burt,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,155
@@ -267,7 +250,6 @@ Burt,OAKLAND II,Auditor,1,DEM,Amanda McGill,65
 Burt,SILVERCREEK-SUMMIT,Auditor,1,DEM,Amanda McGill,71
 Burt,TEKAMAH I,Auditor,1,DEM,Amanda McGill,130
 Burt,TEKAMAH II,Auditor,1,DEM,Amanda McGill,135
-Burt,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,0
 Burt,Provisional,Auditor,1,DEM,Amanda McGill,2
 Burt,Countywide,Legislature,LD0016,NON,Lydia Brasch,0
 Burt,Absentee/Early Vote,Legislature,LD0016,NON,Lydia Brasch,249
@@ -282,7 +264,6 @@ Burt,OAKLAND II,Legislature,LD0016,NON,Lydia Brasch,148
 Burt,SILVERCREEK-SUMMIT,Legislature,LD0016,NON,Lydia Brasch,135
 Burt,TEKAMAH I,Legislature,LD0016,NON,Lydia Brasch,197
 Burt,TEKAMAH II,Legislature,LD0016,NON,Lydia Brasch,198
-Burt,Absentee/Early Vote,Legislature,LD0016,NON,Lydia Brasch,0
 Burt,Provisional,Legislature,LD0016,NON,Lydia Brasch,3
 Burt,Countywide,Legislature,LD0016,NON,Scott Japp,0
 Burt,Absentee/Early Vote,Legislature,LD0016,NON,Scott Japp,109
@@ -297,5 +278,4 @@ Burt,OAKLAND II,Legislature,LD0016,NON,Scott Japp,59
 Burt,SILVERCREEK-SUMMIT,Legislature,LD0016,NON,Scott Japp,57
 Burt,TEKAMAH I,Legislature,LD0016,NON,Scott Japp,135
 Burt,TEKAMAH II,Legislature,LD0016,NON,Scott Japp,118
-Burt,Absentee/Early Vote,Legislature,LD0016,NON,Scott Japp,0
 Burt,Provisional,Legislature,LD0016,NON,Scott Japp,1

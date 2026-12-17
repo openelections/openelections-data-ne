@@ -17,7 +17,6 @@ Stanton,Stanton B,President,1,LIB,Gary Johnson and James P. Gray,5
 Stanton,Stanton C,President,1,LIB,Gary Johnson and James P. Gray,0
 Stanton,Union Creek,President,1,LIB,Gary Johnson and James P. Gray,2
 Stanton,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
-Stanton,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Stanton,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Stanton,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Stanton,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",144
@@ -37,7 +36,6 @@ Stanton,Stanton B,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",68
 Stanton,Stanton C,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",7
 Stanton,Union Creek,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",15
 Stanton,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Stanton,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Stanton,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Stanton,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Stanton,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,4
@@ -57,7 +55,6 @@ Stanton,Stanton B,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Stanton,Stanton C,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Stanton,Union Creek,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Stanton,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
-Stanton,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Stanton,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Stanton,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
 Stanton,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,291
@@ -77,7 +74,6 @@ Stanton,Stanton B,President,1,REP,Mitt Romney and Paul Ryan,252
 Stanton,Stanton C,President,1,REP,Mitt Romney and Paul Ryan,29
 Stanton,Union Creek,President,1,REP,Mitt Romney and Paul Ryan,39
 Stanton,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
-Stanton,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Stanton,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Stanton,Countywide,Senator,1,REP,Deb Fischer,0
 Stanton,EV/AB,Senator,1,REP,Deb Fischer,301
@@ -97,7 +93,6 @@ Stanton,Stanton B,Senator,1,REP,Deb Fischer,247
 Stanton,Stanton C,Senator,1,REP,Deb Fischer,31
 Stanton,Union Creek,Senator,1,REP,Deb Fischer,46
 Stanton,New/Former Resident,Senator,1,REP,Deb Fischer,0
-Stanton,EV/AB,Senator,1,REP,Deb Fischer,0
 Stanton,Provisional,Senator,1,REP,Deb Fischer,0
 Stanton,Countywide,Senator,1,DEM,Bob Kerrey,0
 Stanton,EV/AB,Senator,1,DEM,Bob Kerrey,144
@@ -117,7 +112,6 @@ Stanton,Stanton B,Senator,1,DEM,Bob Kerrey,81
 Stanton,Stanton C,Senator,1,DEM,Bob Kerrey,5
 Stanton,Union Creek,Senator,1,DEM,Bob Kerrey,13
 Stanton,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
-Stanton,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Stanton,Provisional,Senator,1,DEM,Bob Kerrey,0
 Stanton,Countywide,Representative,1,REP,Jeff Fortenberry,0
 Stanton,EV/AB,Representative,1,REP,Jeff Fortenberry,341
@@ -137,7 +131,6 @@ Stanton,Stanton B,Representative,1,REP,Jeff Fortenberry,283
 Stanton,Stanton C,Representative,1,REP,Jeff Fortenberry,33
 Stanton,Union Creek,Representative,1,REP,Jeff Fortenberry,49
 Stanton,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
-Stanton,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Stanton,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Stanton,Countywide,Representative,1,DEM,Korey L. Reiman,0
 Stanton,EV/AB,Representative,1,DEM,Korey L. Reiman,98
@@ -157,7 +150,6 @@ Stanton,Stanton B,Representative,1,DEM,Korey L. Reiman,41
 Stanton,Stanton C,Representative,1,DEM,Korey L. Reiman,2
 Stanton,Union Creek,Representative,1,DEM,Korey L. Reiman,10
 Stanton,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
-Stanton,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Stanton,Provisional,Representative,1,DEM,Korey L. Reiman,0
 Stanton,Countywide,Legislature,LD0019,NON,William T. Goodpasture,0
 Stanton,EV/AB,Legislature,LD0019,NON,William T. Goodpasture,57
@@ -177,7 +169,6 @@ Stanton,Stanton B,Legislature,LD0019,NON,William T. Goodpasture,0
 Stanton,Stanton C,Legislature,LD0019,NON,William T. Goodpasture,0
 Stanton,Union Creek,Legislature,LD0019,NON,William T. Goodpasture,0
 Stanton,New/Former Resident,Legislature,LD0019,NON,William T. Goodpasture,0
-Stanton,EV/AB,Legislature,LD0019,NON,William T. Goodpasture,0
 Stanton,Provisional,Legislature,LD0019,NON,William T. Goodpasture,0
 Stanton,Countywide,Legislature,LD0019,NON,Jim Scheer,0
 Stanton,EV/AB,Legislature,LD0019,NON,Jim Scheer,84
@@ -197,5 +188,4 @@ Stanton,Stanton B,Legislature,LD0019,NON,Jim Scheer,0
 Stanton,Stanton C,Legislature,LD0019,NON,Jim Scheer,0
 Stanton,Union Creek,Legislature,LD0019,NON,Jim Scheer,0
 Stanton,New/Former Resident,Legislature,LD0019,NON,Jim Scheer,0
-Stanton,EV/AB,Legislature,LD0019,NON,Jim Scheer,0
 Stanton,Provisional,Legislature,LD0019,NON,Jim Scheer,0

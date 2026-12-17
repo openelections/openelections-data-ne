@@ -37,8 +37,6 @@ Dodge,CT/UN,President,1,LIB,Gary Johnson and James P. Gray,5
 Dodge,800 - CUMING PPD,President,1,LIB,Gary Johnson and James P. Gray,0
 Dodge,801 - BURT PPD,President,1,LIB,Gary Johnson and James P. Gray,0
 Dodge,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
-Dodge,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
-Dodge,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Dodge,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Dodge,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dodge,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",1110
@@ -77,8 +75,6 @@ Dodge,Maple Township,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",35
 Dodge,CT/UN,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",117
 Dodge,800 - CUMING PPD,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dodge,801 - BURT PPD,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Dodge,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Dodge,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dodge,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dodge,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dodge,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -119,8 +115,6 @@ Dodge,CT/UN,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Dodge,800 - CUMING PPD,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dodge,801 - BURT PPD,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dodge,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
-Dodge,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
-Dodge,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dodge,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dodge,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
 Dodge,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,1309
@@ -159,8 +153,6 @@ Dodge,Maple Township,President,1,REP,Mitt Romney and Paul Ryan,89
 Dodge,CT/UN,President,1,REP,Mitt Romney and Paul Ryan,273
 Dodge,800 - CUMING PPD,President,1,REP,Mitt Romney and Paul Ryan,0
 Dodge,801 - BURT PPD,President,1,REP,Mitt Romney and Paul Ryan,0
-Dodge,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
-Dodge,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Dodge,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
 Dodge,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Dodge,Countywide,Senator,1,REP,Deb Fischer,0
@@ -201,8 +193,6 @@ Dodge,CT/UN,Senator,1,REP,Deb Fischer,276
 Dodge,800 - CUMING PPD,Senator,1,REP,Deb Fischer,0
 Dodge,801 - BURT PPD,Senator,1,REP,Deb Fischer,0
 Dodge,New/Former Resident,Senator,1,REP,Deb Fischer,0
-Dodge,EV/AB,Senator,1,REP,Deb Fischer,0
-Dodge,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Dodge,Provisional,Senator,1,REP,Deb Fischer,0
 Dodge,Countywide,Senator,1,DEM,Bob Kerrey,0
 Dodge,EV/AB,Senator,1,DEM,Bob Kerrey,1183
@@ -241,8 +231,6 @@ Dodge,Maple Township,Senator,1,DEM,Bob Kerrey,35
 Dodge,CT/UN,Senator,1,DEM,Bob Kerrey,120
 Dodge,800 - CUMING PPD,Senator,1,DEM,Bob Kerrey,0
 Dodge,801 - BURT PPD,Senator,1,DEM,Bob Kerrey,0
-Dodge,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
-Dodge,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Dodge,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Dodge,Provisional,Senator,1,DEM,Bob Kerrey,0
 Dodge,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -283,8 +271,6 @@ Dodge,CT/UN,Representative,1,REP,Jeff Fortenberry,314
 Dodge,800 - CUMING PPD,Representative,1,REP,Jeff Fortenberry,0
 Dodge,801 - BURT PPD,Representative,1,REP,Jeff Fortenberry,0
 Dodge,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
-Dodge,EV/AB,Representative,1,REP,Jeff Fortenberry,0
-Dodge,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Dodge,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Dodge,Countywide,Representative,1,DEM,Korey L. Reiman,0
 Dodge,EV/AB,Representative,1,DEM,Korey L. Reiman,902
@@ -323,8 +309,6 @@ Dodge,Maple Township,Representative,1,DEM,Korey L. Reiman,25
 Dodge,CT/UN,Representative,1,DEM,Korey L. Reiman,58
 Dodge,800 - CUMING PPD,Representative,1,DEM,Korey L. Reiman,0
 Dodge,801 - BURT PPD,Representative,1,DEM,Korey L. Reiman,0
-Dodge,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
-Dodge,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Dodge,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Dodge,Provisional,Representative,1,DEM,Korey L. Reiman,0
 Dodge,Countywide,Legislature,LD0015,NON,Charlie Janssen,0
@@ -365,8 +349,6 @@ Dodge,CT/UN,Legislature,LD0015,NON,Charlie Janssen,274
 Dodge,800 - CUMING PPD,Legislature,LD0015,NON,Charlie Janssen,0
 Dodge,801 - BURT PPD,Legislature,LD0015,NON,Charlie Janssen,0
 Dodge,New/Former Resident,Legislature,LD0015,NON,Charlie Janssen,0
-Dodge,EV/AB,Legislature,LD0015,NON,Charlie Janssen,0
-Dodge,New/Former Resident,Legislature,LD0015,NON,Charlie Janssen,0
 Dodge,Provisional,Legislature,LD0015,NON,Charlie Janssen,0
 Dodge,Countywide,Legislature,LD0015,NON,Mike Petersen,0
 Dodge,EV/AB,Legislature,LD0015,NON,Mike Petersen,867
@@ -405,7 +387,5 @@ Dodge,Maple Township,Legislature,LD0015,NON,Mike Petersen,42
 Dodge,CT/UN,Legislature,LD0015,NON,Mike Petersen,91
 Dodge,800 - CUMING PPD,Legislature,LD0015,NON,Mike Petersen,0
 Dodge,801 - BURT PPD,Legislature,LD0015,NON,Mike Petersen,0
-Dodge,New/Former Resident,Legislature,LD0015,NON,Mike Petersen,0
-Dodge,EV/AB,Legislature,LD0015,NON,Mike Petersen,0
 Dodge,New/Former Resident,Legislature,LD0015,NON,Mike Petersen,0
 Dodge,Provisional,Legislature,LD0015,NON,Mike Petersen,0

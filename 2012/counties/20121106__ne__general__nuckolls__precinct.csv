@@ -9,7 +9,6 @@ Nuckolls,Hardy,President,3,LIB,Gary Johnson and James P. Gray,0
 Nuckolls,Nelson,President,3,LIB,Gary Johnson and James P. Gray,5
 Nuckolls,Spring Creek,President,3,LIB,Gary Johnson and James P. Gray,2
 Nuckolls,Victor,President,3,LIB,Gary Johnson and James P. Gray,6
-Nuckolls,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Nuckolls,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Nuckolls,Provisional,President,3,LIB,Gary Johnson and James P. Gray,3
 Nuckolls,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -22,7 +21,6 @@ Nuckolls,Hardy,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",30
 Nuckolls,Nelson,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",90
 Nuckolls,Spring Creek,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",23
 Nuckolls,Victor,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",58
-Nuckolls,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Nuckolls,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Nuckolls,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",1
 Nuckolls,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -35,7 +33,6 @@ Nuckolls,Hardy,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Nuckolls,Nelson,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Nuckolls,Spring Creek,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Nuckolls,Victor,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
-Nuckolls,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Nuckolls,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Nuckolls,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Nuckolls,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -48,7 +45,6 @@ Nuckolls,Hardy,President,3,REP,Mitt Romney and Paul Ryan,110
 Nuckolls,Nelson,President,3,REP,Mitt Romney and Paul Ryan,301
 Nuckolls,Spring Creek,President,3,REP,Mitt Romney and Paul Ryan,68
 Nuckolls,Victor,President,3,REP,Mitt Romney and Paul Ryan,181
-Nuckolls,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Nuckolls,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Nuckolls,Provisional,President,3,REP,Mitt Romney and Paul Ryan,11
 Nuckolls,Countywide,Senator,3,REP,Deb Fischer,0
@@ -61,7 +57,6 @@ Nuckolls,Hardy,Senator,3,REP,Deb Fischer,107
 Nuckolls,Nelson,Senator,3,REP,Deb Fischer,298
 Nuckolls,Spring Creek,Senator,3,REP,Deb Fischer,69
 Nuckolls,Victor,Senator,3,REP,Deb Fischer,189
-Nuckolls,EV/AB,Senator,3,REP,Deb Fischer,0
 Nuckolls,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Nuckolls,Provisional,Senator,3,REP,Deb Fischer,15
 Nuckolls,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -74,7 +69,6 @@ Nuckolls,Hardy,Senator,3,DEM,Bob Kerrey,31
 Nuckolls,Nelson,Senator,3,DEM,Bob Kerrey,97
 Nuckolls,Spring Creek,Senator,3,DEM,Bob Kerrey,27
 Nuckolls,Victor,Senator,3,DEM,Bob Kerrey,56
-Nuckolls,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Nuckolls,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Nuckolls,Provisional,Senator,3,DEM,Bob Kerrey,3
 Nuckolls,Countywide,Representative,3,REP,Adrian Smith,0
@@ -87,7 +81,6 @@ Nuckolls,Hardy,Representative,3,REP,Adrian Smith,109
 Nuckolls,Nelson,Representative,3,REP,Adrian Smith,296
 Nuckolls,Spring Creek,Representative,3,REP,Adrian Smith,67
 Nuckolls,Victor,Representative,3,REP,Adrian Smith,181
-Nuckolls,EV/AB,Representative,3,REP,Adrian Smith,0
 Nuckolls,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Nuckolls,Provisional,Representative,3,REP,Adrian Smith,13
 Nuckolls,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -100,6 +93,5 @@ Nuckolls,Hardy,Representative,3,DEM,Mark Sullivan,26
 Nuckolls,Nelson,Representative,3,DEM,Mark Sullivan,88
 Nuckolls,Spring Creek,Representative,3,DEM,Mark Sullivan,26
 Nuckolls,Victor,Representative,3,DEM,Mark Sullivan,59
-Nuckolls,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Nuckolls,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Nuckolls,Provisional,Representative,3,DEM,Mark Sullivan,4

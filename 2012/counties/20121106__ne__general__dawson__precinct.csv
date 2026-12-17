@@ -21,7 +21,6 @@ Dawson,Overton,President,3,LIB,Gary Johnson and James P. Gray,10
 Dawson,Platte,President,3,LIB,Gary Johnson and James P. Gray,2
 Dawson,Ringgold,President,3,LIB,Gary Johnson and James P. Gray,3
 Dawson,Woodriver,President,3,LIB,Gary Johnson and James P. Gray,3
-Dawson,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Dawson,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Dawson,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Dawson,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -46,7 +45,6 @@ Dawson,Overton,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",80
 Dawson,Platte,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",61
 Dawson,Ringgold,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",32
 Dawson,Woodriver,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",31
-Dawson,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dawson,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dawson,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dawson,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -71,7 +69,6 @@ Dawson,Overton,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Dawson,Platte,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Dawson,Ringgold,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Dawson,Woodriver,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
-Dawson,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dawson,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dawson,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dawson,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -96,7 +93,6 @@ Dawson,Overton,President,3,REP,Mitt Romney and Paul Ryan,308
 Dawson,Platte,President,3,REP,Mitt Romney and Paul Ryan,170
 Dawson,Ringgold,President,3,REP,Mitt Romney and Paul Ryan,138
 Dawson,Woodriver,President,3,REP,Mitt Romney and Paul Ryan,157
-Dawson,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Dawson,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Dawson,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Dawson,Countywide,Senator,3,REP,Deb Fischer,0
@@ -121,7 +117,6 @@ Dawson,Overton,Senator,3,REP,Deb Fischer,307
 Dawson,Platte,Senator,3,REP,Deb Fischer,170
 Dawson,Ringgold,Senator,3,REP,Deb Fischer,146
 Dawson,Woodriver,Senator,3,REP,Deb Fischer,157
-Dawson,EV/AB,Senator,3,REP,Deb Fischer,0
 Dawson,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Dawson,Provisional,Senator,3,REP,Deb Fischer,0
 Dawson,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -146,7 +141,6 @@ Dawson,Overton,Senator,3,DEM,Bob Kerrey,94
 Dawson,Platte,Senator,3,DEM,Bob Kerrey,63
 Dawson,Ringgold,Senator,3,DEM,Bob Kerrey,31
 Dawson,Woodriver,Senator,3,DEM,Bob Kerrey,34
-Dawson,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Dawson,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Dawson,Provisional,Senator,3,DEM,Bob Kerrey,0
 Dawson,Countywide,Representative,3,REP,Adrian Smith,0
@@ -171,7 +165,6 @@ Dawson,Overton,Representative,3,REP,Adrian Smith,345
 Dawson,Platte,Representative,3,REP,Adrian Smith,186
 Dawson,Ringgold,Representative,3,REP,Adrian Smith,154
 Dawson,Woodriver,Representative,3,REP,Adrian Smith,165
-Dawson,EV/AB,Representative,3,REP,Adrian Smith,0
 Dawson,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Dawson,Provisional,Representative,3,REP,Adrian Smith,0
 Dawson,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -196,6 +189,5 @@ Dawson,Overton,Representative,3,DEM,Mark Sullivan,55
 Dawson,Platte,Representative,3,DEM,Mark Sullivan,45
 Dawson,Ringgold,Representative,3,DEM,Mark Sullivan,19
 Dawson,Woodriver,Representative,3,DEM,Mark Sullivan,26
-Dawson,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Dawson,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Dawson,Provisional,Representative,3,DEM,Mark Sullivan,0

@@ -16,7 +16,6 @@ Washington,Fontanelle,President,1,LIB,Gary Johnson and James P. Gray,6
 Washington,Arlington,President,1,LIB,Gary Johnson and James P. Gray,5
 Washington,Arbor,President,1,LIB,Gary Johnson and James P. Gray,8
 Washington,Northview,President,1,LIB,Gary Johnson and James P. Gray,7
-Washington,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Washington,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Washington,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Washington,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -36,7 +35,6 @@ Washington,Fontanelle,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",67
 Washington,Arlington,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",200
 Washington,Arbor,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",158
 Washington,Northview,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",179
-Washington,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Washington,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",3
 Washington,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Washington,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -56,7 +54,6 @@ Washington,Fontanelle,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Washington,Arlington,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Washington,Arbor,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Washington,Northview,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
-Washington,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Washington,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Washington,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Washington,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -76,7 +73,6 @@ Washington,Fontanelle,President,1,REP,Mitt Romney and Paul Ryan,401
 Washington,Arlington,President,1,REP,Mitt Romney and Paul Ryan,506
 Washington,Arbor,President,1,REP,Mitt Romney and Paul Ryan,337
 Washington,Northview,President,1,REP,Mitt Romney and Paul Ryan,360
-Washington,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Washington,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,1
 Washington,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Washington,Countywide,Senator,1,REP,Deb Fischer,0
@@ -96,7 +92,6 @@ Washington,Fontanelle,Senator,1,REP,Deb Fischer,396
 Washington,Arlington,Senator,1,REP,Deb Fischer,487
 Washington,Arbor,Senator,1,REP,Deb Fischer,324
 Washington,Northview,Senator,1,REP,Deb Fischer,346
-Washington,EV/AB,Senator,1,REP,Deb Fischer,0
 Washington,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Washington,Provisional,Senator,1,REP,Deb Fischer,0
 Washington,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -116,7 +111,6 @@ Washington,Fontanelle,Senator,1,DEM,Bob Kerrey,80
 Washington,Arlington,Senator,1,DEM,Bob Kerrey,234
 Washington,Arbor,Senator,1,DEM,Bob Kerrey,175
 Washington,Northview,Senator,1,DEM,Bob Kerrey,208
-Washington,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Washington,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Washington,Provisional,Senator,1,DEM,Bob Kerrey,0
 Washington,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -136,7 +130,6 @@ Washington,Fontanelle,Representative,1,REP,Jeff Fortenberry,414
 Washington,Arlington,Representative,1,REP,Jeff Fortenberry,583
 Washington,Arbor,Representative,1,REP,Jeff Fortenberry,377
 Washington,Northview,Representative,1,REP,Jeff Fortenberry,405
-Washington,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Washington,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Washington,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Washington,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -156,6 +149,5 @@ Washington,Fontanelle,Representative,1,DEM,Korey L. Reiman,55
 Washington,Arlington,Representative,1,DEM,Korey L. Reiman,121
 Washington,Arbor,Representative,1,DEM,Korey L. Reiman,99
 Washington,Northview,Representative,1,DEM,Korey L. Reiman,132
-Washington,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Washington,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Washington,Provisional,Representative,1,DEM,Korey L. Reiman,0

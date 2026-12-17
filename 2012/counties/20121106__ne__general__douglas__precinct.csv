@@ -217,7 +217,6 @@ Douglas,08-46,President,2,LIB,Gary Johnson and James P. Gray,13
 Douglas,08-47,President,2,LIB,Gary Johnson and James P. Gray,20
 Douglas,08-48,President,2,LIB,Gary Johnson and James P. Gray,16
 Douglas,08-49,President,2,LIB,Gary Johnson and James P. Gray,8
-Douglas,EV/AB,President,2,LIB,Gary Johnson and James P. Gray,0
 Douglas,New/Former Resident,President,2,LIB,Gary Johnson and James P. Gray,0
 Douglas,Provisional,President,2,LIB,Gary Johnson and James P. Gray,0
 Douglas,Countywide,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -438,7 +437,6 @@ Douglas,08-46,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",540
 Douglas,08-47,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",576
 Douglas,08-48,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",315
 Douglas,08-49,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",294
-Douglas,EV/AB,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Douglas,New/Former Resident,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",9
 Douglas,Provisional,President,2,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Douglas,Countywide,President,2,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -659,7 +657,6 @@ Douglas,08-46,President,2,ZZZ,Randall A. Terry and Marjorie Smith,2
 Douglas,08-47,President,2,ZZZ,Randall A. Terry and Marjorie Smith,2
 Douglas,08-48,President,2,ZZZ,Randall A. Terry and Marjorie Smith,2
 Douglas,08-49,President,2,ZZZ,Randall A. Terry and Marjorie Smith,0
-Douglas,EV/AB,President,2,ZZZ,Randall A. Terry and Marjorie Smith,0
 Douglas,New/Former Resident,President,2,ZZZ,Randall A. Terry and Marjorie Smith,0
 Douglas,Provisional,President,2,ZZZ,Randall A. Terry and Marjorie Smith,0
 Douglas,Countywide,President,2,REP,Mitt Romney and Paul Ryan,0
@@ -880,7 +877,6 @@ Douglas,08-46,President,2,REP,Mitt Romney and Paul Ryan,947
 Douglas,08-47,President,2,REP,Mitt Romney and Paul Ryan,956
 Douglas,08-48,President,2,REP,Mitt Romney and Paul Ryan,1184
 Douglas,08-49,President,2,REP,Mitt Romney and Paul Ryan,306
-Douglas,EV/AB,President,2,REP,Mitt Romney and Paul Ryan,0
 Douglas,New/Former Resident,President,2,REP,Mitt Romney and Paul Ryan,2
 Douglas,Provisional,President,2,REP,Mitt Romney and Paul Ryan,0
 Douglas,Countywide,Senator,2,REP,Deb Fischer,0
@@ -1101,7 +1097,6 @@ Douglas,08-46,Senator,2,REP,Deb Fischer,846
 Douglas,08-47,Senator,2,REP,Deb Fischer,880
 Douglas,08-48,Senator,2,REP,Deb Fischer,1124
 Douglas,08-49,Senator,2,REP,Deb Fischer,284
-Douglas,EV/AB,Senator,2,REP,Deb Fischer,0
 Douglas,New/Former Resident,Senator,2,REP,Deb Fischer,0
 Douglas,Provisional,Senator,2,REP,Deb Fischer,0
 Douglas,Countywide,Senator,2,DEM,Bob Kerrey,0
@@ -1322,7 +1317,6 @@ Douglas,08-46,Senator,2,DEM,Bob Kerrey,633
 Douglas,08-47,Senator,2,DEM,Bob Kerrey,656
 Douglas,08-48,Senator,2,DEM,Bob Kerrey,383
 Douglas,08-49,Senator,2,DEM,Bob Kerrey,307
-Douglas,EV/AB,Senator,2,DEM,Bob Kerrey,0
 Douglas,New/Former Resident,Senator,2,DEM,Bob Kerrey,0
 Douglas,Provisional,Senator,2,DEM,Bob Kerrey,0
 Douglas,Countywide,Representative,2,DEM,John W. Ewing Jr.,0
@@ -1543,7 +1537,6 @@ Douglas,08-46,Representative,2,DEM,John W. Ewing Jr.,560
 Douglas,08-47,Representative,2,DEM,John W. Ewing Jr.,586
 Douglas,08-48,Representative,2,DEM,John W. Ewing Jr.,397
 Douglas,08-49,Representative,2,DEM,John W. Ewing Jr.,298
-Douglas,EV/AB,Representative,2,DEM,John W. Ewing Jr.,0
 Douglas,New/Former Resident,Representative,2,DEM,John W. Ewing Jr.,0
 Douglas,Provisional,Representative,2,DEM,John W. Ewing Jr.,0
 Douglas,Countywide,Representative,2,REP,Lee Terry,0
@@ -1764,7 +1757,6 @@ Douglas,08-46,Representative,2,REP,Lee Terry,909
 Douglas,08-47,Representative,2,REP,Lee Terry,939
 Douglas,08-48,Representative,2,REP,Lee Terry,1093
 Douglas,08-49,Representative,2,REP,Lee Terry,291
-Douglas,EV/AB,Representative,2,REP,Lee Terry,0
 Douglas,New/Former Resident,Representative,2,REP,Lee Terry,0
 Douglas,Provisional,Representative,2,REP,Lee Terry,0
 Douglas,Countywide,Legislature,LD0005,NON,Heath Mello,0
@@ -1985,7 +1977,6 @@ Douglas,08-46,Legislature,LD0005,NON,Heath Mello,0
 Douglas,08-47,Legislature,LD0005,NON,Heath Mello,0
 Douglas,08-48,Legislature,LD0005,NON,Heath Mello,0
 Douglas,08-49,Legislature,LD0005,NON,Heath Mello,0
-Douglas,EV/AB,Legislature,LD0005,NON,Heath Mello,0
 Douglas,New/Former Resident,Legislature,LD0005,NON,Heath Mello,0
 Douglas,Provisional,Legislature,LD0005,NON,Heath Mello,0
 Douglas,Countywide,Legislature,LD0007,NON,Christopher N. Geary,0
@@ -2206,7 +2197,6 @@ Douglas,08-46,Legislature,LD0007,NON,Christopher N. Geary,0
 Douglas,08-47,Legislature,LD0007,NON,Christopher N. Geary,0
 Douglas,08-48,Legislature,LD0007,NON,Christopher N. Geary,0
 Douglas,08-49,Legislature,LD0007,NON,Christopher N. Geary,0
-Douglas,EV/AB,Legislature,LD0007,NON,Christopher N. Geary,0
 Douglas,New/Former Resident,Legislature,LD0007,NON,Christopher N. Geary,0
 Douglas,Provisional,Legislature,LD0007,NON,Christopher N. Geary,0
 Douglas,Countywide,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
@@ -2427,7 +2417,6 @@ Douglas,08-46,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
 Douglas,08-47,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
 Douglas,08-48,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
 Douglas,08-49,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
-Douglas,EV/AB,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
 Douglas,New/Former Resident,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
 Douglas,Provisional,Legislature,LD0007,NON,Jeremiah J. Nordquist,0
 Douglas,Countywide,Legislature,LD0009,NON,Erica Fish,0
@@ -2648,7 +2637,6 @@ Douglas,08-46,Legislature,LD0009,NON,Erica Fish,0
 Douglas,08-47,Legislature,LD0009,NON,Erica Fish,0
 Douglas,08-48,Legislature,LD0009,NON,Erica Fish,0
 Douglas,08-49,Legislature,LD0009,NON,Erica Fish,0
-Douglas,EV/AB,Legislature,LD0009,NON,Erica Fish,0
 Douglas,New/Former Resident,Legislature,LD0009,NON,Erica Fish,0
 Douglas,Provisional,Legislature,LD0009,NON,Erica Fish,0
 Douglas,Countywide,Legislature,LD0009,NON,Sara Howard,0
@@ -2869,7 +2857,6 @@ Douglas,08-46,Legislature,LD0009,NON,Sara Howard,0
 Douglas,08-47,Legislature,LD0009,NON,Sara Howard,0
 Douglas,08-48,Legislature,LD0009,NON,Sara Howard,0
 Douglas,08-49,Legislature,LD0009,NON,Sara Howard,0
-Douglas,EV/AB,Legislature,LD0009,NON,Sara Howard,0
 Douglas,New/Former Resident,Legislature,LD0009,NON,Sara Howard,0
 Douglas,Provisional,Legislature,LD0009,NON,Sara Howard,0
 Douglas,Countywide,Legislature,LD0011,NON,Ernie Chambers,0
@@ -3090,7 +3077,6 @@ Douglas,08-46,Legislature,LD0011,NON,Ernie Chambers,0
 Douglas,08-47,Legislature,LD0011,NON,Ernie Chambers,0
 Douglas,08-48,Legislature,LD0011,NON,Ernie Chambers,0
 Douglas,08-49,Legislature,LD0011,NON,Ernie Chambers,0
-Douglas,EV/AB,Legislature,LD0011,NON,Ernie Chambers,0
 Douglas,New/Former Resident,Legislature,LD0011,NON,Ernie Chambers,0
 Douglas,Provisional,Legislature,LD0011,NON,Ernie Chambers,0
 Douglas,Countywide,Legislature,LD0011,NON,Brenda J. Council,0
@@ -3311,7 +3297,6 @@ Douglas,08-46,Legislature,LD0011,NON,Brenda J. Council,0
 Douglas,08-47,Legislature,LD0011,NON,Brenda J. Council,0
 Douglas,08-48,Legislature,LD0011,NON,Brenda J. Council,0
 Douglas,08-49,Legislature,LD0011,NON,Brenda J. Council,0
-Douglas,EV/AB,Legislature,LD0011,NON,Brenda J. Council,0
 Douglas,New/Former Resident,Legislature,LD0011,NON,Brenda J. Council,0
 Douglas,Provisional,Legislature,LD0011,NON,Brenda J. Council,0
 Douglas,Countywide,Legislature,LD0013,NON,Timothy Ashford,0
@@ -3532,7 +3517,6 @@ Douglas,08-46,Legislature,LD0013,NON,Timothy Ashford,0
 Douglas,08-47,Legislature,LD0013,NON,Timothy Ashford,0
 Douglas,08-48,Legislature,LD0013,NON,Timothy Ashford,0
 Douglas,08-49,Legislature,LD0013,NON,Timothy Ashford,0
-Douglas,EV/AB,Legislature,LD0013,NON,Timothy Ashford,0
 Douglas,New/Former Resident,Legislature,LD0013,NON,Timothy Ashford,0
 Douglas,Provisional,Legislature,LD0013,NON,Timothy Ashford,0
 Douglas,Countywide,Legislature,LD0013,NON,Tanya Cook,0
@@ -3753,7 +3737,6 @@ Douglas,08-46,Legislature,LD0013,NON,Tanya Cook,0
 Douglas,08-47,Legislature,LD0013,NON,Tanya Cook,0
 Douglas,08-48,Legislature,LD0013,NON,Tanya Cook,0
 Douglas,08-49,Legislature,LD0013,NON,Tanya Cook,0
-Douglas,EV/AB,Legislature,LD0013,NON,Tanya Cook,0
 Douglas,New/Former Resident,Legislature,LD0013,NON,Tanya Cook,0
 Douglas,Provisional,Legislature,LD0013,NON,Tanya Cook,0
 Douglas,Countywide,Legislature,LD0031,NON,Rick Kolowski,0
@@ -3974,7 +3957,6 @@ Douglas,08-46,Legislature,LD0031,NON,Rick Kolowski,0
 Douglas,08-47,Legislature,LD0031,NON,Rick Kolowski,0
 Douglas,08-48,Legislature,LD0031,NON,Rick Kolowski,0
 Douglas,08-49,Legislature,LD0031,NON,Rick Kolowski,0
-Douglas,EV/AB,Legislature,LD0031,NON,Rick Kolowski,0
 Douglas,New/Former Resident,Legislature,LD0031,NON,Rick Kolowski,0
 Douglas,Provisional,Legislature,LD0031,NON,Rick Kolowski,0
 Douglas,Countywide,Legislature,LD0031,NON,Acela Turco,0
@@ -4195,7 +4177,6 @@ Douglas,08-46,Legislature,LD0031,NON,Acela Turco,0
 Douglas,08-47,Legislature,LD0031,NON,Acela Turco,0
 Douglas,08-48,Legislature,LD0031,NON,Acela Turco,0
 Douglas,08-49,Legislature,LD0031,NON,Acela Turco,0
-Douglas,EV/AB,Legislature,LD0031,NON,Acela Turco,0
 Douglas,New/Former Resident,Legislature,LD0031,NON,Acela Turco,0
 Douglas,Provisional,Legislature,LD0031,NON,Acela Turco,0
 Douglas,Countywide,Legislature,LD0039,NON,Judy M. Domina,0
@@ -4416,7 +4397,6 @@ Douglas,08-46,Legislature,LD0039,NON,Judy M. Domina,488
 Douglas,08-47,Legislature,LD0039,NON,Judy M. Domina,520
 Douglas,08-48,Legislature,LD0039,NON,Judy M. Domina,468
 Douglas,08-49,Legislature,LD0039,NON,Judy M. Domina,0
-Douglas,EV/AB,Legislature,LD0039,NON,Judy M. Domina,0
 Douglas,New/Former Resident,Legislature,LD0039,NON,Judy M. Domina,0
 Douglas,Provisional,Legislature,LD0039,NON,Judy M. Domina,0
 Douglas,Countywide,Legislature,LD0039,NON,Beau McCoy,0
@@ -4637,6 +4617,5 @@ Douglas,08-46,Legislature,LD0039,NON,Beau McCoy,603
 Douglas,08-47,Legislature,LD0039,NON,Beau McCoy,703
 Douglas,08-48,Legislature,LD0039,NON,Beau McCoy,753
 Douglas,08-49,Legislature,LD0039,NON,Beau McCoy,0
-Douglas,EV/AB,Legislature,LD0039,NON,Beau McCoy,0
 Douglas,New/Former Resident,Legislature,LD0039,NON,Beau McCoy,0
 Douglas,Provisional,Legislature,LD0039,NON,Beau McCoy,0

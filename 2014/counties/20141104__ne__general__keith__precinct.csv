@@ -12,7 +12,6 @@ Keith,LONERGAN,U.S. Senate,3,DEM,Dave Domina,17
 Keith,PAXTON,U.S. Senate,3,DEM,Dave Domina,33
 Keith,RURAL OGALLALA,U.S. Senate,3,DEM,Dave Domina,37
 Keith,WHITETAIL,U.S. Senate,3,DEM,Dave Domina,19
-Keith,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Keith,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Keith,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Keith,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,15
@@ -27,7 +26,6 @@ Keith,LONERGAN,U.S. Senate,3,,Jim Jenkins,6
 Keith,PAXTON,U.S. Senate,3,,Jim Jenkins,14
 Keith,RURAL OGALLALA,U.S. Senate,3,,Jim Jenkins,12
 Keith,WHITETAIL,U.S. Senate,3,,Jim Jenkins,6
-Keith,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Keith,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Keith,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Keith,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,275
@@ -42,7 +40,6 @@ Keith,LONERGAN,U.S. Senate,3,REP,Ben Sasse,78
 Keith,PAXTON,U.S. Senate,3,REP,Ben Sasse,257
 Keith,RURAL OGALLALA,U.S. Senate,3,REP,Ben Sasse,206
 Keith,WHITETAIL,U.S. Senate,3,REP,Ben Sasse,67
-Keith,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Keith,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Keith,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Keith,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,5
@@ -57,7 +54,6 @@ Keith,LONERGAN,U.S. Senate,3,,Todd F. Watson,2
 Keith,PAXTON,U.S. Senate,3,,Todd F. Watson,1
 Keith,RURAL OGALLALA,U.S. Senate,3,,Todd F. Watson,4
 Keith,WHITETAIL,U.S. Senate,3,,Todd F. Watson,4
-Keith,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Keith,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Keith,Countywide,U.S. House,3,REP,Adrian Smith,0
 Keith,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,278
@@ -72,7 +68,6 @@ Keith,LONERGAN,U.S. House,3,REP,Adrian Smith,80
 Keith,PAXTON,U.S. House,3,REP,Adrian Smith,265
 Keith,RURAL OGALLALA,U.S. House,3,REP,Adrian Smith,211
 Keith,WHITETAIL,U.S. House,3,REP,Adrian Smith,77
-Keith,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Keith,Provisional,U.S. House,3,REP,Adrian Smith,0
 Keith,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Keith,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,47
@@ -87,7 +82,6 @@ Keith,LONERGAN,U.S. House,3,DEM,Mark Sullivan,21
 Keith,PAXTON,U.S. House,3,DEM,Mark Sullivan,37
 Keith,RURAL OGALLALA,U.S. House,3,DEM,Mark Sullivan,49
 Keith,WHITETAIL,U.S. House,3,DEM,Mark Sullivan,21
-Keith,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Keith,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Keith,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Keith,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,46
@@ -102,7 +96,6 @@ Keith,LONERGAN,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,22
 Keith,PAXTON,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,55
 Keith,RURAL OGALLALA,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,56
 Keith,WHITETAIL,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,29
-Keith,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Keith,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Keith,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Keith,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,272
@@ -117,7 +110,6 @@ Keith,LONERGAN,Governor,3,REP,Pete Ricketts and Mike Foley,75
 Keith,PAXTON,Governor,3,REP,Pete Ricketts and Mike Foley,240
 Keith,RURAL OGALLALA,Governor,3,REP,Pete Ricketts and Mike Foley,193
 Keith,WHITETAIL,Governor,3,REP,Pete Ricketts and Mike Foley,63
-Keith,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Keith,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Keith,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Keith,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,10
@@ -132,7 +124,6 @@ Keith,LONERGAN,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Keith,PAXTON,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,7
 Keith,RURAL OGALLALA,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
 Keith,WHITETAIL,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,5
-Keith,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Keith,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Keith,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Keith,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,41
@@ -147,7 +138,6 @@ Keith,LONERGAN,Secretary of State,3,LIB,Ben Backus,22
 Keith,PAXTON,Secretary of State,3,LIB,Ben Backus,24
 Keith,RURAL OGALLALA,Secretary of State,3,LIB,Ben Backus,36
 Keith,WHITETAIL,Secretary of State,3,LIB,Ben Backus,21
-Keith,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Keith,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Keith,Countywide,Secretary of State,3,REP,John A. Gale,0
 Keith,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,277
@@ -162,7 +152,6 @@ Keith,LONERGAN,Secretary of State,3,REP,John A. Gale,78
 Keith,PAXTON,Secretary of State,3,REP,John A. Gale,264
 Keith,RURAL OGALLALA,Secretary of State,3,REP,John A. Gale,214
 Keith,WHITETAIL,Secretary of State,3,REP,John A. Gale,71
-Keith,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Keith,Provisional,Secretary of State,3,REP,John A. Gale,0
 Keith,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Keith,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,13
@@ -177,7 +166,6 @@ Keith,LONERGAN,State Treasurer,3,LIB,Michael Knebel,5
 Keith,PAXTON,State Treasurer,3,LIB,Michael Knebel,8
 Keith,RURAL OGALLALA,State Treasurer,3,LIB,Michael Knebel,15
 Keith,WHITETAIL,State Treasurer,3,LIB,Michael Knebel,6
-Keith,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Keith,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Keith,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Keith,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,37
@@ -192,7 +180,6 @@ Keith,LONERGAN,State Treasurer,3,DEM,Michael J. O'Hara,19
 Keith,PAXTON,State Treasurer,3,DEM,Michael J. O'Hara,25
 Keith,RURAL OGALLALA,State Treasurer,3,DEM,Michael J. O'Hara,36
 Keith,WHITETAIL,State Treasurer,3,DEM,Michael J. O'Hara,20
-Keith,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Keith,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Keith,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Keith,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,277
@@ -207,7 +194,6 @@ Keith,LONERGAN,State Treasurer,3,REP,Don Stenberg,78
 Keith,PAXTON,State Treasurer,3,REP,Don Stenberg,261
 Keith,RURAL OGALLALA,State Treasurer,3,REP,Don Stenberg,205
 Keith,WHITETAIL,State Treasurer,3,REP,Don Stenberg,69
-Keith,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Keith,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Keith,Countywide,Attorney General,3,REP,Doug Peterson,0
 Keith,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,272
@@ -222,7 +208,6 @@ Keith,LONERGAN,Attorney General,3,REP,Doug Peterson,79
 Keith,PAXTON,Attorney General,3,REP,Doug Peterson,238
 Keith,RURAL OGALLALA,Attorney General,3,REP,Doug Peterson,199
 Keith,WHITETAIL,Attorney General,3,REP,Doug Peterson,71
-Keith,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Keith,Provisional,Attorney General,3,REP,Doug Peterson,0
 Keith,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Keith,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,49
@@ -237,7 +222,6 @@ Keith,LONERGAN,Attorney General,3,DEM,Janet Stewart,20
 Keith,PAXTON,Attorney General,3,DEM,Janet Stewart,47
 Keith,RURAL OGALLALA,Attorney General,3,DEM,Janet Stewart,49
 Keith,WHITETAIL,Attorney General,3,DEM,Janet Stewart,23
-Keith,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Keith,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Keith,Countywide,Auditor,3,REP,Charlie Janssen,0
 Keith,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,248
@@ -252,7 +236,6 @@ Keith,LONERGAN,Auditor,3,REP,Charlie Janssen,76
 Keith,PAXTON,Auditor,3,REP,Charlie Janssen,216
 Keith,RURAL OGALLALA,Auditor,3,REP,Charlie Janssen,182
 Keith,WHITETAIL,Auditor,3,REP,Charlie Janssen,67
-Keith,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Keith,Provisional,Auditor,3,REP,Charlie Janssen,0
 Keith,Countywide,Auditor,3,DEM,Amanda McGill,0
 Keith,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,63
@@ -267,5 +250,4 @@ Keith,LONERGAN,Auditor,3,DEM,Amanda McGill,21
 Keith,PAXTON,Auditor,3,DEM,Amanda McGill,52
 Keith,RURAL OGALLALA,Auditor,3,DEM,Amanda McGill,62
 Keith,WHITETAIL,Auditor,3,DEM,Amanda McGill,26
-Keith,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Keith,Provisional,Auditor,3,DEM,Amanda McGill,0

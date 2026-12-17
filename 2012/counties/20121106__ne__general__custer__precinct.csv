@@ -40,7 +40,6 @@ Custer,Woodriver,President,3,LIB,Gary Johnson and James P. Gray,4
 Custer,Wayne,President,3,LIB,Gary Johnson and James P. Gray,0
 Custer,Broken Bow Northwest,President,3,LIB,Gary Johnson and James P. Gray,6
 Custer,Broken Bow South Rural,President,3,LIB,Gary Johnson and James P. Gray,2
-Custer,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Custer,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Custer,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Custer,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -84,7 +83,6 @@ Custer,Woodriver,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",16
 Custer,Wayne,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",1
 Custer,Broken Bow Northwest,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",87
 Custer,Broken Bow South Rural,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",30
-Custer,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Custer,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Custer,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Custer,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -128,7 +126,6 @@ Custer,Woodriver,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Custer,Wayne,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Custer,Broken Bow Northwest,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Custer,Broken Bow South Rural,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Custer,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Custer,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Custer,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Custer,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -172,7 +169,6 @@ Custer,Woodriver,President,3,REP,Mitt Romney and Paul Ryan,106
 Custer,Wayne,President,3,REP,Mitt Romney and Paul Ryan,41
 Custer,Broken Bow Northwest,President,3,REP,Mitt Romney and Paul Ryan,288
 Custer,Broken Bow South Rural,President,3,REP,Mitt Romney and Paul Ryan,147
-Custer,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Custer,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Custer,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Custer,Countywide,Senator,3,REP,Deb Fischer,0
@@ -216,7 +212,6 @@ Custer,Woodriver,Senator,3,REP,Deb Fischer,106
 Custer,Wayne,Senator,3,REP,Deb Fischer,41
 Custer,Broken Bow Northwest,Senator,3,REP,Deb Fischer,304
 Custer,Broken Bow South Rural,Senator,3,REP,Deb Fischer,143
-Custer,EV/AB,Senator,3,REP,Deb Fischer,0
 Custer,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Custer,Provisional,Senator,3,REP,Deb Fischer,0
 Custer,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -260,7 +255,6 @@ Custer,Woodriver,Senator,3,DEM,Bob Kerrey,19
 Custer,Wayne,Senator,3,DEM,Bob Kerrey,2
 Custer,Broken Bow Northwest,Senator,3,DEM,Bob Kerrey,73
 Custer,Broken Bow South Rural,Senator,3,DEM,Bob Kerrey,31
-Custer,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Custer,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Custer,Provisional,Senator,3,DEM,Bob Kerrey,0
 Custer,Countywide,Representative,3,REP,Adrian Smith,0
@@ -304,7 +298,6 @@ Custer,Woodriver,Representative,3,REP,Adrian Smith,108
 Custer,Wayne,Representative,3,REP,Adrian Smith,41
 Custer,Broken Bow Northwest,Representative,3,REP,Adrian Smith,311
 Custer,Broken Bow South Rural,Representative,3,REP,Adrian Smith,150
-Custer,EV/AB,Representative,3,REP,Adrian Smith,0
 Custer,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Custer,Provisional,Representative,3,REP,Adrian Smith,0
 Custer,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -348,6 +341,5 @@ Custer,Woodriver,Representative,3,DEM,Mark Sullivan,17
 Custer,Wayne,Representative,3,DEM,Mark Sullivan,1
 Custer,Broken Bow Northwest,Representative,3,DEM,Mark Sullivan,70
 Custer,Broken Bow South Rural,Representative,3,DEM,Mark Sullivan,27
-Custer,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Custer,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Custer,Provisional,Representative,3,DEM,Mark Sullivan,0

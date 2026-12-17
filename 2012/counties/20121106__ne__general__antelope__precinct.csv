@@ -14,7 +14,6 @@ Antelope,Elgin Precinct,President,3,LIB,Gary Johnson and James P. Gray,2
 Antelope,Royal Precinct,President,3,LIB,Gary Johnson and James P. Gray,0
 Antelope,Clearwater Precinct,President,3,LIB,Gary Johnson and James P. Gray,2
 Antelope,Orchard Precinct,President,3,LIB,Gary Johnson and James P. Gray,6
-Antelope,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Antelope,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Antelope,Provisional,President,3,LIB,Gary Johnson and James P. Gray,1
 Antelope,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -32,7 +31,6 @@ Antelope,Elgin Precinct,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",
 Antelope,Royal Precinct,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",16
 Antelope,Clearwater Precinct,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",43
 Antelope,Orchard Precinct,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",38
-Antelope,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Antelope,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Antelope,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Antelope,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -50,7 +48,6 @@ Antelope,Elgin Precinct,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Antelope,Royal Precinct,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Antelope,Clearwater Precinct,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Antelope,Orchard Precinct,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Antelope,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Antelope,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Antelope,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Antelope,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -68,7 +65,6 @@ Antelope,Elgin Precinct,President,3,REP,Mitt Romney and Paul Ryan,158
 Antelope,Royal Precinct,President,3,REP,Mitt Romney and Paul Ryan,92
 Antelope,Clearwater Precinct,President,3,REP,Mitt Romney and Paul Ryan,285
 Antelope,Orchard Precinct,President,3,REP,Mitt Romney and Paul Ryan,210
-Antelope,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Antelope,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Antelope,Provisional,President,3,REP,Mitt Romney and Paul Ryan,15
 Antelope,Countywide,Senator,3,REP,Deb Fischer,0
@@ -86,7 +82,6 @@ Antelope,Elgin Precinct,Senator,3,REP,Deb Fischer,157
 Antelope,Royal Precinct,Senator,3,REP,Deb Fischer,91
 Antelope,Clearwater Precinct,Senator,3,REP,Deb Fischer,283
 Antelope,Orchard Precinct,Senator,3,REP,Deb Fischer,223
-Antelope,EV/AB,Senator,3,REP,Deb Fischer,0
 Antelope,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Antelope,Provisional,Senator,3,REP,Deb Fischer,14
 Antelope,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -104,7 +99,6 @@ Antelope,Elgin Precinct,Senator,3,DEM,Bob Kerrey,24
 Antelope,Royal Precinct,Senator,3,DEM,Bob Kerrey,19
 Antelope,Clearwater Precinct,Senator,3,DEM,Bob Kerrey,47
 Antelope,Orchard Precinct,Senator,3,DEM,Bob Kerrey,29
-Antelope,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Antelope,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Antelope,Provisional,Senator,3,DEM,Bob Kerrey,2
 Antelope,Countywide,Representative,3,REP,Adrian Smith,0
@@ -122,7 +116,6 @@ Antelope,Elgin Precinct,Representative,3,REP,Adrian Smith,157
 Antelope,Royal Precinct,Representative,3,REP,Adrian Smith,85
 Antelope,Clearwater Precinct,Representative,3,REP,Adrian Smith,278
 Antelope,Orchard Precinct,Representative,3,REP,Adrian Smith,215
-Antelope,EV/AB,Representative,3,REP,Adrian Smith,0
 Antelope,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Antelope,Provisional,Representative,3,REP,Adrian Smith,10
 Antelope,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -140,7 +133,6 @@ Antelope,Elgin Precinct,Representative,3,DEM,Mark Sullivan,20
 Antelope,Royal Precinct,Representative,3,DEM,Mark Sullivan,20
 Antelope,Clearwater Precinct,Representative,3,DEM,Mark Sullivan,29
 Antelope,Orchard Precinct,Representative,3,DEM,Mark Sullivan,33
-Antelope,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Antelope,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Antelope,Provisional,Representative,3,DEM,Mark Sullivan,2
 Antelope,Countywide,Legislature,LD0041,NON,Brook Curtiss,0
@@ -158,7 +150,6 @@ Antelope,Elgin Precinct,Legislature,LD0041,NON,Brook Curtiss,26
 Antelope,Royal Precinct,Legislature,LD0041,NON,Brook Curtiss,26
 Antelope,Clearwater Precinct,Legislature,LD0041,NON,Brook Curtiss,39
 Antelope,Orchard Precinct,Legislature,LD0041,NON,Brook Curtiss,47
-Antelope,EV/AB,Legislature,LD0041,NON,Brook Curtiss,0
 Antelope,New/Former Resident,Legislature,LD0041,NON,Brook Curtiss,0
 Antelope,Provisional,Legislature,LD0041,NON,Brook Curtiss,2
 Antelope,Countywide,Legislature,LD0041,NON,Kate Sullivan,0
@@ -176,6 +167,5 @@ Antelope,Elgin Precinct,Legislature,LD0041,NON,Kate Sullivan,148
 Antelope,Royal Precinct,Legislature,LD0041,NON,Kate Sullivan,74
 Antelope,Clearwater Precinct,Legislature,LD0041,NON,Kate Sullivan,232
 Antelope,Orchard Precinct,Legislature,LD0041,NON,Kate Sullivan,188
-Antelope,EV/AB,Legislature,LD0041,NON,Kate Sullivan,0
 Antelope,New/Former Resident,Legislature,LD0041,NON,Kate Sullivan,0
 Antelope,Provisional,Legislature,LD0041,NON,Kate Sullivan,9

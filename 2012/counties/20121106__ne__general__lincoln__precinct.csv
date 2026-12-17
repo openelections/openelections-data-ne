@@ -25,7 +25,6 @@ Lincoln,OSGOOD,President,3,LIB,Gary Johnson and James P. Gray,16
 Lincoln,SELLERS,President,3,LIB,Gary Johnson and James P. Gray,2
 Lincoln,SUTHERLAND,President,3,LIB,Gary Johnson and James P. Gray,17
 Lincoln,WALLACE,President,3,LIB,Gary Johnson and James P. Gray,1
-Lincoln,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Lincoln,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Lincoln,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Lincoln,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -54,7 +53,6 @@ Lincoln,OSGOOD,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",116
 Lincoln,SELLERS,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",71
 Lincoln,SUTHERLAND,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",141
 Lincoln,WALLACE,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",29
-Lincoln,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Lincoln,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Lincoln,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Lincoln,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -83,7 +81,6 @@ Lincoln,OSGOOD,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Lincoln,SELLERS,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Lincoln,SUTHERLAND,President,3,ZZZ,Randall A. Terry and Marjorie Smith,4
 Lincoln,WALLACE,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Lincoln,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Lincoln,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Lincoln,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Lincoln,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -112,7 +109,6 @@ Lincoln,OSGOOD,President,3,REP,Mitt Romney and Paul Ryan,641
 Lincoln,SELLERS,President,3,REP,Mitt Romney and Paul Ryan,300
 Lincoln,SUTHERLAND,President,3,REP,Mitt Romney and Paul Ryan,504
 Lincoln,WALLACE,President,3,REP,Mitt Romney and Paul Ryan,230
-Lincoln,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Lincoln,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,5
 Lincoln,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Lincoln,Countywide,Senator,3,REP,Deb Fischer,0
@@ -141,7 +137,6 @@ Lincoln,OSGOOD,Senator,3,REP,Deb Fischer,607
 Lincoln,SELLERS,Senator,3,REP,Deb Fischer,293
 Lincoln,SUTHERLAND,Senator,3,REP,Deb Fischer,479
 Lincoln,WALLACE,Senator,3,REP,Deb Fischer,215
-Lincoln,EV/AB,Senator,3,REP,Deb Fischer,0
 Lincoln,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Lincoln,Provisional,Senator,3,REP,Deb Fischer,0
 Lincoln,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -170,7 +165,6 @@ Lincoln,OSGOOD,Senator,3,DEM,Bob Kerrey,164
 Lincoln,SELLERS,Senator,3,DEM,Bob Kerrey,85
 Lincoln,SUTHERLAND,Senator,3,DEM,Bob Kerrey,194
 Lincoln,WALLACE,Senator,3,DEM,Bob Kerrey,47
-Lincoln,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Lincoln,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Lincoln,Provisional,Senator,3,DEM,Bob Kerrey,0
 Lincoln,Countywide,Representative,3,REP,Adrian Smith,0
@@ -199,7 +193,6 @@ Lincoln,OSGOOD,Representative,3,REP,Adrian Smith,641
 Lincoln,SELLERS,Representative,3,REP,Adrian Smith,298
 Lincoln,SUTHERLAND,Representative,3,REP,Adrian Smith,533
 Lincoln,WALLACE,Representative,3,REP,Adrian Smith,221
-Lincoln,EV/AB,Representative,3,REP,Adrian Smith,0
 Lincoln,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Lincoln,Provisional,Representative,3,REP,Adrian Smith,0
 Lincoln,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -228,6 +221,5 @@ Lincoln,OSGOOD,Representative,3,DEM,Mark Sullivan,132
 Lincoln,SELLERS,Representative,3,DEM,Mark Sullivan,75
 Lincoln,SUTHERLAND,Representative,3,DEM,Mark Sullivan,133
 Lincoln,WALLACE,Representative,3,DEM,Mark Sullivan,34
-Lincoln,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Lincoln,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Lincoln,Provisional,Representative,3,DEM,Mark Sullivan,0

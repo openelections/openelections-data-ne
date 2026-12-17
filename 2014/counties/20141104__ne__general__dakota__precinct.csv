@@ -14,7 +14,6 @@ Dakota,10 - Emerson,U.S. Senate,3,DEM,Dave Domina,38
 Dakota,11 - Hubbard,U.S. Senate,3,DEM,Dave Domina,59
 Dakota,12 - Omadi,U.S. Senate,3,DEM,Dave Domina,73
 Dakota,13 - St. Johns,U.S. Senate,3,DEM,Dave Domina,91
-Dakota,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Dakota,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Dakota,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Dakota,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,9
@@ -31,7 +30,6 @@ Dakota,10 - Emerson,U.S. Senate,3,,Jim Jenkins,1
 Dakota,11 - Hubbard,U.S. Senate,3,,Jim Jenkins,5
 Dakota,12 - Omadi,U.S. Senate,3,,Jim Jenkins,11
 Dakota,13 - St. Johns,U.S. Senate,3,,Jim Jenkins,6
-Dakota,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Dakota,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Dakota,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Dakota,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,219
@@ -48,7 +46,6 @@ Dakota,10 - Emerson,U.S. Senate,3,REP,Ben Sasse,76
 Dakota,11 - Hubbard,U.S. Senate,3,REP,Ben Sasse,68
 Dakota,12 - Omadi,U.S. Senate,3,REP,Ben Sasse,185
 Dakota,13 - St. Johns,U.S. Senate,3,REP,Ben Sasse,154
-Dakota,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Dakota,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Dakota,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Dakota,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,8
@@ -65,7 +62,6 @@ Dakota,10 - Emerson,U.S. Senate,3,,Todd F. Watson,6
 Dakota,11 - Hubbard,U.S. Senate,3,,Todd F. Watson,5
 Dakota,12 - Omadi,U.S. Senate,3,,Todd F. Watson,4
 Dakota,13 - St. Johns,U.S. Senate,3,,Todd F. Watson,0
-Dakota,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Dakota,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Dakota,Countywide,U.S. House,3,REP,Adrian Smith,0
 Dakota,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,226
@@ -82,7 +78,6 @@ Dakota,10 - Emerson,U.S. House,3,REP,Adrian Smith,85
 Dakota,11 - Hubbard,U.S. House,3,REP,Adrian Smith,64
 Dakota,12 - Omadi,U.S. House,3,REP,Adrian Smith,190
 Dakota,13 - St. Johns,U.S. House,3,REP,Adrian Smith,153
-Dakota,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Dakota,Provisional,U.S. House,3,REP,Adrian Smith,0
 Dakota,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Dakota,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,184
@@ -99,7 +94,6 @@ Dakota,10 - Emerson,U.S. House,3,DEM,Mark Sullivan,35
 Dakota,11 - Hubbard,U.S. House,3,DEM,Mark Sullivan,71
 Dakota,12 - Omadi,U.S. House,3,DEM,Mark Sullivan,72
 Dakota,13 - St. Johns,U.S. House,3,DEM,Mark Sullivan,97
-Dakota,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Dakota,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Dakota,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Dakota,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,173
@@ -116,7 +110,6 @@ Dakota,10 - Emerson,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,39
 Dakota,11 - Hubbard,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,67
 Dakota,12 - Omadi,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,102
 Dakota,13 - St. Johns,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,102
-Dakota,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Dakota,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Dakota,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Dakota,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,227
@@ -133,7 +126,6 @@ Dakota,10 - Emerson,Governor,3,REP,Pete Ricketts and Mike Foley,74
 Dakota,11 - Hubbard,Governor,3,REP,Pete Ricketts and Mike Foley,68
 Dakota,12 - Omadi,Governor,3,REP,Pete Ricketts and Mike Foley,172
 Dakota,13 - St. Johns,Governor,3,REP,Pete Ricketts and Mike Foley,148
-Dakota,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Dakota,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Dakota,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Dakota,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,15
@@ -150,7 +142,6 @@ Dakota,10 - Emerson,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,8
 Dakota,11 - Hubbard,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,4
 Dakota,12 - Omadi,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,8
 Dakota,13 - St. Johns,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,6
-Dakota,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Dakota,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Dakota,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Dakota,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,130
@@ -167,7 +158,6 @@ Dakota,10 - Emerson,Secretary of State,3,LIB,Ben Backus,27
 Dakota,11 - Hubbard,Secretary of State,3,LIB,Ben Backus,42
 Dakota,12 - Omadi,Secretary of State,3,LIB,Ben Backus,44
 Dakota,13 - St. Johns,Secretary of State,3,LIB,Ben Backus,72
-Dakota,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Dakota,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Dakota,Countywide,Secretary of State,3,REP,John A. Gale,0
 Dakota,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,248
@@ -184,7 +174,6 @@ Dakota,10 - Emerson,Secretary of State,3,REP,John A. Gale,84
 Dakota,11 - Hubbard,Secretary of State,3,REP,John A. Gale,75
 Dakota,12 - Omadi,Secretary of State,3,REP,John A. Gale,206
 Dakota,13 - St. Johns,Secretary of State,3,REP,John A. Gale,156
-Dakota,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Dakota,Provisional,Secretary of State,3,REP,John A. Gale,0
 Dakota,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Dakota,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,19
@@ -201,7 +190,6 @@ Dakota,10 - Emerson,State Treasurer,3,LIB,Michael Knebel,10
 Dakota,11 - Hubbard,State Treasurer,3,LIB,Michael Knebel,13
 Dakota,12 - Omadi,State Treasurer,3,LIB,Michael Knebel,12
 Dakota,13 - St. Johns,State Treasurer,3,LIB,Michael Knebel,14
-Dakota,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Dakota,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Dakota,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Dakota,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,171
@@ -218,7 +206,6 @@ Dakota,10 - Emerson,State Treasurer,3,DEM,Michael J. O'Hara,25
 Dakota,11 - Hubbard,State Treasurer,3,DEM,Michael J. O'Hara,58
 Dakota,12 - Omadi,State Treasurer,3,DEM,Michael J. O'Hara,54
 Dakota,13 - St. Johns,State Treasurer,3,DEM,Michael J. O'Hara,88
-Dakota,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Dakota,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Dakota,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Dakota,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,212
@@ -235,7 +222,6 @@ Dakota,10 - Emerson,State Treasurer,3,REP,Don Stenberg,83
 Dakota,11 - Hubbard,State Treasurer,3,REP,Don Stenberg,59
 Dakota,12 - Omadi,State Treasurer,3,REP,Don Stenberg,195
 Dakota,13 - St. Johns,State Treasurer,3,REP,Don Stenberg,146
-Dakota,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Dakota,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Dakota,Countywide,Attorney General,3,REP,Doug Peterson,0
 Dakota,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,216
@@ -252,7 +238,6 @@ Dakota,10 - Emerson,Attorney General,3,REP,Doug Peterson,79
 Dakota,11 - Hubbard,Attorney General,3,REP,Doug Peterson,67
 Dakota,12 - Omadi,Attorney General,3,REP,Doug Peterson,194
 Dakota,13 - St. Johns,Attorney General,3,REP,Doug Peterson,152
-Dakota,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Dakota,Provisional,Attorney General,3,REP,Doug Peterson,0
 Dakota,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Dakota,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,193
@@ -269,7 +254,6 @@ Dakota,10 - Emerson,Attorney General,3,DEM,Janet Stewart,36
 Dakota,11 - Hubbard,Attorney General,3,DEM,Janet Stewart,62
 Dakota,12 - Omadi,Attorney General,3,DEM,Janet Stewart,71
 Dakota,13 - St. Johns,Attorney General,3,DEM,Janet Stewart,94
-Dakota,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Dakota,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Dakota,Countywide,Auditor,3,REP,Charlie Janssen,0
 Dakota,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,196
@@ -286,7 +270,6 @@ Dakota,10 - Emerson,Auditor,3,REP,Charlie Janssen,73
 Dakota,11 - Hubbard,Auditor,3,REP,Charlie Janssen,53
 Dakota,12 - Omadi,Auditor,3,REP,Charlie Janssen,170
 Dakota,13 - St. Johns,Auditor,3,REP,Charlie Janssen,134
-Dakota,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Dakota,Provisional,Auditor,3,REP,Charlie Janssen,0
 Dakota,Countywide,Auditor,3,DEM,Amanda McGill,0
 Dakota,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,197
@@ -303,5 +286,4 @@ Dakota,10 - Emerson,Auditor,3,DEM,Amanda McGill,37
 Dakota,11 - Hubbard,Auditor,3,DEM,Amanda McGill,71
 Dakota,12 - Omadi,Auditor,3,DEM,Amanda McGill,86
 Dakota,13 - St. Johns,Auditor,3,DEM,Amanda McGill,104
-Dakota,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Dakota,Provisional,Auditor,3,DEM,Amanda McGill,0

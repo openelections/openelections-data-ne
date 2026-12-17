@@ -12,7 +12,6 @@ Kearney,Cosmo/Grant,President,3,LIB,Gary Johnson and James P. Gray,0
 Kearney,North,President,3,LIB,Gary Johnson and James P. Gray,8
 Kearney,South,President,3,LIB,Gary Johnson and James P. Gray,8
 Kearney,Center,President,3,LIB,Gary Johnson and James P. Gray,4
-Kearney,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Kearney,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Kearney,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Kearney,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -28,7 +27,6 @@ Kearney,Cosmo/Grant,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",18
 Kearney,North,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",87
 Kearney,South,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",118
 Kearney,Center,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",101
-Kearney,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Kearney,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Kearney,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",12
 Kearney,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -44,7 +42,6 @@ Kearney,Cosmo/Grant,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Kearney,North,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Kearney,South,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Kearney,Center,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Kearney,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Kearney,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Kearney,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Kearney,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -60,7 +57,6 @@ Kearney,Cosmo/Grant,President,3,REP,Mitt Romney and Paul Ryan,61
 Kearney,North,President,3,REP,Mitt Romney and Paul Ryan,209
 Kearney,South,President,3,REP,Mitt Romney and Paul Ryan,318
 Kearney,Center,President,3,REP,Mitt Romney and Paul Ryan,261
-Kearney,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Kearney,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Kearney,Provisional,President,3,REP,Mitt Romney and Paul Ryan,8
 Kearney,Countywide,Senator,3,REP,Deb Fischer,0
@@ -76,7 +72,6 @@ Kearney,Cosmo/Grant,Senator,3,REP,Deb Fischer,63
 Kearney,North,Senator,3,REP,Deb Fischer,207
 Kearney,South,Senator,3,REP,Deb Fischer,321
 Kearney,Center,Senator,3,REP,Deb Fischer,259
-Kearney,EV/AB,Senator,3,REP,Deb Fischer,0
 Kearney,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Kearney,Provisional,Senator,3,REP,Deb Fischer,10
 Kearney,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -92,7 +87,6 @@ Kearney,Cosmo/Grant,Senator,3,DEM,Bob Kerrey,19
 Kearney,North,Senator,3,DEM,Bob Kerrey,94
 Kearney,South,Senator,3,DEM,Bob Kerrey,126
 Kearney,Center,Senator,3,DEM,Bob Kerrey,104
-Kearney,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Kearney,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Kearney,Provisional,Senator,3,DEM,Bob Kerrey,10
 Kearney,Countywide,Representative,3,REP,Adrian Smith,0
@@ -108,7 +102,6 @@ Kearney,Cosmo/Grant,Representative,3,REP,Adrian Smith,63
 Kearney,North,Representative,3,REP,Adrian Smith,229
 Kearney,South,Representative,3,REP,Adrian Smith,361
 Kearney,Center,Representative,3,REP,Adrian Smith,283
-Kearney,EV/AB,Representative,3,REP,Adrian Smith,0
 Kearney,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Kearney,Provisional,Representative,3,REP,Adrian Smith,15
 Kearney,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -124,6 +117,5 @@ Kearney,Cosmo/Grant,Representative,3,DEM,Mark Sullivan,19
 Kearney,North,Representative,3,DEM,Mark Sullivan,73
 Kearney,South,Representative,3,DEM,Mark Sullivan,88
 Kearney,Center,Representative,3,DEM,Mark Sullivan,77
-Kearney,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Kearney,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Kearney,Provisional,Representative,3,DEM,Mark Sullivan,5

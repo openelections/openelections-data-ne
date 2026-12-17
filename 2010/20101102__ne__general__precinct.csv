@@ -767,18 +767,6 @@ Box Butte,0016,State Treasurer,3,DEM,Mark Stoj,151,SW
 Box Butte,0016,Attorney General,3,REP,Jon Bruning,468,SW
 Box Butte,0016,Auditor,3,REP,Mike Foley,390,SW
 Box Butte,0016,Auditor,3,LIB,Michele Sallach-Grace,116,SW
-Box Butte,0016,Representative,3,REP,Adrian Smith,NA,FED
-Box Butte,0016,Representative,3,ZZZ,Dan Hill,NA,FED
-Box Butte,0016,Governor,3,REP,"Dave Heineman, Governor",NA,SW
-Box Butte,0016,State Treasurer,3,REP,Don Stenberg,NA,SW
-Box Butte,0016,Secretary of State,3,DEM,Janet Stewart,NA,SW
-Box Butte,0016,Secretary of State,3,REP,John A. Gale,NA,SW
-Box Butte,0016,Attorney General,3,REP,Jon Bruning,NA,SW
-Box Butte,0016,State Treasurer,3,DEM,Mark Stoj,NA,SW
-Box Butte,0016,Auditor,3,LIB,Michele Sallach-Grace,NA,SW
-Box Butte,0016,Auditor,3,REP,Mike Foley,NA,SW
-Box Butte,0016,Governor,3,DEM,"Mike Meister, Governor",NA,SW
-Box Butte,0016,Representative,3,DEM,Rebekah Davis,NA,FED
 Boyd,0001,Secretary of State,3,REP,John A. Gale,234,SW
 Boyd,0001,Attorney General,3,REP,Jon Bruning,254,SW
 Boyd,0001,State Treasurer,3,DEM,Mark Stoj,40,SW
@@ -3812,18 +3800,6 @@ Dawes,0012,State Treasurer,3,DEM,Mark Stoj,98,SW
 Dawes,0012,Attorney General,3,REP,Jon Bruning,325,SW
 Dawes,0012,Auditor,3,REP,Mike Foley,289,SW
 Dawes,0012,Auditor,3,LIB,Michele Sallach-Grace,71,SW
-Dawes,0012,Representative,3,REP,Adrian Smith,NA,FED
-Dawes,0012,Representative,3,ZZZ,Dan Hill,NA,FED
-Dawes,0012,Governor,3,REP,"Dave Heineman, Governor",NA,SW
-Dawes,0012,State Treasurer,3,REP,Don Stenberg,NA,SW
-Dawes,0012,Secretary of State,3,DEM,Janet Stewart,NA,SW
-Dawes,0012,Secretary of State,3,REP,John A. Gale,NA,SW
-Dawes,0012,Attorney General,3,REP,Jon Bruning,NA,SW
-Dawes,0012,State Treasurer,3,DEM,Mark Stoj,NA,SW
-Dawes,0012,Auditor,3,LIB,Michele Sallach-Grace,NA,SW
-Dawes,0012,Auditor,3,REP,Mike Foley,NA,SW
-Dawes,0012,Governor,3,DEM,"Mike Meister, Governor",NA,SW
-Dawes,0012,Representative,3,DEM,Rebekah Davis,NA,FED
 Dawson,0001,Secretary of State,3,DEM,Janet Stewart,19,SW
 Dawson,0001,State Treasurer,3,REP,Don Stenberg,113,SW
 Dawson,0001,Representative,3,ZZZ,Dan Hill,14,FED
@@ -11591,18 +11567,6 @@ Keith,0012,State Treasurer,3,DEM,Mark Stoj,70,SW
 Keith,0012,Attorney General,3,REP,Jon Bruning,432,SW
 Keith,0012,Auditor,3,REP,Mike Foley,379,SW
 Keith,0012,Auditor,3,LIB,Michele Sallach-Grace,73,SW
-Keith,0012,Representative,3,REP,Adrian Smith,NA,FED
-Keith,0012,Representative,3,ZZZ,Dan Hill,NA,FED
-Keith,0012,Governor,3,REP,"Dave Heineman, Governor",NA,SW
-Keith,0012,State Treasurer,3,REP,Don Stenberg,NA,SW
-Keith,0012,Secretary of State,3,DEM,Janet Stewart,NA,SW
-Keith,0012,Secretary of State,3,REP,John A. Gale,NA,SW
-Keith,0012,Attorney General,3,REP,Jon Bruning,NA,SW
-Keith,0012,State Treasurer,3,DEM,Mark Stoj,NA,SW
-Keith,0012,Auditor,3,LIB,Michele Sallach-Grace,NA,SW
-Keith,0012,Auditor,3,REP,Mike Foley,NA,SW
-Keith,0012,Governor,3,DEM,"Mike Meister, Governor",NA,SW
-Keith,0012,Representative,3,DEM,Rebekah Davis,NA,FED
 Keya Paha,0001,Secretary of State,3,DEM,Janet Stewart,9,SW
 Keya Paha,0001,State Treasurer,3,REP,Don Stenberg,42,SW
 Keya Paha,0001,Governor,3,REP,"Dave Heineman, Governor",46,SW
@@ -15501,18 +15465,6 @@ Morrill,0010,State Treasurer,3,DEM,Mark Stoj,27,SW
 Morrill,0010,Attorney General,3,REP,Jon Bruning,155,SW
 Morrill,0010,Auditor,3,REP,Mike Foley,129,SW
 Morrill,0010,Auditor,3,LIB,Michele Sallach-Grace,33,SW
-Morrill,0010,Representative,3,REP,Adrian Smith,NA,FED
-Morrill,0010,Representative,3,ZZZ,Dan Hill,NA,FED
-Morrill,0010,Governor,3,REP,"Dave Heineman, Governor",0,SW
-Morrill,0010,State Treasurer,3,REP,Don Stenberg,NA,SW
-Morrill,0010,Secretary of State,3,DEM,Janet Stewart,NA,SW
-Morrill,0010,Secretary of State,3,REP,John A. Gale,NA,SW
-Morrill,0010,Attorney General,3,REP,Jon Bruning,NA,SW
-Morrill,0010,State Treasurer,3,DEM,Mark Stoj,NA,SW
-Morrill,0010,Auditor,3,LIB,Michele Sallach-Grace,NA,SW
-Morrill,0010,Auditor,3,REP,Mike Foley,NA,SW
-Morrill,0010,Governor,3,DEM,"Mike Meister, Governor",0,SW
-Morrill,0010,Representative,3,DEM,Rebekah Davis,NA,FED
 Nance,0004,State Treasurer,3,REP,Don Stenberg,302,SW
 Nance,0004,Governor,3,REP,"Dave Heineman, Governor",338,SW
 Nance,0004,Representative,3,ZZZ,Dan Hill,47,FED
@@ -19402,8 +19354,6 @@ Sheridan,0003,State Treasurer,3,REP,Don Stenberg,187,SW
 Sheridan,0009,Representative,3,REP,Adrian Smith,157,FED
 Sheridan,0009,Representative,3,DEM,Rebekah Davis,17,FED
 Sheridan,0009,Representative,3,ZZZ,Dan Hill,31,FED
-Sheridan,0009,Governor,3,REP,"Dave Heineman, Governor",0,SW
-Sheridan,0009,Governor,3,DEM,"Mike Meister, Governor",0,SW
 Sheridan,0009,Secretary of State,3,REP,John A. Gale,165,SW
 Sheridan,0009,Secretary of State,3,DEM,Janet Stewart,33,SW
 Sheridan,0009,State Treasurer,3,REP,Don Stenberg,182,SW
@@ -19411,15 +19361,7 @@ Sheridan,0009,State Treasurer,3,DEM,Mark Stoj,17,SW
 Sheridan,0009,Attorney General,3,REP,Jon Bruning,181,SW
 Sheridan,0009,Auditor,3,REP,Mike Foley,151,SW
 Sheridan,0009,Auditor,3,LIB,Michele Sallach-Grace,35,SW
-Sheridan,0009,Representative,3,ZZZ,Dan Hill,NA,FED
 Sheridan,0009,Governor,3,REP,"Dave Heineman, Governor",184,SW
-Sheridan,0009,State Treasurer,3,REP,Don Stenberg,NA,SW
-Sheridan,0009,Secretary of State,3,DEM,Janet Stewart,NA,SW
-Sheridan,0009,Secretary of State,3,REP,John A. Gale,NA,SW
-Sheridan,0009,Attorney General,3,REP,Jon Bruning,NA,SW
-Sheridan,0009,State Treasurer,3,DEM,Mark Stoj,NA,SW
-Sheridan,0009,Auditor,3,LIB,Michele Sallach-Grace,NA,SW
-Sheridan,0009,Auditor,3,REP,Mike Foley,NA,SW
 Sheridan,0009,Governor,3,DEM,"Mike Meister, Governor",21,SW
 Sherman,0001,Secretary of State,3,DEM,Janet Stewart,63,SW
 Sherman,0001,State Treasurer,3,REP,Don Stenberg,119,SW

@@ -34,7 +34,6 @@ Buffalo,31.01,President,3,LIB,Gary Johnson and James P. Gray,14
 Buffalo,33.01,President,3,LIB,Gary Johnson and James P. Gray,20
 Buffalo,34.01,President,3,LIB,Gary Johnson and James P. Gray,14
 Buffalo,35.01,President,3,LIB,Gary Johnson and James P. Gray,12
-Buffalo,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Buffalo,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Buffalo,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Buffalo,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -72,7 +71,6 @@ Buffalo,31.01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",186
 Buffalo,33.01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",241
 Buffalo,34.01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",183
 Buffalo,35.01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",205
-Buffalo,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Buffalo,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",1
 Buffalo,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Buffalo,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -110,7 +108,6 @@ Buffalo,31.01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Buffalo,33.01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Buffalo,34.01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Buffalo,35.01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Buffalo,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Buffalo,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Buffalo,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Buffalo,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -148,7 +145,6 @@ Buffalo,31.01,President,3,REP,Mitt Romney and Paul Ryan,346
 Buffalo,33.01,President,3,REP,Mitt Romney and Paul Ryan,961
 Buffalo,34.01,President,3,REP,Mitt Romney and Paul Ryan,399
 Buffalo,35.01,President,3,REP,Mitt Romney and Paul Ryan,472
-Buffalo,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Buffalo,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,2
 Buffalo,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Buffalo,Countywide,Senator,3,REP,Deb Fischer,0
@@ -186,7 +182,6 @@ Buffalo,31.01,Senator,3,REP,Deb Fischer,345
 Buffalo,33.01,Senator,3,REP,Deb Fischer,959
 Buffalo,34.01,Senator,3,REP,Deb Fischer,405
 Buffalo,35.01,Senator,3,REP,Deb Fischer,474
-Buffalo,EV/AB,Senator,3,REP,Deb Fischer,0
 Buffalo,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Buffalo,Provisional,Senator,3,REP,Deb Fischer,0
 Buffalo,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -224,7 +219,6 @@ Buffalo,31.01,Senator,3,DEM,Bob Kerrey,194
 Buffalo,33.01,Senator,3,DEM,Bob Kerrey,266
 Buffalo,34.01,Senator,3,DEM,Bob Kerrey,193
 Buffalo,35.01,Senator,3,DEM,Bob Kerrey,212
-Buffalo,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Buffalo,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Buffalo,Provisional,Senator,3,DEM,Bob Kerrey,0
 Buffalo,Countywide,Representative,3,REP,Adrian Smith,0
@@ -262,7 +256,6 @@ Buffalo,31.01,Representative,3,REP,Adrian Smith,374
 Buffalo,33.01,Representative,3,REP,Adrian Smith,1010
 Buffalo,34.01,Representative,3,REP,Adrian Smith,422
 Buffalo,35.01,Representative,3,REP,Adrian Smith,503
-Buffalo,EV/AB,Representative,3,REP,Adrian Smith,0
 Buffalo,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Buffalo,Provisional,Representative,3,REP,Adrian Smith,0
 Buffalo,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -300,7 +293,6 @@ Buffalo,31.01,Representative,3,DEM,Mark Sullivan,163
 Buffalo,33.01,Representative,3,DEM,Mark Sullivan,206
 Buffalo,34.01,Representative,3,DEM,Mark Sullivan,172
 Buffalo,35.01,Representative,3,DEM,Mark Sullivan,176
-Buffalo,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Buffalo,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Buffalo,Provisional,Representative,3,DEM,Mark Sullivan,0
 Buffalo,Countywide,Legislature,LD0037,NON,Galen Hadley,0
@@ -338,7 +330,6 @@ Buffalo,31.01,Legislature,LD0037,NON,Galen Hadley,0
 Buffalo,33.01,Legislature,LD0037,NON,Galen Hadley,312
 Buffalo,34.01,Legislature,LD0037,NON,Galen Hadley,243
 Buffalo,35.01,Legislature,LD0037,NON,Galen Hadley,300
-Buffalo,EV/AB,Legislature,LD0037,NON,Galen Hadley,0
 Buffalo,New/Former Resident,Legislature,LD0037,NON,Galen Hadley,0
 Buffalo,Provisional,Legislature,LD0037,NON,Galen Hadley,0
 Buffalo,Countywide,Legislature,LD0037,NON,Josiah H. Woodward,0
@@ -376,6 +367,5 @@ Buffalo,31.01,Legislature,LD0037,NON,Josiah H. Woodward,0
 Buffalo,33.01,Legislature,LD0037,NON,Josiah H. Woodward,361
 Buffalo,34.01,Legislature,LD0037,NON,Josiah H. Woodward,289
 Buffalo,35.01,Legislature,LD0037,NON,Josiah H. Woodward,314
-Buffalo,EV/AB,Legislature,LD0037,NON,Josiah H. Woodward,0
 Buffalo,New/Former Resident,Legislature,LD0037,NON,Josiah H. Woodward,0
 Buffalo,Provisional,Legislature,LD0037,NON,Josiah H. Woodward,0

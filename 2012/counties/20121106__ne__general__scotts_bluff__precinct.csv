@@ -1,6 +1,5 @@
 county,precinct,office,district,party,candidate,votes
 Scotts Bluff,Countywide,President,3,LIB,Gary Johnson and James P. Gray,0
-Scotts Bluff,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Scotts Bluff,Castle Rock A,President,3,LIB,Gary Johnson and James P. Gray,2
 Scotts Bluff,Castle Rock B,President,3,LIB,Gary Johnson and James P. Gray,0
 Scotts Bluff,Dewey-Tabor,President,3,LIB,Gary Johnson and James P. Gray,1
@@ -35,7 +34,6 @@ Scotts Bluff,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,31
 Scotts Bluff,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Scotts Bluff,Provisional,President,3,LIB,Gary Johnson and James P. Gray,4
 Scotts Bluff,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Scotts Bluff,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Scotts Bluff,Castle Rock A,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",21
 Scotts Bluff,Castle Rock B,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",20
 Scotts Bluff,Dewey-Tabor,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",74
@@ -70,7 +68,6 @@ Scotts Bluff,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",1251
 Scotts Bluff,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",4
 Scotts Bluff,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",124
 Scotts Bluff,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Scotts Bluff,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Scotts Bluff,Castle Rock A,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Scotts Bluff,Castle Rock B,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Scotts Bluff,Dewey-Tabor,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
@@ -105,7 +102,6 @@ Scotts Bluff,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,17
 Scotts Bluff,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Scotts Bluff,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Scotts Bluff,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
-Scotts Bluff,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Scotts Bluff,Castle Rock A,President,3,REP,Mitt Romney and Paul Ryan,117
 Scotts Bluff,Castle Rock B,President,3,REP,Mitt Romney and Paul Ryan,68
 Scotts Bluff,Dewey-Tabor,President,3,REP,Mitt Romney and Paul Ryan,267
@@ -140,7 +136,6 @@ Scotts Bluff,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,2430
 Scotts Bluff,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,8
 Scotts Bluff,Provisional,President,3,REP,Mitt Romney and Paul Ryan,181
 Scotts Bluff,Countywide,Senator,3,REP,Deb Fischer,0
-Scotts Bluff,EV/AB,Senator,3,REP,Deb Fischer,0
 Scotts Bluff,Castle Rock A,Senator,3,REP,Deb Fischer,114
 Scotts Bluff,Castle Rock B,Senator,3,REP,Deb Fischer,62
 Scotts Bluff,Dewey-Tabor,Senator,3,REP,Deb Fischer,260
@@ -175,7 +170,6 @@ Scotts Bluff,EV/AB,Senator,3,REP,Deb Fischer,2321
 Scotts Bluff,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Scotts Bluff,Provisional,Senator,3,REP,Deb Fischer,175
 Scotts Bluff,Countywide,Senator,3,DEM,Bob Kerrey,0
-Scotts Bluff,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Scotts Bluff,Castle Rock A,Senator,3,DEM,Bob Kerrey,26
 Scotts Bluff,Castle Rock B,Senator,3,DEM,Bob Kerrey,25
 Scotts Bluff,Dewey-Tabor,Senator,3,DEM,Bob Kerrey,87
@@ -210,7 +204,6 @@ Scotts Bluff,EV/AB,Senator,3,DEM,Bob Kerrey,1450
 Scotts Bluff,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Scotts Bluff,Provisional,Senator,3,DEM,Bob Kerrey,135
 Scotts Bluff,Countywide,Representative,3,REP,Adrian Smith,0
-Scotts Bluff,EV/AB,Representative,3,REP,Adrian Smith,0
 Scotts Bluff,Castle Rock A,Representative,3,REP,Adrian Smith,117
 Scotts Bluff,Castle Rock B,Representative,3,REP,Adrian Smith,71
 Scotts Bluff,Dewey-Tabor,Representative,3,REP,Adrian Smith,260
@@ -245,7 +238,6 @@ Scotts Bluff,EV/AB,Representative,3,REP,Adrian Smith,2478
 Scotts Bluff,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Scotts Bluff,Provisional,Representative,3,REP,Adrian Smith,232
 Scotts Bluff,Countywide,Representative,3,DEM,Mark Sullivan,0
-Scotts Bluff,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Scotts Bluff,Castle Rock A,Representative,3,DEM,Mark Sullivan,22
 Scotts Bluff,Castle Rock B,Representative,3,DEM,Mark Sullivan,16
 Scotts Bluff,Dewey-Tabor,Representative,3,DEM,Mark Sullivan,75

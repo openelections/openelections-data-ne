@@ -14,7 +14,6 @@ Otoe,NC13,President,1,LIB,Gary Johnson and James P. Gray,5
 Otoe,NC14,President,1,LIB,Gary Johnson and James P. Gray,4
 Otoe,NC15,President,1,LIB,Gary Johnson and James P. Gray,6
 Otoe,NC16,President,1,LIB,Gary Johnson and James P. Gray,6
-Otoe,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Otoe,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Otoe,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Otoe,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -32,7 +31,6 @@ Otoe,NC13,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",143
 Otoe,NC14,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",109
 Otoe,NC15,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",128
 Otoe,NC16,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",170
-Otoe,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Otoe,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Otoe,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Otoe,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -50,7 +48,6 @@ Otoe,NC13,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Otoe,NC14,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Otoe,NC15,President,1,ZZZ,Randall A. Terry and Marjorie Smith,3
 Otoe,NC16,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
-Otoe,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Otoe,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Otoe,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Otoe,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -68,7 +65,6 @@ Otoe,NC13,President,1,REP,Mitt Romney and Paul Ryan,291
 Otoe,NC14,President,1,REP,Mitt Romney and Paul Ryan,179
 Otoe,NC15,President,1,REP,Mitt Romney and Paul Ryan,209
 Otoe,NC16,President,1,REP,Mitt Romney and Paul Ryan,313
-Otoe,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Otoe,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
 Otoe,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Otoe,Countywide,Senator,1,REP,Deb Fischer,0
@@ -86,7 +82,6 @@ Otoe,NC13,Senator,1,REP,Deb Fischer,272
 Otoe,NC14,Senator,1,REP,Deb Fischer,179
 Otoe,NC15,Senator,1,REP,Deb Fischer,203
 Otoe,NC16,Senator,1,REP,Deb Fischer,294
-Otoe,EV/AB,Senator,1,REP,Deb Fischer,0
 Otoe,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Otoe,Provisional,Senator,1,REP,Deb Fischer,0
 Otoe,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -104,7 +99,6 @@ Otoe,NC13,Senator,1,DEM,Bob Kerrey,171
 Otoe,NC14,Senator,1,DEM,Bob Kerrey,112
 Otoe,NC15,Senator,1,DEM,Bob Kerrey,145
 Otoe,NC16,Senator,1,DEM,Bob Kerrey,194
-Otoe,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Otoe,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Otoe,Provisional,Senator,1,DEM,Bob Kerrey,0
 Otoe,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -122,7 +116,6 @@ Otoe,NC13,Representative,1,REP,Jeff Fortenberry,354
 Otoe,NC14,Representative,1,REP,Jeff Fortenberry,208
 Otoe,NC15,Representative,1,REP,Jeff Fortenberry,249
 Otoe,NC16,Representative,1,REP,Jeff Fortenberry,379
-Otoe,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Otoe,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Otoe,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Otoe,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -140,7 +133,6 @@ Otoe,NC13,Representative,1,DEM,Korey L. Reiman,78
 Otoe,NC14,Representative,1,DEM,Korey L. Reiman,76
 Otoe,NC15,Representative,1,DEM,Korey L. Reiman,93
 Otoe,NC16,Representative,1,DEM,Korey L. Reiman,99
-Otoe,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Otoe,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Otoe,Provisional,Representative,1,DEM,Korey L. Reiman,0
 Otoe,Countywide,Legislature,LD0001,NON,Jerry Joy,0
@@ -158,7 +150,6 @@ Otoe,NC13,Legislature,LD0001,NON,Jerry Joy,0
 Otoe,NC14,Legislature,LD0001,NON,Jerry Joy,120
 Otoe,NC15,Legislature,LD0001,NON,Jerry Joy,147
 Otoe,NC16,Legislature,LD0001,NON,Jerry Joy,190
-Otoe,EV/AB,Legislature,LD0001,NON,Jerry Joy,0
 Otoe,New/Former Resident,Legislature,LD0001,NON,Jerry Joy,0
 Otoe,Provisional,Legislature,LD0001,NON,Jerry Joy,0
 Otoe,Countywide,Legislature,LD0001,NON,Dan Watermeier,0
@@ -176,7 +167,6 @@ Otoe,NC13,Legislature,LD0001,NON,Dan Watermeier,0
 Otoe,NC14,Legislature,LD0001,NON,Dan Watermeier,143
 Otoe,NC15,Legislature,LD0001,NON,Dan Watermeier,172
 Otoe,NC16,Legislature,LD0001,NON,Dan Watermeier,282
-Otoe,EV/AB,Legislature,LD0001,NON,Dan Watermeier,0
 Otoe,New/Former Resident,Legislature,LD0001,NON,Dan Watermeier,0
 Otoe,Provisional,Legislature,LD0001,NON,Dan Watermeier,0
 Otoe,Countywide,Legislature,LD0002,NON,Bill Kintner,0
@@ -194,7 +184,6 @@ Otoe,NC13,Legislature,LD0002,NON,Bill Kintner,236
 Otoe,NC14,Legislature,LD0002,NON,Bill Kintner,0
 Otoe,NC15,Legislature,LD0002,NON,Bill Kintner,0
 Otoe,NC16,Legislature,LD0002,NON,Bill Kintner,0
-Otoe,EV/AB,Legislature,LD0002,NON,Bill Kintner,0
 Otoe,New/Former Resident,Legislature,LD0002,NON,Bill Kintner,0
 Otoe,Provisional,Legislature,LD0002,NON,Bill Kintner,0
 Otoe,Countywide,Legislature,LD0002,NON,R. Paul Lambert,0
@@ -212,6 +201,5 @@ Otoe,NC13,Legislature,LD0002,NON,R. Paul Lambert,165
 Otoe,NC14,Legislature,LD0002,NON,R. Paul Lambert,0
 Otoe,NC15,Legislature,LD0002,NON,R. Paul Lambert,0
 Otoe,NC16,Legislature,LD0002,NON,R. Paul Lambert,0
-Otoe,EV/AB,Legislature,LD0002,NON,R. Paul Lambert,0
 Otoe,New/Former Resident,Legislature,LD0002,NON,R. Paul Lambert,0
 Otoe,Provisional,Legislature,LD0002,NON,R. Paul Lambert,0

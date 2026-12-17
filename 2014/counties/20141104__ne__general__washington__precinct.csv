@@ -16,7 +16,6 @@ Washington,Fontanelle,U.S. Senate,1,DEM,Dave Domina,42
 Washington,Arlington,U.S. Senate,1,DEM,Dave Domina,116
 Washington,Arbor,U.S. Senate,1,DEM,Dave Domina,78
 Washington,Northview,U.S. Senate,1,DEM,Dave Domina,98
-Washington,Absentee/Early Vote,U.S. Senate,1,DEM,Dave Domina,0
 Washington,Provisional,U.S. Senate,1,DEM,Dave Domina,0
 Washington,Countywide,U.S. Senate,1,,Jim Jenkins,0
 Washington,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,22
@@ -35,7 +34,6 @@ Washington,Fontanelle,U.S. Senate,1,,Jim Jenkins,7
 Washington,Arlington,U.S. Senate,1,,Jim Jenkins,5
 Washington,Arbor,U.S. Senate,1,,Jim Jenkins,8
 Washington,Northview,U.S. Senate,1,,Jim Jenkins,11
-Washington,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,0
 Washington,Provisional,U.S. Senate,1,,Jim Jenkins,0
 Washington,Countywide,U.S. Senate,1,REP,Ben Sasse,0
 Washington,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,681
@@ -54,7 +52,6 @@ Washington,Fontanelle,U.S. Senate,1,REP,Ben Sasse,314
 Washington,Arlington,U.S. Senate,1,REP,Ben Sasse,464
 Washington,Arbor,U.S. Senate,1,REP,Ben Sasse,258
 Washington,Northview,U.S. Senate,1,REP,Ben Sasse,312
-Washington,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,0
 Washington,Provisional,U.S. Senate,1,REP,Ben Sasse,0
 Washington,Countywide,U.S. Senate,1,,Todd F. Watson,0
 Washington,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,8
@@ -73,7 +70,6 @@ Washington,Fontanelle,U.S. Senate,1,,Todd F. Watson,2
 Washington,Arlington,U.S. Senate,1,,Todd F. Watson,4
 Washington,Arbor,U.S. Senate,1,,Todd F. Watson,7
 Washington,Northview,U.S. Senate,1,,Todd F. Watson,2
-Washington,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,0
 Washington,Provisional,U.S. Senate,1,,Todd F. Watson,0
 Washington,Countywide,Representative,1,DEM,Dennis P. Crawford,0
 Washington,Absentee/Early Vote,Representative,1,DEM,Dennis P. Crawford,298
@@ -92,7 +88,6 @@ Washington,Fontanelle,Representative,1,DEM,Dennis P. Crawford,37
 Washington,Arlington,Representative,1,DEM,Dennis P. Crawford,117
 Washington,Arbor,Representative,1,DEM,Dennis P. Crawford,67
 Washington,Northview,Representative,1,DEM,Dennis P. Crawford,99
-Washington,Absentee/Early Vote,Representative,1,DEM,Dennis P. Crawford,0
 Washington,Provisional,Representative,1,DEM,Dennis P. Crawford,0
 Washington,Countywide,Representative,1,REP,Jeff Fortenberry,0
 Washington,Absentee/Early Vote,Representative,1,REP,Jeff Fortenberry,732
@@ -111,7 +106,6 @@ Washington,Fontanelle,Representative,1,REP,Jeff Fortenberry,321
 Washington,Arlington,Representative,1,REP,Jeff Fortenberry,462
 Washington,Arbor,Representative,1,REP,Jeff Fortenberry,279
 Washington,Northview,Representative,1,REP,Jeff Fortenberry,312
-Washington,Absentee/Early Vote,Representative,1,REP,Jeff Fortenberry,0
 Washington,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Washington,Countywide,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Washington,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,415
@@ -130,7 +124,6 @@ Washington,Fontanelle,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,66
 Washington,Arlington,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,208
 Washington,Arbor,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,100
 Washington,Northview,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,162
-Washington,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Washington,Provisional,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Washington,Countywide,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Washington,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,602
@@ -149,7 +142,6 @@ Washington,Fontanelle,Governor,1,REP,Pete Ricketts and Mike Foley,281
 Washington,Arlington,Governor,1,REP,Pete Ricketts and Mike Foley,351
 Washington,Arbor,Governor,1,REP,Pete Ricketts and Mike Foley,234
 Washington,Northview,Governor,1,REP,Pete Ricketts and Mike Foley,244
-Washington,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Washington,Provisional,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Washington,Countywide,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Washington,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,33
@@ -168,7 +160,6 @@ Washington,Fontanelle,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 Washington,Arlington,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,19
 Washington,Arbor,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,16
 Washington,Northview,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,21
-Washington,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Washington,Provisional,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Washington,Countywide,Secretary of State,1,LIB,Ben Backus,0
 Washington,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,221
@@ -187,7 +178,6 @@ Washington,Fontanelle,Secretary of State,1,LIB,Ben Backus,54
 Washington,Arlington,Secretary of State,1,LIB,Ben Backus,112
 Washington,Arbor,Secretary of State,1,LIB,Ben Backus,58
 Washington,Northview,Secretary of State,1,LIB,Ben Backus,93
-Washington,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,0
 Washington,Provisional,Secretary of State,1,LIB,Ben Backus,0
 Washington,Countywide,Secretary of State,1,REP,John A. Gale,0
 Washington,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,707
@@ -206,7 +196,6 @@ Washington,Fontanelle,Secretary of State,1,REP,John A. Gale,289
 Washington,Arlington,Secretary of State,1,REP,John A. Gale,418
 Washington,Arbor,Secretary of State,1,REP,John A. Gale,264
 Washington,Northview,Secretary of State,1,REP,John A. Gale,286
-Washington,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,0
 Washington,Provisional,Secretary of State,1,REP,John A. Gale,0
 Washington,Countywide,State Treasurer,1,LIB,Michael Knebel,0
 Washington,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,46
@@ -225,7 +214,6 @@ Washington,Fontanelle,State Treasurer,1,LIB,Michael Knebel,18
 Washington,Arlington,State Treasurer,1,LIB,Michael Knebel,29
 Washington,Arbor,State Treasurer,1,LIB,Michael Knebel,27
 Washington,Northview,State Treasurer,1,LIB,Michael Knebel,26
-Washington,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,0
 Washington,Provisional,State Treasurer,1,LIB,Michael Knebel,0
 Washington,Countywide,State Treasurer,1,DEM,Michael J. O'Hara,0
 Washington,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,280
@@ -244,7 +232,6 @@ Washington,Fontanelle,State Treasurer,1,DEM,Michael J. O'Hara,32
 Washington,Arlington,State Treasurer,1,DEM,Michael J. O'Hara,109
 Washington,Arbor,State Treasurer,1,DEM,Michael J. O'Hara,54
 Washington,Northview,State Treasurer,1,DEM,Michael J. O'Hara,86
-Washington,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,0
 Washington,Provisional,State Treasurer,1,DEM,Michael J. O'Hara,0
 Washington,Countywide,State Treasurer,1,REP,Don Stenberg,0
 Washington,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,695
@@ -263,7 +250,6 @@ Washington,Fontanelle,State Treasurer,1,REP,Don Stenberg,302
 Washington,Arlington,State Treasurer,1,REP,Don Stenberg,428
 Washington,Arbor,State Treasurer,1,REP,Don Stenberg,261
 Washington,Northview,State Treasurer,1,REP,Don Stenberg,298
-Washington,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,0
 Washington,Provisional,State Treasurer,1,REP,Don Stenberg,0
 Washington,Countywide,Attorney General,1,REP,Doug Peterson,0
 Washington,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,626
@@ -282,7 +268,6 @@ Washington,Fontanelle,Attorney General,1,REP,Doug Peterson,296
 Washington,Arlington,Attorney General,1,REP,Doug Peterson,410
 Washington,Arbor,Attorney General,1,REP,Doug Peterson,249
 Washington,Northview,Attorney General,1,REP,Doug Peterson,286
-Washington,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,0
 Washington,Provisional,Attorney General,1,REP,Doug Peterson,0
 Washington,Countywide,Attorney General,1,DEM,Janet Stewart,0
 Washington,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,361
@@ -301,7 +286,6 @@ Washington,Fontanelle,Attorney General,1,DEM,Janet Stewart,45
 Washington,Arlington,Attorney General,1,DEM,Janet Stewart,143
 Washington,Arbor,Attorney General,1,DEM,Janet Stewart,83
 Washington,Northview,Attorney General,1,DEM,Janet Stewart,115
-Washington,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,0
 Washington,Provisional,Attorney General,1,DEM,Janet Stewart,0
 Washington,Countywide,Auditor,1,REP,Charlie Janssen,0
 Washington,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,615
@@ -320,7 +304,6 @@ Washington,Fontanelle,Auditor,1,REP,Charlie Janssen,252
 Washington,Arlington,Auditor,1,REP,Charlie Janssen,375
 Washington,Arbor,Auditor,1,REP,Charlie Janssen,235
 Washington,Northview,Auditor,1,REP,Charlie Janssen,267
-Washington,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,0
 Washington,Provisional,Auditor,1,REP,Charlie Janssen,0
 Washington,Countywide,Auditor,1,DEM,Amanda McGill,0
 Washington,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,368
@@ -339,7 +322,6 @@ Washington,Fontanelle,Auditor,1,DEM,Amanda McGill,89
 Washington,Arlington,Auditor,1,DEM,Amanda McGill,183
 Washington,Arbor,Auditor,1,DEM,Amanda McGill,92
 Washington,Northview,Auditor,1,DEM,Amanda McGill,130
-Washington,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,0
 Washington,Provisional,Auditor,1,DEM,Amanda McGill,0
 Washington,Countywide,Legislature,LD0016,NON,Lydia Brasch,0
 Washington,Absentee/Early Vote,Legislature,LD0016,NON,Lydia Brasch,606
@@ -358,7 +340,6 @@ Washington,Fontanelle,Legislature,LD0016,NON,Lydia Brasch,202
 Washington,Arlington,Legislature,LD0016,NON,Lydia Brasch,331
 Washington,Arbor,Legislature,LD0016,NON,Lydia Brasch,215
 Washington,Northview,Legislature,LD0016,NON,Lydia Brasch,226
-Washington,Absentee/Early Vote,Legislature,LD0016,NON,Lydia Brasch,0
 Washington,Provisional,Legislature,LD0016,NON,Lydia Brasch,0
 Washington,Countywide,Legislature,LD0016,NON,Scott Japp,0
 Washington,Absentee/Early Vote,Legislature,LD0016,NON,Scott Japp,350
@@ -377,5 +358,4 @@ Washington,Fontanelle,Legislature,LD0016,NON,Scott Japp,128
 Washington,Arlington,Legislature,LD0016,NON,Scott Japp,204
 Washington,Arbor,Legislature,LD0016,NON,Scott Japp,109
 Washington,Northview,Legislature,LD0016,NON,Scott Japp,158
-Washington,Absentee/Early Vote,Legislature,LD0016,NON,Scott Japp,0
 Washington,Provisional,Legislature,LD0016,NON,Scott Japp,0

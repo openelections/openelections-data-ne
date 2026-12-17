@@ -17,7 +17,6 @@ Seward,S-1,President,1,LIB,Gary Johnson and James P. Gray,8
 Seward,S-2,President,1,LIB,Gary Johnson and James P. Gray,5
 Seward,S-3,President,1,LIB,Gary Johnson and James P. Gray,9
 Seward,S-4,President,1,LIB,Gary Johnson and James P. Gray,8
-Seward,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Seward,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Seward,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Seward,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -38,7 +37,6 @@ Seward,S-1,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",213
 Seward,S-2,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",253
 Seward,S-3,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",193
 Seward,S-4,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",135
-Seward,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Seward,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Seward,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Seward,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -59,7 +57,6 @@ Seward,S-1,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Seward,S-2,President,1,ZZZ,Randall A. Terry and Marjorie Smith,3
 Seward,S-3,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Seward,S-4,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
-Seward,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Seward,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Seward,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Seward,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -80,7 +77,6 @@ Seward,S-1,President,1,REP,Mitt Romney and Paul Ryan,526
 Seward,S-2,President,1,REP,Mitt Romney and Paul Ryan,500
 Seward,S-3,President,1,REP,Mitt Romney and Paul Ryan,342
 Seward,S-4,President,1,REP,Mitt Romney and Paul Ryan,255
-Seward,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Seward,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
 Seward,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Seward,Countywide,Senator,1,REP,Deb Fischer,0
@@ -101,7 +97,6 @@ Seward,S-1,Senator,1,REP,Deb Fischer,488
 Seward,S-2,Senator,1,REP,Deb Fischer,475
 Seward,S-3,Senator,1,REP,Deb Fischer,317
 Seward,S-4,Senator,1,REP,Deb Fischer,240
-Seward,EV/AB,Senator,1,REP,Deb Fischer,0
 Seward,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Seward,Provisional,Senator,1,REP,Deb Fischer,0
 Seward,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -122,7 +117,6 @@ Seward,S-1,Senator,1,DEM,Bob Kerrey,264
 Seward,S-2,Senator,1,DEM,Bob Kerrey,286
 Seward,S-3,Senator,1,DEM,Bob Kerrey,218
 Seward,S-4,Senator,1,DEM,Bob Kerrey,164
-Seward,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Seward,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Seward,Provisional,Senator,1,DEM,Bob Kerrey,0
 Seward,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -143,7 +137,6 @@ Seward,S-1,Representative,1,REP,Jeff Fortenberry,607
 Seward,S-2,Representative,1,REP,Jeff Fortenberry,580
 Seward,S-3,Representative,1,REP,Jeff Fortenberry,393
 Seward,S-4,Representative,1,REP,Jeff Fortenberry,312
-Seward,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Seward,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Seward,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Seward,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -164,6 +157,5 @@ Seward,S-1,Representative,1,DEM,Korey L. Reiman,130
 Seward,S-2,Representative,1,DEM,Korey L. Reiman,172
 Seward,S-3,Representative,1,DEM,Korey L. Reiman,130
 Seward,S-4,Representative,1,DEM,Korey L. Reiman,80
-Seward,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Seward,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Seward,Provisional,Representative,1,DEM,Korey L. Reiman,0

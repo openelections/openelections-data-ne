@@ -8,7 +8,6 @@ Valley,Precinct 4,President,3,LIB,Gary Johnson and James P. Gray,3
 Valley,Precinct 5,President,3,LIB,Gary Johnson and James P. Gray,2
 Valley,Precinct 6,President,3,LIB,Gary Johnson and James P. Gray,2
 Valley,Precinct 7,President,3,LIB,Gary Johnson and James P. Gray,1
-Valley,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Valley,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Valley,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Valley,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -20,7 +19,6 @@ Valley,Precinct 4,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",64
 Valley,Precinct 5,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",52
 Valley,Precinct 6,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",58
 Valley,Precinct 7,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",53
-Valley,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Valley,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Valley,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Valley,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -32,7 +30,6 @@ Valley,Precinct 4,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Valley,Precinct 5,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Valley,Precinct 6,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Valley,Precinct 7,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Valley,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Valley,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Valley,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Valley,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -44,7 +41,6 @@ Valley,Precinct 4,President,3,REP,Mitt Romney and Paul Ryan,221
 Valley,Precinct 5,President,3,REP,Mitt Romney and Paul Ryan,199
 Valley,Precinct 6,President,3,REP,Mitt Romney and Paul Ryan,174
 Valley,Precinct 7,President,3,REP,Mitt Romney and Paul Ryan,212
-Valley,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Valley,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Valley,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Valley,Countywide,Senator,3,REP,Deb Fischer,0
@@ -56,7 +52,6 @@ Valley,Precinct 4,Senator,3,REP,Deb Fischer,209
 Valley,Precinct 5,Senator,3,REP,Deb Fischer,189
 Valley,Precinct 6,Senator,3,REP,Deb Fischer,169
 Valley,Precinct 7,Senator,3,REP,Deb Fischer,222
-Valley,EV/AB,Senator,3,REP,Deb Fischer,0
 Valley,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Valley,Provisional,Senator,3,REP,Deb Fischer,0
 Valley,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -68,7 +63,6 @@ Valley,Precinct 4,Senator,3,DEM,Bob Kerrey,80
 Valley,Precinct 5,Senator,3,DEM,Bob Kerrey,66
 Valley,Precinct 6,Senator,3,DEM,Bob Kerrey,68
 Valley,Precinct 7,Senator,3,DEM,Bob Kerrey,54
-Valley,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Valley,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Valley,Provisional,Senator,3,DEM,Bob Kerrey,0
 Valley,Countywide,Representative,3,REP,Adrian Smith,0
@@ -80,7 +74,6 @@ Valley,Precinct 4,Representative,3,REP,Adrian Smith,235
 Valley,Precinct 5,Representative,3,REP,Adrian Smith,196
 Valley,Precinct 6,Representative,3,REP,Adrian Smith,173
 Valley,Precinct 7,Representative,3,REP,Adrian Smith,213
-Valley,EV/AB,Representative,3,REP,Adrian Smith,0
 Valley,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Valley,Provisional,Representative,3,REP,Adrian Smith,0
 Valley,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -92,7 +85,6 @@ Valley,Precinct 4,Representative,3,DEM,Mark Sullivan,52
 Valley,Precinct 5,Representative,3,DEM,Mark Sullivan,53
 Valley,Precinct 6,Representative,3,DEM,Mark Sullivan,59
 Valley,Precinct 7,Representative,3,DEM,Mark Sullivan,53
-Valley,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Valley,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Valley,Provisional,Representative,3,DEM,Mark Sullivan,0
 Valley,Countywide,Legislature,LD0041,NON,Brook Curtiss,0
@@ -104,7 +96,6 @@ Valley,Precinct 4,Legislature,LD0041,NON,Brook Curtiss,41
 Valley,Precinct 5,Legislature,LD0041,NON,Brook Curtiss,39
 Valley,Precinct 6,Legislature,LD0041,NON,Brook Curtiss,45
 Valley,Precinct 7,Legislature,LD0041,NON,Brook Curtiss,37
-Valley,EV/AB,Legislature,LD0041,NON,Brook Curtiss,0
 Valley,New/Former Resident,Legislature,LD0041,NON,Brook Curtiss,0
 Valley,Provisional,Legislature,LD0041,NON,Brook Curtiss,0
 Valley,Countywide,Legislature,LD0041,NON,Kate Sullivan,0
@@ -116,6 +107,5 @@ Valley,Precinct 4,Legislature,LD0041,NON,Kate Sullivan,232
 Valley,Precinct 5,Legislature,LD0041,NON,Kate Sullivan,207
 Valley,Precinct 6,Legislature,LD0041,NON,Kate Sullivan,181
 Valley,Precinct 7,Legislature,LD0041,NON,Kate Sullivan,221
-Valley,EV/AB,Legislature,LD0041,NON,Kate Sullivan,0
 Valley,New/Former Resident,Legislature,LD0041,NON,Kate Sullivan,0
 Valley,Provisional,Legislature,LD0041,NON,Kate Sullivan,0

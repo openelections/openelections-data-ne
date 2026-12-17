@@ -14,7 +14,6 @@ Red Willow,Ward 2 Precinct 2,President,3,LIB,Gary Johnson and James P. Gray,4
 Red Willow,Ward 3 Precinct 1,President,3,LIB,Gary Johnson and James P. Gray,1
 Red Willow,Ward 3 Precinct 3,President,3,LIB,Gary Johnson and James P. Gray,2
 Red Willow,Ward 4 Precinct 1,President,3,LIB,Gary Johnson and James P. Gray,5
-Red Willow,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Red Willow,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Red Willow,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Red Willow,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -32,7 +31,6 @@ Red Willow,Ward 2 Precinct 2,President,3,DEM,"Barack Obama and Joseph R. Biden, 
 Red Willow,Ward 3 Precinct 1,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",68
 Red Willow,Ward 3 Precinct 3,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",49
 Red Willow,Ward 4 Precinct 1,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",74
-Red Willow,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Red Willow,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Red Willow,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",12
 Red Willow,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -50,7 +48,6 @@ Red Willow,Ward 2 Precinct 2,President,3,ZZZ,Randall A. Terry and Marjorie Smith
 Red Willow,Ward 3 Precinct 1,President,3,ZZZ,Randall A. Terry and Marjorie Smith,4
 Red Willow,Ward 3 Precinct 3,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Red Willow,Ward 4 Precinct 1,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Red Willow,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Red Willow,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Red Willow,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Red Willow,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -68,7 +65,6 @@ Red Willow,Ward 2 Precinct 2,President,3,REP,Mitt Romney and Paul Ryan,276
 Red Willow,Ward 3 Precinct 1,President,3,REP,Mitt Romney and Paul Ryan,219
 Red Willow,Ward 3 Precinct 3,President,3,REP,Mitt Romney and Paul Ryan,230
 Red Willow,Ward 4 Precinct 1,President,3,REP,Mitt Romney and Paul Ryan,301
-Red Willow,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Red Willow,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Red Willow,Provisional,President,3,REP,Mitt Romney and Paul Ryan,36
 Red Willow,Countywide,Senator,3,REP,Deb Fischer,0
@@ -86,7 +82,6 @@ Red Willow,Ward 2 Precinct 2,Senator,3,REP,Deb Fischer,267
 Red Willow,Ward 3 Precinct 1,Senator,3,REP,Deb Fischer,220
 Red Willow,Ward 3 Precinct 3,Senator,3,REP,Deb Fischer,216
 Red Willow,Ward 4 Precinct 1,Senator,3,REP,Deb Fischer,283
-Red Willow,EV/AB,Senator,3,REP,Deb Fischer,0
 Red Willow,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Red Willow,Provisional,Senator,3,REP,Deb Fischer,29
 Red Willow,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -104,7 +99,6 @@ Red Willow,Ward 2 Precinct 2,Senator,3,DEM,Bob Kerrey,85
 Red Willow,Ward 3 Precinct 1,Senator,3,DEM,Bob Kerrey,74
 Red Willow,Ward 3 Precinct 3,Senator,3,DEM,Bob Kerrey,65
 Red Willow,Ward 4 Precinct 1,Senator,3,DEM,Bob Kerrey,89
-Red Willow,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Red Willow,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Red Willow,Provisional,Senator,3,DEM,Bob Kerrey,17
 Red Willow,Countywide,Representative,3,REP,Adrian Smith,0
@@ -122,7 +116,6 @@ Red Willow,Ward 2 Precinct 2,Representative,3,REP,Adrian Smith,292
 Red Willow,Ward 3 Precinct 1,Representative,3,REP,Adrian Smith,236
 Red Willow,Ward 3 Precinct 3,Representative,3,REP,Adrian Smith,228
 Red Willow,Ward 4 Precinct 1,Representative,3,REP,Adrian Smith,306
-Red Willow,EV/AB,Representative,3,REP,Adrian Smith,0
 Red Willow,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Red Willow,Provisional,Representative,3,REP,Adrian Smith,38
 Red Willow,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -140,6 +133,5 @@ Red Willow,Ward 2 Precinct 2,Representative,3,DEM,Mark Sullivan,59
 Red Willow,Ward 3 Precinct 1,Representative,3,DEM,Mark Sullivan,56
 Red Willow,Ward 3 Precinct 3,Representative,3,DEM,Mark Sullivan,48
 Red Willow,Ward 4 Precinct 1,Representative,3,DEM,Mark Sullivan,66
-Red Willow,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Red Willow,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Red Willow,Provisional,Representative,3,DEM,Mark Sullivan,8

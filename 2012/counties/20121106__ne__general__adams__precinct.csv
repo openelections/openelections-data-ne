@@ -29,7 +29,6 @@ Adams,4-B,President,3,LIB,Gary Johnson and James P. Gray,5
 Adams,4-C,President,3,LIB,Gary Johnson and James P. Gray,7
 Adams,4-D,President,3,LIB,Gary Johnson and James P. Gray,11
 Adams,4-E,President,3,LIB,Gary Johnson and James P. Gray,1
-Adams,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Adams,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Adams,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Adams,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -62,7 +61,6 @@ Adams,4-B,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",164
 Adams,4-C,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",110
 Adams,4-D,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",212
 Adams,4-E,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",29
-Adams,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Adams,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Adams,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Adams,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -95,7 +93,6 @@ Adams,4-B,President,3,ZZZ,Randall A. Terry and Marjorie Smith,5
 Adams,4-C,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Adams,4-D,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Adams,4-E,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Adams,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Adams,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Adams,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Adams,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -128,7 +125,6 @@ Adams,4-B,President,3,REP,Mitt Romney and Paul Ryan,241
 Adams,4-C,President,3,REP,Mitt Romney and Paul Ryan,142
 Adams,4-D,President,3,REP,Mitt Romney and Paul Ryan,400
 Adams,4-E,President,3,REP,Mitt Romney and Paul Ryan,94
-Adams,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Adams,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Adams,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Adams,Countywide,Senator,3,REP,Deb Fischer,0
@@ -161,7 +157,6 @@ Adams,4-B,Senator,3,REP,Deb Fischer,243
 Adams,4-C,Senator,3,REP,Deb Fischer,138
 Adams,4-D,Senator,3,REP,Deb Fischer,394
 Adams,4-E,Senator,3,REP,Deb Fischer,95
-Adams,EV/AB,Senator,3,REP,Deb Fischer,0
 Adams,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Adams,Provisional,Senator,3,REP,Deb Fischer,0
 Adams,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -194,7 +189,6 @@ Adams,4-B,Senator,3,DEM,Bob Kerrey,178
 Adams,4-C,Senator,3,DEM,Bob Kerrey,120
 Adams,4-D,Senator,3,DEM,Bob Kerrey,240
 Adams,4-E,Senator,3,DEM,Bob Kerrey,30
-Adams,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Adams,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Adams,Provisional,Senator,3,DEM,Bob Kerrey,0
 Adams,Countywide,Representative,3,REP,Adrian Smith,0
@@ -227,7 +221,6 @@ Adams,4-B,Representative,3,REP,Adrian Smith,256
 Adams,4-C,Representative,3,REP,Adrian Smith,155
 Adams,4-D,Representative,3,REP,Adrian Smith,405
 Adams,4-E,Representative,3,REP,Adrian Smith,98
-Adams,EV/AB,Representative,3,REP,Adrian Smith,0
 Adams,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Adams,Provisional,Representative,3,REP,Adrian Smith,0
 Adams,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -260,7 +253,6 @@ Adams,4-B,Representative,3,DEM,Mark Sullivan,156
 Adams,4-C,Representative,3,DEM,Mark Sullivan,98
 Adams,4-D,Representative,3,DEM,Mark Sullivan,217
 Adams,4-E,Representative,3,DEM,Mark Sullivan,24
-Adams,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Adams,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Adams,Provisional,Representative,3,DEM,Mark Sullivan,0
 Adams,Countywide,Legislature,LD0033,NON,Marvin Butch Hughes,0
@@ -293,7 +285,6 @@ Adams,4-B,Legislature,LD0033,NON,Marvin Butch Hughes,123
 Adams,4-C,Legislature,LD0033,NON,Marvin Butch Hughes,71
 Adams,4-D,Legislature,LD0033,NON,Marvin Butch Hughes,172
 Adams,4-E,Legislature,LD0033,NON,Marvin Butch Hughes,43
-Adams,EV/AB,Legislature,LD0033,NON,Marvin Butch Hughes,0
 Adams,New/Former Resident,Legislature,LD0033,NON,Marvin Butch Hughes,0
 Adams,Provisional,Legislature,LD0033,NON,Marvin Butch Hughes,0
 Adams,Countywide,Legislature,LD0033,NON,Les Seiler,0
@@ -326,6 +317,5 @@ Adams,4-B,Legislature,LD0033,NON,Les Seiler,273
 Adams,4-C,Legislature,LD0033,NON,Les Seiler,163
 Adams,4-D,Legislature,LD0033,NON,Les Seiler,417
 Adams,4-E,Legislature,LD0033,NON,Les Seiler,77
-Adams,EV/AB,Legislature,LD0033,NON,Les Seiler,0
 Adams,New/Former Resident,Legislature,LD0033,NON,Les Seiler,0
 Adams,Provisional,Legislature,LD0033,NON,Les Seiler,0

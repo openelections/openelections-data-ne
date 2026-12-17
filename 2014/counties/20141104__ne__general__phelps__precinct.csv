@@ -14,7 +14,6 @@ Phelps,Ward 1,U.S. Senate,3,DEM,Dave Domina,59
 Phelps,Ward 2,U.S. Senate,3,DEM,Dave Domina,67
 Phelps,Ward 3,U.S. Senate,3,DEM,Dave Domina,68
 Phelps,Ward 4,U.S. Senate,3,DEM,Dave Domina,68
-Phelps,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Phelps,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Phelps,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Phelps,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,19
@@ -31,7 +30,6 @@ Phelps,Ward 1,U.S. Senate,3,,Jim Jenkins,13
 Phelps,Ward 2,U.S. Senate,3,,Jim Jenkins,13
 Phelps,Ward 3,U.S. Senate,3,,Jim Jenkins,8
 Phelps,Ward 4,U.S. Senate,3,,Jim Jenkins,9
-Phelps,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Phelps,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Phelps,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Phelps,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,394
@@ -48,7 +46,6 @@ Phelps,Ward 1,U.S. Senate,3,REP,Ben Sasse,271
 Phelps,Ward 2,U.S. Senate,3,REP,Ben Sasse,321
 Phelps,Ward 3,U.S. Senate,3,REP,Ben Sasse,335
 Phelps,Ward 4,U.S. Senate,3,REP,Ben Sasse,375
-Phelps,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Phelps,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Phelps,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Phelps,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,3
@@ -65,7 +62,6 @@ Phelps,Ward 1,U.S. Senate,3,,Todd F. Watson,8
 Phelps,Ward 2,U.S. Senate,3,,Todd F. Watson,4
 Phelps,Ward 3,U.S. Senate,3,,Todd F. Watson,5
 Phelps,Ward 4,U.S. Senate,3,,Todd F. Watson,8
-Phelps,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Phelps,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Phelps,Countywide,U.S. House,3,REP,Adrian Smith,0
 Phelps,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,408
@@ -82,7 +78,6 @@ Phelps,Ward 1,U.S. House,3,REP,Adrian Smith,280
 Phelps,Ward 2,U.S. House,3,REP,Adrian Smith,332
 Phelps,Ward 3,U.S. House,3,REP,Adrian Smith,345
 Phelps,Ward 4,U.S. House,3,REP,Adrian Smith,375
-Phelps,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Phelps,Provisional,U.S. House,3,REP,Adrian Smith,0
 Phelps,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Phelps,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,89
@@ -99,7 +94,6 @@ Phelps,Ward 1,U.S. House,3,DEM,Mark Sullivan,68
 Phelps,Ward 2,U.S. House,3,DEM,Mark Sullivan,70
 Phelps,Ward 3,U.S. House,3,DEM,Mark Sullivan,68
 Phelps,Ward 4,U.S. House,3,DEM,Mark Sullivan,78
-Phelps,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Phelps,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Phelps,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Phelps,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,121
@@ -116,7 +110,6 @@ Phelps,Ward 1,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,117
 Phelps,Ward 2,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,122
 Phelps,Ward 3,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,123
 Phelps,Ward 4,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,120
-Phelps,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Phelps,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Phelps,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Phelps,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,361
@@ -133,7 +126,6 @@ Phelps,Ward 1,Governor,3,REP,Pete Ricketts and Mike Foley,213
 Phelps,Ward 2,Governor,3,REP,Pete Ricketts and Mike Foley,264
 Phelps,Ward 3,Governor,3,REP,Pete Ricketts and Mike Foley,275
 Phelps,Ward 4,Governor,3,REP,Pete Ricketts and Mike Foley,313
-Phelps,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Phelps,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Phelps,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Phelps,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,8
@@ -150,7 +142,6 @@ Phelps,Ward 1,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,17
 Phelps,Ward 2,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 Phelps,Ward 3,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,11
 Phelps,Ward 4,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,19
-Phelps,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Phelps,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Phelps,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Phelps,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,44
@@ -167,7 +158,6 @@ Phelps,Ward 1,Secretary of State,3,LIB,Ben Backus,62
 Phelps,Ward 2,Secretary of State,3,LIB,Ben Backus,54
 Phelps,Ward 3,Secretary of State,3,LIB,Ben Backus,46
 Phelps,Ward 4,Secretary of State,3,LIB,Ben Backus,59
-Phelps,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Phelps,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Phelps,Countywide,Secretary of State,3,REP,John A. Gale,0
 Phelps,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,422
@@ -184,7 +174,6 @@ Phelps,Ward 1,Secretary of State,3,REP,John A. Gale,266
 Phelps,Ward 2,Secretary of State,3,REP,John A. Gale,324
 Phelps,Ward 3,Secretary of State,3,REP,John A. Gale,345
 Phelps,Ward 4,Secretary of State,3,REP,John A. Gale,374
-Phelps,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Phelps,Provisional,Secretary of State,3,REP,John A. Gale,0
 Phelps,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Phelps,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,11
@@ -201,7 +190,6 @@ Phelps,Ward 1,State Treasurer,3,LIB,Michael Knebel,18
 Phelps,Ward 2,State Treasurer,3,LIB,Michael Knebel,23
 Phelps,Ward 3,State Treasurer,3,LIB,Michael Knebel,11
 Phelps,Ward 4,State Treasurer,3,LIB,Michael Knebel,25
-Phelps,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Phelps,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Phelps,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Phelps,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,61
@@ -218,7 +206,6 @@ Phelps,Ward 1,State Treasurer,3,DEM,Michael J. O'Hara,55
 Phelps,Ward 2,State Treasurer,3,DEM,Michael J. O'Hara,59
 Phelps,Ward 3,State Treasurer,3,DEM,Michael J. O'Hara,49
 Phelps,Ward 4,State Treasurer,3,DEM,Michael J. O'Hara,65
-Phelps,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Phelps,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Phelps,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Phelps,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,418
@@ -235,7 +222,6 @@ Phelps,Ward 1,State Treasurer,3,REP,Don Stenberg,270
 Phelps,Ward 2,State Treasurer,3,REP,Don Stenberg,312
 Phelps,Ward 3,State Treasurer,3,REP,Don Stenberg,349
 Phelps,Ward 4,State Treasurer,3,REP,Don Stenberg,356
-Phelps,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Phelps,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Phelps,Countywide,Attorney General,3,REP,Doug Peterson,0
 Phelps,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,398
@@ -252,7 +238,6 @@ Phelps,Ward 1,Attorney General,3,REP,Doug Peterson,259
 Phelps,Ward 2,Attorney General,3,REP,Doug Peterson,318
 Phelps,Ward 3,Attorney General,3,REP,Doug Peterson,335
 Phelps,Ward 4,Attorney General,3,REP,Doug Peterson,380
-Phelps,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Phelps,Provisional,Attorney General,3,REP,Doug Peterson,0
 Phelps,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Phelps,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,82
@@ -269,7 +254,6 @@ Phelps,Ward 1,Attorney General,3,DEM,Janet Stewart,80
 Phelps,Ward 2,Attorney General,3,DEM,Janet Stewart,68
 Phelps,Ward 3,Attorney General,3,DEM,Janet Stewart,66
 Phelps,Ward 4,Attorney General,3,DEM,Janet Stewart,61
-Phelps,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Phelps,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Phelps,Countywide,Auditor,3,REP,Charlie Janssen,0
 Phelps,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,350
@@ -286,7 +270,6 @@ Phelps,Ward 1,Auditor,3,REP,Charlie Janssen,234
 Phelps,Ward 2,Auditor,3,REP,Charlie Janssen,275
 Phelps,Ward 3,Auditor,3,REP,Charlie Janssen,297
 Phelps,Ward 4,Auditor,3,REP,Charlie Janssen,328
-Phelps,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Phelps,Provisional,Auditor,3,REP,Charlie Janssen,0
 Phelps,Countywide,Auditor,3,DEM,Amanda McGill,0
 Phelps,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,105
@@ -303,7 +286,6 @@ Phelps,Ward 1,Auditor,3,DEM,Amanda McGill,95
 Phelps,Ward 2,Auditor,3,DEM,Amanda McGill,100
 Phelps,Ward 3,Auditor,3,DEM,Amanda McGill,83
 Phelps,Ward 4,Auditor,3,DEM,Amanda McGill,95
-Phelps,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Phelps,Provisional,Auditor,3,DEM,Amanda McGill,0
 Phelps,Countywide,Legislature,LD0038,NON,John L. Kuehn,0
 Phelps,Absentee/Early Vote,Legislature,LD0038,NON,John L. Kuehn,348
@@ -320,5 +302,4 @@ Phelps,Ward 1,Legislature,LD0038,NON,John L. Kuehn,270
 Phelps,Ward 2,Legislature,LD0038,NON,John L. Kuehn,308
 Phelps,Ward 3,Legislature,LD0038,NON,John L. Kuehn,309
 Phelps,Ward 4,Legislature,LD0038,NON,John L. Kuehn,360
-Phelps,Absentee/Early Vote,Legislature,LD0038,NON,John L. Kuehn,0
 Phelps,Provisional,Legislature,LD0038,NON,John L. Kuehn,0

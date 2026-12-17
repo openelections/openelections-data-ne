@@ -13,7 +13,6 @@ York,Ward 2B,U.S. Senate,3,DEM,Dave Domina,62
 York,Ward 3,U.S. Senate,3,DEM,Dave Domina,52
 York,Ward 4A,U.S. Senate,3,DEM,Dave Domina,84
 York,Ward 4B,U.S. Senate,3,DEM,Dave Domina,64
-York,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 York,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 York,Countywide,U.S. Senate,3,,Jim Jenkins,0
 York,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,46
@@ -29,7 +28,6 @@ York,Ward 2B,U.S. Senate,3,,Jim Jenkins,7
 York,Ward 3,U.S. Senate,3,,Jim Jenkins,19
 York,Ward 4A,U.S. Senate,3,,Jim Jenkins,36
 York,Ward 4B,U.S. Senate,3,,Jim Jenkins,28
-York,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 York,Provisional,U.S. Senate,3,,Jim Jenkins,0
 York,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 York,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,448
@@ -45,7 +43,6 @@ York,Ward 2B,U.S. Senate,3,REP,Ben Sasse,194
 York,Ward 3,U.S. Senate,3,REP,Ben Sasse,188
 York,Ward 4A,U.S. Senate,3,REP,Ben Sasse,377
 York,Ward 4B,U.S. Senate,3,REP,Ben Sasse,293
-York,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 York,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 York,Countywide,U.S. Senate,3,,Todd F. Watson,0
 York,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,11
@@ -61,7 +58,6 @@ York,Ward 2B,U.S. Senate,3,,Todd F. Watson,13
 York,Ward 3,U.S. Senate,3,,Todd F. Watson,9
 York,Ward 4A,U.S. Senate,3,,Todd F. Watson,14
 York,Ward 4B,U.S. Senate,3,,Todd F. Watson,13
-York,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 York,Provisional,U.S. Senate,3,,Todd F. Watson,0
 York,Countywide,Representative,3,REP,Adrian Smith,0
 York,Absentee/Early Vote,Representative,3,REP,Adrian Smith,476
@@ -77,7 +73,6 @@ York,Ward 2B,Representative,3,REP,Adrian Smith,210
 York,Ward 3,Representative,3,REP,Adrian Smith,195
 York,Ward 4A,Representative,3,REP,Adrian Smith,396
 York,Ward 4B,Representative,3,REP,Adrian Smith,313
-York,Absentee/Early Vote,Representative,3,REP,Adrian Smith,0
 York,Provisional,Representative,3,REP,Adrian Smith,0
 York,Countywide,Representative,3,DEM,Mark Sullivan,0
 York,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,161
@@ -93,7 +88,6 @@ York,Ward 2B,Representative,3,DEM,Mark Sullivan,64
 York,Ward 3,Representative,3,DEM,Mark Sullivan,70
 York,Ward 4A,Representative,3,DEM,Mark Sullivan,106
 York,Ward 4B,Representative,3,DEM,Mark Sullivan,80
-York,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,0
 York,Provisional,Representative,3,DEM,Mark Sullivan,0
 York,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 York,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,195
@@ -109,7 +103,6 @@ York,Ward 2B,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,86
 York,Ward 3,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,82
 York,Ward 4A,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,128
 York,Ward 4B,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,117
-York,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 York,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 York,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 York,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,420
@@ -125,7 +118,6 @@ York,Ward 2B,Governor,3,REP,Pete Ricketts and Mike Foley,179
 York,Ward 3,Governor,3,REP,Pete Ricketts and Mike Foley,171
 York,Ward 4A,Governor,3,REP,Pete Ricketts and Mike Foley,362
 York,Ward 4B,Governor,3,REP,Pete Ricketts and Mike Foley,260
-York,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 York,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 York,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 York,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,18
@@ -141,7 +133,6 @@ York,Ward 2B,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
 York,Ward 3,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 York,Ward 4A,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 York,Ward 4B,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,22
-York,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 York,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 York,Countywide,Secretary of State,3,LIB,Ben Backus,0
 York,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,95
@@ -157,7 +148,6 @@ York,Ward 2B,Secretary of State,3,LIB,Ben Backus,62
 York,Ward 3,Secretary of State,3,LIB,Ben Backus,39
 York,Ward 4A,Secretary of State,3,LIB,Ben Backus,64
 York,Ward 4B,Secretary of State,3,LIB,Ben Backus,58
-York,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 York,Provisional,Secretary of State,3,LIB,Ben Backus,0
 York,Countywide,Secretary of State,3,REP,John A. Gale,0
 York,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,515
@@ -173,7 +163,6 @@ York,Ward 2B,Secretary of State,3,REP,John A. Gale,192
 York,Ward 3,Secretary of State,3,REP,John A. Gale,219
 York,Ward 4A,Secretary of State,3,REP,John A. Gale,413
 York,Ward 4B,Secretary of State,3,REP,John A. Gale,304
-York,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 York,Provisional,Secretary of State,3,REP,John A. Gale,0
 York,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 York,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,27
@@ -189,7 +178,6 @@ York,Ward 2B,State Treasurer,3,LIB,Michael Knebel,18
 York,Ward 3,State Treasurer,3,LIB,Michael Knebel,16
 York,Ward 4A,State Treasurer,3,LIB,Michael Knebel,19
 York,Ward 4B,State Treasurer,3,LIB,Michael Knebel,27
-York,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 York,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 York,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 York,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,107
@@ -205,7 +193,6 @@ York,Ward 2B,State Treasurer,3,DEM,Michael J. O'Hara,53
 York,Ward 3,State Treasurer,3,DEM,Michael J. O'Hara,41
 York,Ward 4A,State Treasurer,3,DEM,Michael J. O'Hara,72
 York,Ward 4B,State Treasurer,3,DEM,Michael J. O'Hara,44
-York,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 York,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 York,Countywide,State Treasurer,3,REP,Don Stenberg,0
 York,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,496
@@ -221,7 +208,6 @@ York,Ward 2B,State Treasurer,3,REP,Don Stenberg,193
 York,Ward 3,State Treasurer,3,REP,Don Stenberg,204
 York,Ward 4A,State Treasurer,3,REP,Don Stenberg,403
 York,Ward 4B,State Treasurer,3,REP,Don Stenberg,316
-York,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 York,Provisional,State Treasurer,3,REP,Don Stenberg,0
 York,Countywide,Attorney General,3,REP,Doug Peterson,0
 York,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,464
@@ -237,7 +223,6 @@ York,Ward 2B,Attorney General,3,REP,Doug Peterson,201
 York,Ward 3,Attorney General,3,REP,Doug Peterson,205
 York,Ward 4A,Attorney General,3,REP,Doug Peterson,383
 York,Ward 4B,Attorney General,3,REP,Doug Peterson,303
-York,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 York,Provisional,Attorney General,3,REP,Doug Peterson,0
 York,Countywide,Attorney General,3,DEM,Janet Stewart,0
 York,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,146
@@ -253,7 +238,6 @@ York,Ward 2B,Attorney General,3,DEM,Janet Stewart,57
 York,Ward 3,Attorney General,3,DEM,Janet Stewart,54
 York,Ward 4A,Attorney General,3,DEM,Janet Stewart,101
 York,Ward 4B,Attorney General,3,DEM,Janet Stewart,74
-York,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 York,Provisional,Attorney General,3,DEM,Janet Stewart,0
 York,Countywide,Auditor,3,REP,Charlie Janssen,0
 York,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,396
@@ -269,7 +253,6 @@ York,Ward 2B,Auditor,3,REP,Charlie Janssen,172
 York,Ward 3,Auditor,3,REP,Charlie Janssen,180
 York,Ward 4A,Auditor,3,REP,Charlie Janssen,336
 York,Ward 4B,Auditor,3,REP,Charlie Janssen,254
-York,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 York,Provisional,Auditor,3,REP,Charlie Janssen,0
 York,Countywide,Auditor,3,DEM,Amanda McGill,0
 York,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,197
@@ -285,7 +268,6 @@ York,Ward 2B,Auditor,3,DEM,Amanda McGill,79
 York,Ward 3,Auditor,3,DEM,Amanda McGill,72
 York,Ward 4A,Auditor,3,DEM,Amanda McGill,136
 York,Ward 4B,Auditor,3,DEM,Amanda McGill,113
-York,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 York,Provisional,Auditor,3,DEM,Amanda McGill,0
 York,Countywide,Legislature,LD0024,NON,Mark A. Kolterman,0
 York,Absentee/Early Vote,Legislature,LD0024,NON,Mark A. Kolterman,398
@@ -301,7 +283,6 @@ York,Ward 2B,Legislature,LD0024,NON,Mark A. Kolterman,164
 York,Ward 3,Legislature,LD0024,NON,Mark A. Kolterman,149
 York,Ward 4A,Legislature,LD0024,NON,Mark A. Kolterman,311
 York,Ward 4B,Legislature,LD0024,NON,Mark A. Kolterman,232
-York,Absentee/Early Vote,Legislature,LD0024,NON,Mark A. Kolterman,0
 York,Provisional,Legislature,LD0024,NON,Mark A. Kolterman,0
 York,Countywide,Legislature,LD0024,NON,Kirk Tesar,0
 York,Absentee/Early Vote,Legislature,LD0024,NON,Kirk Tesar,119
@@ -317,5 +298,4 @@ York,Ward 2B,Legislature,LD0024,NON,Kirk Tesar,64
 York,Ward 3,Legislature,LD0024,NON,Kirk Tesar,67
 York,Ward 4A,Legislature,LD0024,NON,Kirk Tesar,97
 York,Ward 4B,Legislature,LD0024,NON,Kirk Tesar,89
-York,Absentee/Early Vote,Legislature,LD0024,NON,Kirk Tesar,0
 York,Provisional,Legislature,LD0024,NON,Kirk Tesar,0

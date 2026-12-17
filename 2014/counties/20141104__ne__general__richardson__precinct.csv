@@ -16,7 +16,6 @@ Richardson,Liberty,U.S. Senate,3,DEM,Dave Domina,26
 Richardson,East Muddy,U.S. Senate,3,DEM,Dave Domina,19
 Richardson,WMuddy/Porter,U.S. Senate,3,DEM,Dave Domina,31
 Richardson,Salem,U.S. Senate,3,DEM,Dave Domina,11
-Richardson,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Richardson,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Richardson,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Richardson,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
@@ -35,7 +34,6 @@ Richardson,Liberty,U.S. Senate,3,,Jim Jenkins,2
 Richardson,East Muddy,U.S. Senate,3,,Jim Jenkins,2
 Richardson,WMuddy/Porter,U.S. Senate,3,,Jim Jenkins,2
 Richardson,Salem,U.S. Senate,3,,Jim Jenkins,0
-Richardson,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Richardson,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Richardson,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Richardson,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
@@ -54,7 +52,6 @@ Richardson,Liberty,U.S. Senate,3,REP,Ben Sasse,77
 Richardson,East Muddy,U.S. Senate,3,REP,Ben Sasse,47
 Richardson,WMuddy/Porter,U.S. Senate,3,REP,Ben Sasse,109
 Richardson,Salem,U.S. Senate,3,REP,Ben Sasse,59
-Richardson,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Richardson,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Richardson,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Richardson,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
@@ -73,7 +70,6 @@ Richardson,Liberty,U.S. Senate,3,,Todd F. Watson,3
 Richardson,East Muddy,U.S. Senate,3,,Todd F. Watson,1
 Richardson,WMuddy/Porter,U.S. Senate,3,,Todd F. Watson,2
 Richardson,Salem,U.S. Senate,3,,Todd F. Watson,1
-Richardson,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Richardson,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Richardson,Countywide,Representative,3,REP,Adrian Smith,0
 Richardson,Absentee/Early Vote,Representative,3,REP,Adrian Smith,0
@@ -92,7 +88,6 @@ Richardson,Liberty,Representative,3,REP,Adrian Smith,76
 Richardson,East Muddy,Representative,3,REP,Adrian Smith,44
 Richardson,WMuddy/Porter,Representative,3,REP,Adrian Smith,106
 Richardson,Salem,Representative,3,REP,Adrian Smith,49
-Richardson,Absentee/Early Vote,Representative,3,REP,Adrian Smith,0
 Richardson,Provisional,Representative,3,REP,Adrian Smith,0
 Richardson,Countywide,Representative,3,DEM,Mark Sullivan,0
 Richardson,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,0
@@ -111,7 +106,6 @@ Richardson,Liberty,Representative,3,DEM,Mark Sullivan,28
 Richardson,East Muddy,Representative,3,DEM,Mark Sullivan,24
 Richardson,WMuddy/Porter,Representative,3,DEM,Mark Sullivan,30
 Richardson,Salem,Representative,3,DEM,Mark Sullivan,19
-Richardson,Absentee/Early Vote,Representative,3,DEM,Mark Sullivan,0
 Richardson,Provisional,Representative,3,DEM,Mark Sullivan,0
 Richardson,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Richardson,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
@@ -130,7 +124,6 @@ Richardson,Liberty,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,43
 Richardson,East Muddy,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,33
 Richardson,WMuddy/Porter,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,53
 Richardson,Salem,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,22
-Richardson,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Richardson,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Richardson,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Richardson,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
@@ -149,7 +142,6 @@ Richardson,Liberty,Governor,3,REP,Pete Ricketts and Mike Foley,60
 Richardson,East Muddy,Governor,3,REP,Pete Ricketts and Mike Foley,33
 Richardson,WMuddy/Porter,Governor,3,REP,Pete Ricketts and Mike Foley,81
 Richardson,Salem,Governor,3,REP,Pete Ricketts and Mike Foley,46
-Richardson,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Richardson,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Richardson,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Richardson,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
@@ -168,7 +160,6 @@ Richardson,Liberty,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,4
 Richardson,East Muddy,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,2
 Richardson,WMuddy/Porter,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,8
 Richardson,Salem,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,1
-Richardson,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Richardson,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Richardson,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Richardson,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
@@ -187,7 +178,6 @@ Richardson,Liberty,Secretary of State,3,LIB,Ben Backus,22
 Richardson,East Muddy,Secretary of State,3,LIB,Ben Backus,23
 Richardson,WMuddy/Porter,Secretary of State,3,LIB,Ben Backus,29
 Richardson,Salem,Secretary of State,3,LIB,Ben Backus,20
-Richardson,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Richardson,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Richardson,Countywide,Secretary of State,3,REP,John A. Gale,0
 Richardson,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
@@ -206,7 +196,6 @@ Richardson,Liberty,Secretary of State,3,REP,John A. Gale,78
 Richardson,East Muddy,Secretary of State,3,REP,John A. Gale,44
 Richardson,WMuddy/Porter,Secretary of State,3,REP,John A. Gale,106
 Richardson,Salem,Secretary of State,3,REP,John A. Gale,45
-Richardson,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Richardson,Provisional,Secretary of State,3,REP,John A. Gale,0
 Richardson,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Richardson,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
@@ -225,7 +214,6 @@ Richardson,Liberty,State Treasurer,3,LIB,Michael Knebel,5
 Richardson,East Muddy,State Treasurer,3,LIB,Michael Knebel,8
 Richardson,WMuddy/Porter,State Treasurer,3,LIB,Michael Knebel,8
 Richardson,Salem,State Treasurer,3,LIB,Michael Knebel,7
-Richardson,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Richardson,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Richardson,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Richardson,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
@@ -244,7 +232,6 @@ Richardson,Liberty,State Treasurer,3,DEM,Michael J. O'Hara,23
 Richardson,East Muddy,State Treasurer,3,DEM,Michael J. O'Hara,15
 Richardson,WMuddy/Porter,State Treasurer,3,DEM,Michael J. O'Hara,30
 Richardson,Salem,State Treasurer,3,DEM,Michael J. O'Hara,12
-Richardson,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Richardson,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Richardson,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Richardson,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
@@ -263,7 +250,6 @@ Richardson,Liberty,State Treasurer,3,REP,Don Stenberg,77
 Richardson,East Muddy,State Treasurer,3,REP,Don Stenberg,44
 Richardson,WMuddy/Porter,State Treasurer,3,REP,Don Stenberg,101
 Richardson,Salem,State Treasurer,3,REP,Don Stenberg,49
-Richardson,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Richardson,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Richardson,Countywide,Attorney General,3,REP,Doug Peterson,0
 Richardson,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
@@ -282,7 +268,6 @@ Richardson,Liberty,Attorney General,3,REP,Doug Peterson,71
 Richardson,East Muddy,Attorney General,3,REP,Doug Peterson,47
 Richardson,WMuddy/Porter,Attorney General,3,REP,Doug Peterson,92
 Richardson,Salem,Attorney General,3,REP,Doug Peterson,53
-Richardson,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Richardson,Provisional,Attorney General,3,REP,Doug Peterson,0
 Richardson,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Richardson,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
@@ -301,7 +286,6 @@ Richardson,Liberty,Attorney General,3,DEM,Janet Stewart,33
 Richardson,East Muddy,Attorney General,3,DEM,Janet Stewart,21
 Richardson,WMuddy/Porter,Attorney General,3,DEM,Janet Stewart,42
 Richardson,Salem,Attorney General,3,DEM,Janet Stewart,12
-Richardson,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Richardson,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Richardson,Countywide,Auditor,3,REP,Charlie Janssen,0
 Richardson,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
@@ -320,7 +304,6 @@ Richardson,Liberty,Auditor,3,REP,Charlie Janssen,66
 Richardson,East Muddy,Auditor,3,REP,Charlie Janssen,38
 Richardson,WMuddy/Porter,Auditor,3,REP,Charlie Janssen,78
 Richardson,Salem,Auditor,3,REP,Charlie Janssen,36
-Richardson,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Richardson,Provisional,Auditor,3,REP,Charlie Janssen,0
 Richardson,Countywide,Auditor,3,DEM,Amanda McGill,0
 Richardson,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
@@ -339,5 +322,4 @@ Richardson,Liberty,Auditor,3,DEM,Amanda McGill,36
 Richardson,East Muddy,Auditor,3,DEM,Amanda McGill,28
 Richardson,WMuddy/Porter,Auditor,3,DEM,Amanda McGill,53
 Richardson,Salem,Auditor,3,DEM,Amanda McGill,26
-Richardson,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Richardson,Provisional,Auditor,3,DEM,Amanda McGill,0

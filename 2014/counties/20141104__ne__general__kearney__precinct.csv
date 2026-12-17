@@ -1,6 +1,5 @@
 county,precinct,office,district,party,candidate,votes
 Kearney,Countywide,U.S. Senate,3,DEM,Dave Domina,0
-Kearney,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Kearney,Lowell,U.S. Senate,3,DEM,Dave Domina,6
 Kearney,Newark/Blaine,U.S. Senate,3,DEM,Dave Domina,25
 Kearney,Logan/Hayes/Sherman,U.S. Senate,3,DEM,Dave Domina,8
@@ -15,7 +14,6 @@ Kearney,Center,U.S. Senate,3,DEM,Dave Domina,53
 Kearney,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,55
 Kearney,Provisional,U.S. Senate,3,DEM,Dave Domina,2
 Kearney,Countywide,U.S. Senate,3,,Jim Jenkins,0
-Kearney,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Kearney,Lowell,U.S. Senate,3,,Jim Jenkins,6
 Kearney,Newark/Blaine,U.S. Senate,3,,Jim Jenkins,23
 Kearney,Logan/Hayes/Sherman,U.S. Senate,3,,Jim Jenkins,13
@@ -30,7 +28,6 @@ Kearney,Center,U.S. Senate,3,,Jim Jenkins,22
 Kearney,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,28
 Kearney,Provisional,U.S. Senate,3,,Jim Jenkins,1
 Kearney,Countywide,U.S. Senate,3,REP,Ben Sasse,0
-Kearney,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Kearney,Lowell,U.S. Senate,3,REP,Ben Sasse,55
 Kearney,Newark/Blaine,U.S. Senate,3,REP,Ben Sasse,195
 Kearney,Logan/Hayes/Sherman,U.S. Senate,3,REP,Ben Sasse,150
@@ -45,7 +42,6 @@ Kearney,Center,U.S. Senate,3,REP,Ben Sasse,238
 Kearney,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,187
 Kearney,Provisional,U.S. Senate,3,REP,Ben Sasse,9
 Kearney,Countywide,U.S. Senate,3,,Todd F. Watson,0
-Kearney,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Kearney,Lowell,U.S. Senate,3,,Todd F. Watson,1
 Kearney,Newark/Blaine,U.S. Senate,3,,Todd F. Watson,1
 Kearney,Logan/Hayes/Sherman,U.S. Senate,3,,Todd F. Watson,1
@@ -60,7 +56,6 @@ Kearney,Center,U.S. Senate,3,,Todd F. Watson,2
 Kearney,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,4
 Kearney,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Kearney,Countywide,U.S. House,3,REP,Adrian Smith,0
-Kearney,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Kearney,Lowell,U.S. House,3,REP,Adrian Smith,54
 Kearney,Newark/Blaine,U.S. House,3,REP,Adrian Smith,199
 Kearney,Logan/Hayes/Sherman,U.S. House,3,REP,Adrian Smith,156
@@ -75,7 +70,6 @@ Kearney,Center,U.S. House,3,REP,Adrian Smith,256
 Kearney,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,193
 Kearney,Provisional,U.S. House,3,REP,Adrian Smith,10
 Kearney,Countywide,U.S. House,3,DEM,Mark Sullivan,0
-Kearney,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Kearney,Lowell,U.S. House,3,DEM,Mark Sullivan,14
 Kearney,Newark/Blaine,U.S. House,3,DEM,Mark Sullivan,44
 Kearney,Logan/Hayes/Sherman,U.S. House,3,DEM,Mark Sullivan,14
@@ -90,7 +84,6 @@ Kearney,Center,U.S. House,3,DEM,Mark Sullivan,61
 Kearney,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,74
 Kearney,Provisional,U.S. House,3,DEM,Mark Sullivan,1
 Kearney,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
-Kearney,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Kearney,Lowell,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,16
 Kearney,Newark/Blaine,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,46
 Kearney,Logan/Hayes/Sherman,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,28
@@ -105,7 +98,6 @@ Kearney,Center,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,121
 Kearney,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,98
 Kearney,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,2
 Kearney,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
-Kearney,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Kearney,Lowell,Governor,3,REP,Pete Ricketts and Mike Foley,51
 Kearney,Newark/Blaine,Governor,3,REP,Pete Ricketts and Mike Foley,192
 Kearney,Logan/Hayes/Sherman,Governor,3,REP,Pete Ricketts and Mike Foley,135
@@ -120,7 +112,6 @@ Kearney,Center,Governor,3,REP,Pete Ricketts and Mike Foley,188
 Kearney,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,159
 Kearney,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,10
 Kearney,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
-Kearney,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Kearney,Lowell,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Kearney,Newark/Blaine,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,4
 Kearney,Logan/Hayes/Sherman,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
@@ -135,7 +126,6 @@ Kearney,Center,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,6
 Kearney,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,10
 Kearney,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Kearney,Countywide,Secretary of State,3,LIB,Ben Backus,0
-Kearney,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Kearney,Lowell,Secretary of State,3,LIB,Ben Backus,9
 Kearney,Newark/Blaine,Secretary of State,3,LIB,Ben Backus,27
 Kearney,Logan/Hayes/Sherman,Secretary of State,3,LIB,Ben Backus,19
@@ -150,7 +140,6 @@ Kearney,Center,Secretary of State,3,LIB,Ben Backus,49
 Kearney,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,38
 Kearney,Provisional,Secretary of State,3,LIB,Ben Backus,2
 Kearney,Countywide,Secretary of State,3,REP,John A. Gale,0
-Kearney,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Kearney,Lowell,Secretary of State,3,REP,John A. Gale,55
 Kearney,Newark/Blaine,Secretary of State,3,REP,John A. Gale,207
 Kearney,Logan/Hayes/Sherman,Secretary of State,3,REP,John A. Gale,149
@@ -165,7 +154,6 @@ Kearney,Center,Secretary of State,3,REP,John A. Gale,241
 Kearney,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,212
 Kearney,Provisional,Secretary of State,3,REP,John A. Gale,8
 Kearney,Countywide,State Treasurer,3,LIB,Michael Knebel,0
-Kearney,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Kearney,Lowell,State Treasurer,3,LIB,Michael Knebel,4
 Kearney,Newark/Blaine,State Treasurer,3,LIB,Michael Knebel,14
 Kearney,Logan/Hayes/Sherman,State Treasurer,3,LIB,Michael Knebel,14
@@ -180,7 +168,6 @@ Kearney,Center,State Treasurer,3,LIB,Michael Knebel,15
 Kearney,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,9
 Kearney,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Kearney,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
-Kearney,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Kearney,Lowell,State Treasurer,3,DEM,Michael J. O'Hara,7
 Kearney,Newark/Blaine,State Treasurer,3,DEM,Michael J. O'Hara,28
 Kearney,Logan/Hayes/Sherman,State Treasurer,3,DEM,Michael J. O'Hara,8
@@ -195,7 +182,6 @@ Kearney,Center,State Treasurer,3,DEM,Michael J. O'Hara,51
 Kearney,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,47
 Kearney,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,2
 Kearney,Countywide,State Treasurer,3,REP,Don Stenberg,0
-Kearney,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Kearney,Lowell,State Treasurer,3,REP,Don Stenberg,54
 Kearney,Newark/Blaine,State Treasurer,3,REP,Don Stenberg,200
 Kearney,Logan/Hayes/Sherman,State Treasurer,3,REP,Don Stenberg,149
@@ -210,7 +196,6 @@ Kearney,Center,State Treasurer,3,REP,Don Stenberg,240
 Kearney,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,210
 Kearney,Provisional,State Treasurer,3,REP,Don Stenberg,10
 Kearney,Countywide,Attorney General,3,REP,Doug Peterson,0
-Kearney,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Kearney,Lowell,Attorney General,3,REP,Doug Peterson,53
 Kearney,Newark/Blaine,Attorney General,3,REP,Doug Peterson,202
 Kearney,Logan/Hayes/Sherman,Attorney General,3,REP,Doug Peterson,155
@@ -225,7 +210,6 @@ Kearney,Center,Attorney General,3,REP,Doug Peterson,233
 Kearney,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,183
 Kearney,Provisional,Attorney General,3,REP,Doug Peterson,9
 Kearney,Countywide,Attorney General,3,DEM,Janet Stewart,0
-Kearney,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Kearney,Lowell,Attorney General,3,DEM,Janet Stewart,14
 Kearney,Newark/Blaine,Attorney General,3,DEM,Janet Stewart,37
 Kearney,Logan/Hayes/Sherman,Attorney General,3,DEM,Janet Stewart,16
@@ -240,7 +224,6 @@ Kearney,Center,Attorney General,3,DEM,Janet Stewart,70
 Kearney,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,70
 Kearney,Provisional,Attorney General,3,DEM,Janet Stewart,2
 Kearney,Countywide,Auditor,3,REP,Charlie Janssen,0
-Kearney,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Kearney,Lowell,Auditor,3,REP,Charlie Janssen,49
 Kearney,Newark/Blaine,Auditor,3,REP,Charlie Janssen,175
 Kearney,Logan/Hayes/Sherman,Auditor,3,REP,Charlie Janssen,139
@@ -255,7 +238,6 @@ Kearney,Center,Auditor,3,REP,Charlie Janssen,204
 Kearney,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,172
 Kearney,Provisional,Auditor,3,REP,Charlie Janssen,9
 Kearney,Countywide,Auditor,3,DEM,Amanda McGill,0
-Kearney,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Kearney,Lowell,Auditor,3,DEM,Amanda McGill,13
 Kearney,Newark/Blaine,Auditor,3,DEM,Amanda McGill,51
 Kearney,Logan/Hayes/Sherman,Auditor,3,DEM,Amanda McGill,23
@@ -270,7 +252,6 @@ Kearney,Center,Auditor,3,DEM,Amanda McGill,87
 Kearney,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,73
 Kearney,Provisional,Auditor,3,DEM,Amanda McGill,1
 Kearney,Countywide,Legislature,LD0038,NON,John L. Kuehn,0
-Kearney,Absentee/Early Vote,Legislature,LD0038,NON,John L. Kuehn,0
 Kearney,Lowell,Legislature,LD0038,NON,John L. Kuehn,53
 Kearney,Newark/Blaine,Legislature,LD0038,NON,John L. Kuehn,183
 Kearney,Logan/Hayes/Sherman,Legislature,LD0038,NON,John L. Kuehn,141

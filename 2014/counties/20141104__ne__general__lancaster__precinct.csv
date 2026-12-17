@@ -199,7 +199,6 @@ Lancaster,Waverly South,U.S. Senate,1,DEM,Dave Domina,172
 Lancaster,West Salt,U.S. Senate,1,DEM,Dave Domina,186
 Lancaster,Yankee Hill East,U.S. Senate,1,DEM,Dave Domina,82
 Lancaster,Yankee Hill West,U.S. Senate,1,DEM,Dave Domina,236
-Lancaster,Absentee/Early Vote,U.S. Senate,1,DEM,Dave Domina,0
 Lancaster,Provisional,U.S. Senate,1,DEM,Dave Domina,0
 Lancaster,Countywide,U.S. Senate,1,,Jim Jenkins,0
 Lancaster,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,0
@@ -401,7 +400,6 @@ Lancaster,Waverly South,U.S. Senate,1,,Jim Jenkins,43
 Lancaster,West Salt,U.S. Senate,1,,Jim Jenkins,11
 Lancaster,Yankee Hill East,U.S. Senate,1,,Jim Jenkins,5
 Lancaster,Yankee Hill West,U.S. Senate,1,,Jim Jenkins,30
-Lancaster,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,0
 Lancaster,Provisional,U.S. Senate,1,,Jim Jenkins,0
 Lancaster,Countywide,U.S. Senate,1,REP,Ben Sasse,0
 Lancaster,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,0
@@ -603,7 +601,6 @@ Lancaster,Waverly South,U.S. Senate,1,REP,Ben Sasse,413
 Lancaster,West Salt,U.S. Senate,1,REP,Ben Sasse,334
 Lancaster,Yankee Hill East,U.S. Senate,1,REP,Ben Sasse,104
 Lancaster,Yankee Hill West,U.S. Senate,1,REP,Ben Sasse,392
-Lancaster,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,0
 Lancaster,Provisional,U.S. Senate,1,REP,Ben Sasse,0
 Lancaster,Countywide,U.S. Senate,1,,Todd F. Watson,0
 Lancaster,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,0
@@ -805,7 +802,6 @@ Lancaster,Waverly South,U.S. Senate,1,,Todd F. Watson,12
 Lancaster,West Salt,U.S. Senate,1,,Todd F. Watson,5
 Lancaster,Yankee Hill East,U.S. Senate,1,,Todd F. Watson,1
 Lancaster,Yankee Hill West,U.S. Senate,1,,Todd F. Watson,5
-Lancaster,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,0
 Lancaster,Provisional,U.S. Senate,1,,Todd F. Watson,0
 Lancaster,Countywide,U.S. House,1,DEM,Dennis P. Crawford,0
 Lancaster,Absentee/Early Vote,U.S. House,1,DEM,Dennis P. Crawford,0
@@ -1007,7 +1003,6 @@ Lancaster,Waverly South,U.S. House,1,DEM,Dennis P. Crawford,152
 Lancaster,West Salt,U.S. House,1,DEM,Dennis P. Crawford,153
 Lancaster,Yankee Hill East,U.S. House,1,DEM,Dennis P. Crawford,76
 Lancaster,Yankee Hill West,U.S. House,1,DEM,Dennis P. Crawford,198
-Lancaster,Absentee/Early Vote,U.S. House,1,DEM,Dennis P. Crawford,0
 Lancaster,Provisional,U.S. House,1,DEM,Dennis P. Crawford,0
 Lancaster,Countywide,U.S. House,1,REP,Jeff Fortenberry,0
 Lancaster,Absentee/Early Vote,U.S. House,1,REP,Jeff Fortenberry,0
@@ -1209,7 +1204,6 @@ Lancaster,Waverly South,U.S. House,1,REP,Jeff Fortenberry,474
 Lancaster,West Salt,U.S. House,1,REP,Jeff Fortenberry,380
 Lancaster,Yankee Hill East,U.S. House,1,REP,Jeff Fortenberry,112
 Lancaster,Yankee Hill West,U.S. House,1,REP,Jeff Fortenberry,456
-Lancaster,Absentee/Early Vote,U.S. House,1,REP,Jeff Fortenberry,0
 Lancaster,Provisional,U.S. House,1,REP,Jeff Fortenberry,0
 Lancaster,Countywide,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Lancaster,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
@@ -1411,7 +1405,6 @@ Lancaster,Waverly South,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,245
 Lancaster,West Salt,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,214
 Lancaster,Yankee Hill East,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,100
 Lancaster,Yankee Hill West,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,270
-Lancaster,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Lancaster,Provisional,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Lancaster,Countywide,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Lancaster,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,0
@@ -1613,7 +1606,6 @@ Lancaster,Waverly South,Governor,1,REP,Pete Ricketts and Mike Foley,380
 Lancaster,West Salt,Governor,1,REP,Pete Ricketts and Mike Foley,314
 Lancaster,Yankee Hill East,Governor,1,REP,Pete Ricketts and Mike Foley,86
 Lancaster,Yankee Hill West,Governor,1,REP,Pete Ricketts and Mike Foley,379
-Lancaster,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Lancaster,Provisional,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Lancaster,Countywide,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Lancaster,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
@@ -1815,7 +1807,6 @@ Lancaster,Waverly South,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,1
 Lancaster,West Salt,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
 Lancaster,Yankee Hill East,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
 Lancaster,Yankee Hill West,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,12
-Lancaster,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Lancaster,Provisional,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Lancaster,Countywide,Secretary of State,1,LIB,Ben Backus,0
 Lancaster,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,0
@@ -2017,7 +2008,6 @@ Lancaster,Waverly South,Secretary of State,1,LIB,Ben Backus,115
 Lancaster,West Salt,Secretary of State,1,LIB,Ben Backus,120
 Lancaster,Yankee Hill East,Secretary of State,1,LIB,Ben Backus,58
 Lancaster,Yankee Hill West,Secretary of State,1,LIB,Ben Backus,131
-Lancaster,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,0
 Lancaster,Provisional,Secretary of State,1,LIB,Ben Backus,0
 Lancaster,Countywide,Secretary of State,1,REP,John A. Gale,0
 Lancaster,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,0
@@ -2219,7 +2209,6 @@ Lancaster,Waverly South,Secretary of State,1,REP,John A. Gale,458
 Lancaster,West Salt,Secretary of State,1,REP,John A. Gale,366
 Lancaster,Yankee Hill East,Secretary of State,1,REP,John A. Gale,116
 Lancaster,Yankee Hill West,Secretary of State,1,REP,John A. Gale,458
-Lancaster,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,0
 Lancaster,Provisional,Secretary of State,1,REP,John A. Gale,0
 Lancaster,Countywide,State Treasurer,1,LIB,Michael Knebel,0
 Lancaster,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,0
@@ -2421,7 +2410,6 @@ Lancaster,Waverly South,State Treasurer,1,LIB,Michael Knebel,26
 Lancaster,West Salt,State Treasurer,1,LIB,Michael Knebel,27
 Lancaster,Yankee Hill East,State Treasurer,1,LIB,Michael Knebel,16
 Lancaster,Yankee Hill West,State Treasurer,1,LIB,Michael Knebel,35
-Lancaster,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,0
 Lancaster,Provisional,State Treasurer,1,LIB,Michael Knebel,0
 Lancaster,Countywide,State Treasurer,1,DEM,Michael J. O'Hara,0
 Lancaster,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,0
@@ -2623,7 +2611,6 @@ Lancaster,Waverly South,State Treasurer,1,DEM,Michael J. O'Hara,126
 Lancaster,West Salt,State Treasurer,1,DEM,Michael J. O'Hara,158
 Lancaster,Yankee Hill East,State Treasurer,1,DEM,Michael J. O'Hara,54
 Lancaster,Yankee Hill West,State Treasurer,1,DEM,Michael J. O'Hara,184
-Lancaster,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,0
 Lancaster,Provisional,State Treasurer,1,DEM,Michael J. O'Hara,0
 Lancaster,Countywide,State Treasurer,1,REP,Don Stenberg,0
 Lancaster,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,0
@@ -2825,7 +2812,6 @@ Lancaster,Waverly South,State Treasurer,1,REP,Don Stenberg,462
 Lancaster,West Salt,State Treasurer,1,REP,Don Stenberg,341
 Lancaster,Yankee Hill East,State Treasurer,1,REP,Don Stenberg,119
 Lancaster,Yankee Hill West,State Treasurer,1,REP,Don Stenberg,418
-Lancaster,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,0
 Lancaster,Provisional,State Treasurer,1,REP,Don Stenberg,0
 Lancaster,Countywide,Attorney General,1,REP,Doug Peterson,0
 Lancaster,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,0
@@ -3027,7 +3013,6 @@ Lancaster,Waverly South,Attorney General,1,REP,Doug Peterson,410
 Lancaster,West Salt,Attorney General,1,REP,Doug Peterson,331
 Lancaster,Yankee Hill East,Attorney General,1,REP,Doug Peterson,100
 Lancaster,Yankee Hill West,Attorney General,1,REP,Doug Peterson,408
-Lancaster,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,0
 Lancaster,Provisional,Attorney General,1,REP,Doug Peterson,0
 Lancaster,Countywide,Attorney General,1,DEM,Janet Stewart,0
 Lancaster,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,0
@@ -3229,7 +3214,6 @@ Lancaster,Waverly South,Attorney General,1,DEM,Janet Stewart,171
 Lancaster,West Salt,Attorney General,1,DEM,Janet Stewart,183
 Lancaster,Yankee Hill East,Attorney General,1,DEM,Janet Stewart,86
 Lancaster,Yankee Hill West,Attorney General,1,DEM,Janet Stewart,226
-Lancaster,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,0
 Lancaster,Provisional,Attorney General,1,DEM,Janet Stewart,0
 Lancaster,Countywide,Auditor,1,REP,Charlie Janssen,0
 Lancaster,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,0
@@ -3431,7 +3415,6 @@ Lancaster,Waverly South,Auditor,1,REP,Charlie Janssen,337
 Lancaster,West Salt,Auditor,1,REP,Charlie Janssen,282
 Lancaster,Yankee Hill East,Auditor,1,REP,Charlie Janssen,87
 Lancaster,Yankee Hill West,Auditor,1,REP,Charlie Janssen,331
-Lancaster,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,0
 Lancaster,Provisional,Auditor,1,REP,Charlie Janssen,0
 Lancaster,Countywide,Auditor,1,DEM,Amanda McGill,0
 Lancaster,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,0
@@ -3633,7 +3616,6 @@ Lancaster,Waverly South,Auditor,1,DEM,Amanda McGill,250
 Lancaster,West Salt,Auditor,1,DEM,Amanda McGill,222
 Lancaster,Yankee Hill East,Auditor,1,DEM,Amanda McGill,94
 Lancaster,Yankee Hill West,Auditor,1,DEM,Amanda McGill,285
-Lancaster,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,0
 Lancaster,Provisional,Auditor,1,DEM,Amanda McGill,0
 Lancaster,Countywide,Legislature,LD0026,NON,Matt Hansen,0
 Lancaster,Absentee/Early Vote,Legislature,LD0026,NON,Matt Hansen,0
@@ -3835,7 +3817,6 @@ Lancaster,Waverly South,Legislature,LD0026,NON,Matt Hansen,0
 Lancaster,West Salt,Legislature,LD0026,NON,Matt Hansen,0
 Lancaster,Yankee Hill East,Legislature,LD0026,NON,Matt Hansen,0
 Lancaster,Yankee Hill West,Legislature,LD0026,NON,Matt Hansen,0
-Lancaster,Absentee/Early Vote,Legislature,LD0026,NON,Matt Hansen,0
 Lancaster,Provisional,Legislature,LD0026,NON,Matt Hansen,0
 Lancaster,Countywide,Legislature,LD0026,NON,Brent Smoyer,0
 Lancaster,Absentee/Early Vote,Legislature,LD0026,NON,Brent Smoyer,0
@@ -4037,7 +4018,6 @@ Lancaster,Waverly South,Legislature,LD0026,NON,Brent Smoyer,0
 Lancaster,West Salt,Legislature,LD0026,NON,Brent Smoyer,0
 Lancaster,Yankee Hill East,Legislature,LD0026,NON,Brent Smoyer,0
 Lancaster,Yankee Hill West,Legislature,LD0026,NON,Brent Smoyer,0
-Lancaster,Absentee/Early Vote,Legislature,LD0026,NON,Brent Smoyer,0
 Lancaster,Provisional,Legislature,LD0026,NON,Brent Smoyer,0
 Lancaster,Countywide,Legislature,LD0032,NON,Laura Ebke,0
 Lancaster,Absentee/Early Vote,Legislature,LD0032,NON,Laura Ebke,0
@@ -4239,7 +4219,6 @@ Lancaster,Waverly South,Legislature,LD0032,NON,Laura Ebke,0
 Lancaster,West Salt,Legislature,LD0032,NON,Laura Ebke,0
 Lancaster,Yankee Hill East,Legislature,LD0032,NON,Laura Ebke,0
 Lancaster,Yankee Hill West,Legislature,LD0032,NON,Laura Ebke,286
-Lancaster,Absentee/Early Vote,Legislature,LD0032,NON,Laura Ebke,0
 Lancaster,Provisional,Legislature,LD0032,NON,Laura Ebke,0
 Lancaster,Countywide,Legislature,LD0032,NON,Phil Hardenburger,0
 Lancaster,Absentee/Early Vote,Legislature,LD0032,NON,Phil Hardenburger,0
@@ -4441,7 +4420,6 @@ Lancaster,Waverly South,Legislature,LD0032,NON,Phil Hardenburger,0
 Lancaster,West Salt,Legislature,LD0032,NON,Phil Hardenburger,0
 Lancaster,Yankee Hill East,Legislature,LD0032,NON,Phil Hardenburger,0
 Lancaster,Yankee Hill West,Legislature,LD0032,NON,Phil Hardenburger,264
-Lancaster,Absentee/Early Vote,Legislature,LD0032,NON,Phil Hardenburger,0
 Lancaster,Provisional,Legislature,LD0032,NON,Phil Hardenburger,0
 Lancaster,Countywide,Legislature,LD0030,NON,Roy Baker,0
 Lancaster,Absentee/Early Vote,Legislature,LD0030,NON,Roy Baker,0
@@ -4643,7 +4621,6 @@ Lancaster,Waverly South,Legislature,LD0030,NON,Roy Baker,0
 Lancaster,West Salt,Legislature,LD0030,NON,Roy Baker,0
 Lancaster,Yankee Hill East,Legislature,LD0030,NON,Roy Baker,75
 Lancaster,Yankee Hill West,Legislature,LD0030,NON,Roy Baker,0
-Lancaster,Absentee/Early Vote,Legislature,LD0030,NON,Roy Baker,0
 Lancaster,Provisional,Legislature,LD0030,NON,Roy Baker,0
 Lancaster,Countywide,Legislature,LD0030,NON,Bob Tiemann,0
 Lancaster,Absentee/Early Vote,Legislature,LD0030,NON,Bob Tiemann,0
@@ -4845,7 +4822,6 @@ Lancaster,Waverly South,Legislature,LD0030,NON,Bob Tiemann,0
 Lancaster,West Salt,Legislature,LD0030,NON,Bob Tiemann,0
 Lancaster,Yankee Hill East,Legislature,LD0030,NON,Bob Tiemann,78
 Lancaster,Yankee Hill West,Legislature,LD0030,NON,Bob Tiemann,0
-Lancaster,Absentee/Early Vote,Legislature,LD0030,NON,Bob Tiemann,0
 Lancaster,Provisional,Legislature,LD0030,NON,Bob Tiemann,0
 Lancaster,Countywide,Legislature,LD0028,NON,Dallas Jones,0
 Lancaster,Absentee/Early Vote,Legislature,LD0028,NON,Dallas Jones,0
@@ -5047,7 +5023,6 @@ Lancaster,Waverly South,Legislature,LD0028,NON,Dallas Jones,0
 Lancaster,West Salt,Legislature,LD0028,NON,Dallas Jones,0
 Lancaster,Yankee Hill East,Legislature,LD0028,NON,Dallas Jones,0
 Lancaster,Yankee Hill West,Legislature,LD0028,NON,Dallas Jones,0
-Lancaster,Absentee/Early Vote,Legislature,LD0028,NON,Dallas Jones,0
 Lancaster,Provisional,Legislature,LD0028,NON,Dallas Jones,0
 Lancaster,Countywide,Legislature,LD0028,NON,Patty Pansing Brooks,0
 Lancaster,Absentee/Early Vote,Legislature,LD0028,NON,Patty Pansing Brooks,0
@@ -5249,7 +5224,6 @@ Lancaster,Waverly South,Legislature,LD0028,NON,Patty Pansing Brooks,0
 Lancaster,West Salt,Legislature,LD0028,NON,Patty Pansing Brooks,0
 Lancaster,Yankee Hill East,Legislature,LD0028,NON,Patty Pansing Brooks,0
 Lancaster,Yankee Hill West,Legislature,LD0028,NON,Patty Pansing Brooks,0
-Lancaster,Absentee/Early Vote,Legislature,LD0028,NON,Patty Pansing Brooks,0
 Lancaster,Provisional,Legislature,LD0028,NON,Patty Pansing Brooks,0
 Lancaster,Countywide,Legislature,LD0046,NON,James Michael Bowers,0
 Lancaster,Absentee/Early Vote,Legislature,LD0046,NON,James Michael Bowers,0
@@ -5451,7 +5425,6 @@ Lancaster,Waverly South,Legislature,LD0046,NON,James Michael Bowers,0
 Lancaster,West Salt,Legislature,LD0046,NON,James Michael Bowers,0
 Lancaster,Yankee Hill East,Legislature,LD0046,NON,James Michael Bowers,0
 Lancaster,Yankee Hill West,Legislature,LD0046,NON,James Michael Bowers,0
-Lancaster,Absentee/Early Vote,Legislature,LD0046,NON,James Michael Bowers,0
 Lancaster,Provisional,Legislature,LD0046,NON,James Michael Bowers,0
 Lancaster,Countywide,Legislature,LD0046,NON,Adam Morfeld,0
 Lancaster,Absentee/Early Vote,Legislature,LD0046,NON,Adam Morfeld,0
@@ -5653,5 +5626,4 @@ Lancaster,Waverly South,Legislature,LD0046,NON,Adam Morfeld,0
 Lancaster,West Salt,Legislature,LD0046,NON,Adam Morfeld,0
 Lancaster,Yankee Hill East,Legislature,LD0046,NON,Adam Morfeld,0
 Lancaster,Yankee Hill West,Legislature,LD0046,NON,Adam Morfeld,0
-Lancaster,Absentee/Early Vote,Legislature,LD0046,NON,Adam Morfeld,0
 Lancaster,Provisional,Legislature,LD0046,NON,Adam Morfeld,0

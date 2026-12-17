@@ -21,7 +21,6 @@ Cherry,Valentine North,U.S. Senate,3,DEM,Dave Domina,89
 Cherry,Valentine South,U.S. Senate,3,DEM,Dave Domina,45
 Cherry,Wells,U.S. Senate,3,DEM,Dave Domina,10
 Cherry,Wood Lake,U.S. Senate,3,DEM,Dave Domina,7
-Cherry,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Cherry,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Cherry,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Cherry,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
@@ -45,7 +44,6 @@ Cherry,Valentine North,U.S. Senate,3,,Jim Jenkins,14
 Cherry,Valentine South,U.S. Senate,3,,Jim Jenkins,9
 Cherry,Wells,U.S. Senate,3,,Jim Jenkins,17
 Cherry,Wood Lake,U.S. Senate,3,,Jim Jenkins,1
-Cherry,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Cherry,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Cherry,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Cherry,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
@@ -69,7 +67,6 @@ Cherry,Valentine North,U.S. Senate,3,REP,Ben Sasse,385
 Cherry,Valentine South,U.S. Senate,3,REP,Ben Sasse,272
 Cherry,Wells,U.S. Senate,3,REP,Ben Sasse,41
 Cherry,Wood Lake,U.S. Senate,3,REP,Ben Sasse,81
-Cherry,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Cherry,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Cherry,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Cherry,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
@@ -93,7 +90,6 @@ Cherry,Valentine North,U.S. Senate,3,,Todd F. Watson,8
 Cherry,Valentine South,U.S. Senate,3,,Todd F. Watson,6
 Cherry,Wells,U.S. Senate,3,,Todd F. Watson,1
 Cherry,Wood Lake,U.S. Senate,3,,Todd F. Watson,1
-Cherry,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Cherry,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Cherry,Countywide,U.S. House,3,REP,Adrian Smith,0
 Cherry,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
@@ -117,7 +113,6 @@ Cherry,Valentine North,U.S. House,3,REP,Adrian Smith,417
 Cherry,Valentine South,U.S. House,3,REP,Adrian Smith,280
 Cherry,Wells,U.S. House,3,REP,Adrian Smith,57
 Cherry,Wood Lake,U.S. House,3,REP,Adrian Smith,77
-Cherry,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Cherry,Provisional,U.S. House,3,REP,Adrian Smith,0
 Cherry,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Cherry,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
@@ -141,7 +136,6 @@ Cherry,Valentine North,U.S. House,3,DEM,Mark Sullivan,74
 Cherry,Valentine South,U.S. House,3,DEM,Mark Sullivan,51
 Cherry,Wells,U.S. House,3,DEM,Mark Sullivan,12
 Cherry,Wood Lake,U.S. House,3,DEM,Mark Sullivan,9
-Cherry,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Cherry,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Cherry,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Cherry,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
@@ -165,7 +159,6 @@ Cherry,Valentine North,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,104
 Cherry,Valentine South,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,64
 Cherry,Wells,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,17
 Cherry,Wood Lake,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,11
-Cherry,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Cherry,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Cherry,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Cherry,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
@@ -189,7 +182,6 @@ Cherry,Valentine North,Governor,3,REP,Pete Ricketts and Mike Foley,377
 Cherry,Valentine South,Governor,3,REP,Pete Ricketts and Mike Foley,258
 Cherry,Wells,Governor,3,REP,Pete Ricketts and Mike Foley,49
 Cherry,Wood Lake,Governor,3,REP,Pete Ricketts and Mike Foley,73
-Cherry,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Cherry,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Cherry,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cherry,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
@@ -213,7 +205,6 @@ Cherry,Valentine North,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 Cherry,Valentine South,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
 Cherry,Wells,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Cherry,Wood Lake,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,2
-Cherry,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cherry,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cherry,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Cherry,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
@@ -237,7 +228,6 @@ Cherry,Valentine North,Secretary of State,3,LIB,Ben Backus,59
 Cherry,Valentine South,Secretary of State,3,LIB,Ben Backus,40
 Cherry,Wells,Secretary of State,3,LIB,Ben Backus,6
 Cherry,Wood Lake,Secretary of State,3,LIB,Ben Backus,11
-Cherry,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Cherry,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Cherry,Countywide,Secretary of State,3,REP,John A. Gale,0
 Cherry,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
@@ -261,7 +251,6 @@ Cherry,Valentine North,Secretary of State,3,REP,John A. Gale,401
 Cherry,Valentine South,Secretary of State,3,REP,John A. Gale,275
 Cherry,Wells,Secretary of State,3,REP,John A. Gale,56
 Cherry,Wood Lake,Secretary of State,3,REP,John A. Gale,71
-Cherry,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Cherry,Provisional,Secretary of State,3,REP,John A. Gale,0
 Cherry,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Cherry,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
@@ -285,7 +274,6 @@ Cherry,Valentine North,State Treasurer,3,LIB,Michael Knebel,20
 Cherry,Valentine South,State Treasurer,3,LIB,Michael Knebel,11
 Cherry,Wells,State Treasurer,3,LIB,Michael Knebel,1
 Cherry,Wood Lake,State Treasurer,3,LIB,Michael Knebel,3
-Cherry,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Cherry,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Cherry,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Cherry,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
@@ -309,7 +297,6 @@ Cherry,Valentine North,State Treasurer,3,DEM,Michael J. O'Hara,67
 Cherry,Valentine South,State Treasurer,3,DEM,Michael J. O'Hara,44
 Cherry,Wells,State Treasurer,3,DEM,Michael J. O'Hara,5
 Cherry,Wood Lake,State Treasurer,3,DEM,Michael J. O'Hara,9
-Cherry,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Cherry,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Cherry,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Cherry,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
@@ -333,7 +320,6 @@ Cherry,Valentine North,State Treasurer,3,REP,Don Stenberg,383
 Cherry,Valentine South,State Treasurer,3,REP,Don Stenberg,271
 Cherry,Wells,State Treasurer,3,REP,Don Stenberg,57
 Cherry,Wood Lake,State Treasurer,3,REP,Don Stenberg,75
-Cherry,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Cherry,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Cherry,Countywide,Attorney General,3,REP,Doug Peterson,0
 Cherry,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
@@ -357,7 +343,6 @@ Cherry,Valentine North,Attorney General,3,REP,Doug Peterson,376
 Cherry,Valentine South,Attorney General,3,REP,Doug Peterson,263
 Cherry,Wells,Attorney General,3,REP,Doug Peterson,47
 Cherry,Wood Lake,Attorney General,3,REP,Doug Peterson,72
-Cherry,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Cherry,Provisional,Attorney General,3,REP,Doug Peterson,0
 Cherry,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Cherry,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
@@ -381,7 +366,6 @@ Cherry,Valentine North,Attorney General,3,DEM,Janet Stewart,80
 Cherry,Valentine South,Attorney General,3,DEM,Janet Stewart,56
 Cherry,Wells,Attorney General,3,DEM,Janet Stewart,13
 Cherry,Wood Lake,Attorney General,3,DEM,Janet Stewart,7
-Cherry,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Cherry,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Cherry,Countywide,Auditor,3,REP,Charlie Janssen,0
 Cherry,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
@@ -405,7 +389,6 @@ Cherry,Valentine North,Auditor,3,REP,Charlie Janssen,338
 Cherry,Valentine South,Auditor,3,REP,Charlie Janssen,223
 Cherry,Wells,Auditor,3,REP,Charlie Janssen,45
 Cherry,Wood Lake,Auditor,3,REP,Charlie Janssen,64
-Cherry,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Cherry,Provisional,Auditor,3,REP,Charlie Janssen,0
 Cherry,Countywide,Auditor,3,DEM,Amanda McGill,0
 Cherry,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
@@ -429,5 +412,4 @@ Cherry,Valentine North,Auditor,3,DEM,Amanda McGill,93
 Cherry,Valentine South,Auditor,3,DEM,Amanda McGill,67
 Cherry,Wells,Auditor,3,DEM,Amanda McGill,13
 Cherry,Wood Lake,Auditor,3,DEM,Amanda McGill,9
-Cherry,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Cherry,Provisional,Auditor,3,DEM,Amanda McGill,0

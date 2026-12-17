@@ -13,7 +13,6 @@ Dixon,Ottercreek,U.S. Senate,3,DEM,Dave Domina,34
 Dixon,Ponca Township-Ponca 3,U.S. Senate,3,DEM,Dave Domina,62
 Dixon,Ponca 1,U.S. Senate,3,DEM,Dave Domina,31
 Dixon,Ponca 2,U.S. Senate,3,DEM,Dave Domina,18
-Dixon,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Dixon,Provisional,U.S. Senate,3,DEM,Dave Domina,3
 Dixon,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Dixon,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,1
@@ -29,7 +28,6 @@ Dixon,Ottercreek,U.S. Senate,3,,Jim Jenkins,5
 Dixon,Ponca Township-Ponca 3,U.S. Senate,3,,Jim Jenkins,2
 Dixon,Ponca 1,U.S. Senate,3,,Jim Jenkins,0
 Dixon,Ponca 2,U.S. Senate,3,,Jim Jenkins,0
-Dixon,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Dixon,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Dixon,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Dixon,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,98
@@ -45,7 +43,6 @@ Dixon,Ottercreek,U.S. Senate,3,REP,Ben Sasse,50
 Dixon,Ponca Township-Ponca 3,U.S. Senate,3,REP,Ben Sasse,138
 Dixon,Ponca 1,U.S. Senate,3,REP,Ben Sasse,54
 Dixon,Ponca 2,U.S. Senate,3,REP,Ben Sasse,54
-Dixon,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Dixon,Provisional,U.S. Senate,3,REP,Ben Sasse,4
 Dixon,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Dixon,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,1
@@ -61,7 +58,6 @@ Dixon,Ottercreek,U.S. Senate,3,,Todd F. Watson,4
 Dixon,Ponca Township-Ponca 3,U.S. Senate,3,,Todd F. Watson,1
 Dixon,Ponca 1,U.S. Senate,3,,Todd F. Watson,1
 Dixon,Ponca 2,U.S. Senate,3,,Todd F. Watson,0
-Dixon,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Dixon,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Dixon,Countywide,U.S. House,3,REP,Adrian Smith,0
 Dixon,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,103
@@ -77,7 +73,6 @@ Dixon,Ottercreek,U.S. House,3,REP,Adrian Smith,61
 Dixon,Ponca Township-Ponca 3,U.S. House,3,REP,Adrian Smith,143
 Dixon,Ponca 1,U.S. House,3,REP,Adrian Smith,59
 Dixon,Ponca 2,U.S. House,3,REP,Adrian Smith,61
-Dixon,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Dixon,Provisional,U.S. House,3,REP,Adrian Smith,4
 Dixon,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Dixon,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,33
@@ -93,7 +88,6 @@ Dixon,Ottercreek,U.S. House,3,DEM,Mark Sullivan,31
 Dixon,Ponca Township-Ponca 3,U.S. House,3,DEM,Mark Sullivan,55
 Dixon,Ponca 1,U.S. House,3,DEM,Mark Sullivan,23
 Dixon,Ponca 2,U.S. House,3,DEM,Mark Sullivan,9
-Dixon,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Dixon,Provisional,U.S. House,3,DEM,Mark Sullivan,3
 Dixon,Countywide,U.S. House,3,DEM,Dennis P. Crawford,0
 Dixon,Absentee/Early Vote,U.S. House,3,DEM,Dennis P. Crawford,2
@@ -109,7 +103,6 @@ Dixon,Ottercreek,U.S. House,3,DEM,Dennis P. Crawford,0
 Dixon,Ponca Township-Ponca 3,U.S. House,3,DEM,Dennis P. Crawford,0
 Dixon,Ponca 1,U.S. House,3,DEM,Dennis P. Crawford,0
 Dixon,Ponca 2,U.S. House,3,DEM,Dennis P. Crawford,0
-Dixon,Absentee/Early Vote,U.S. House,3,DEM,Dennis P. Crawford,0
 Dixon,Provisional,U.S. House,3,DEM,Dennis P. Crawford,0
 Dixon,Countywide,U.S. House,3,REP,Jeff Fortenberry,0
 Dixon,Absentee/Early Vote,U.S. House,3,REP,Jeff Fortenberry,3
@@ -125,7 +118,6 @@ Dixon,Ottercreek,U.S. House,3,REP,Jeff Fortenberry,0
 Dixon,Ponca Township-Ponca 3,U.S. House,3,REP,Jeff Fortenberry,0
 Dixon,Ponca 1,U.S. House,3,REP,Jeff Fortenberry,0
 Dixon,Ponca 2,U.S. House,3,REP,Jeff Fortenberry,0
-Dixon,Absentee/Early Vote,U.S. House,3,REP,Jeff Fortenberry,0
 Dixon,Provisional,U.S. House,3,REP,Jeff Fortenberry,0
 Dixon,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Dixon,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,46
@@ -141,7 +133,6 @@ Dixon,Ottercreek,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,36
 Dixon,Ponca Township-Ponca 3,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,69
 Dixon,Ponca 1,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,34
 Dixon,Ponca 2,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,17
-Dixon,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Dixon,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,3
 Dixon,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Dixon,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,91
@@ -157,7 +148,6 @@ Dixon,Ottercreek,Governor,3,REP,Pete Ricketts and Mike Foley,53
 Dixon,Ponca Township-Ponca 3,Governor,3,REP,Pete Ricketts and Mike Foley,135
 Dixon,Ponca 1,Governor,3,REP,Pete Ricketts and Mike Foley,50
 Dixon,Ponca 2,Governor,3,REP,Pete Ricketts and Mike Foley,55
-Dixon,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Dixon,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,4
 Dixon,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Dixon,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,4
@@ -173,7 +163,6 @@ Dixon,Ottercreek,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Dixon,Ponca Township-Ponca 3,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Dixon,Ponca 1,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,2
 Dixon,Ponca 2,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
-Dixon,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Dixon,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Dixon,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Dixon,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,25
@@ -189,7 +178,6 @@ Dixon,Ottercreek,Secretary of State,3,LIB,Ben Backus,28
 Dixon,Ponca Township-Ponca 3,Secretary of State,3,LIB,Ben Backus,26
 Dixon,Ponca 1,Secretary of State,3,LIB,Ben Backus,10
 Dixon,Ponca 2,Secretary of State,3,LIB,Ben Backus,10
-Dixon,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Dixon,Provisional,Secretary of State,3,LIB,Ben Backus,2
 Dixon,Countywide,Secretary of State,3,REP,John A. Gale,0
 Dixon,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,106
@@ -205,7 +193,6 @@ Dixon,Ottercreek,Secretary of State,3,REP,John A. Gale,60
 Dixon,Ponca Township-Ponca 3,Secretary of State,3,REP,John A. Gale,143
 Dixon,Ponca 1,Secretary of State,3,REP,John A. Gale,68
 Dixon,Ponca 2,Secretary of State,3,REP,John A. Gale,59
-Dixon,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Dixon,Provisional,Secretary of State,3,REP,John A. Gale,4
 Dixon,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Dixon,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,8
@@ -221,7 +208,6 @@ Dixon,Ottercreek,State Treasurer,3,LIB,Michael Knebel,13
 Dixon,Ponca Township-Ponca 3,State Treasurer,3,LIB,Michael Knebel,8
 Dixon,Ponca 1,State Treasurer,3,LIB,Michael Knebel,0
 Dixon,Ponca 2,State Treasurer,3,LIB,Michael Knebel,3
-Dixon,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Dixon,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Dixon,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Dixon,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,26
@@ -237,7 +223,6 @@ Dixon,Ottercreek,State Treasurer,3,DEM,Michael J. O'Hara,25
 Dixon,Ponca Township-Ponca 3,State Treasurer,3,DEM,Michael J. O'Hara,42
 Dixon,Ponca 1,State Treasurer,3,DEM,Michael J. O'Hara,20
 Dixon,Ponca 2,State Treasurer,3,DEM,Michael J. O'Hara,12
-Dixon,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Dixon,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,3
 Dixon,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Dixon,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,102
@@ -253,7 +238,6 @@ Dixon,Ottercreek,State Treasurer,3,REP,Don Stenberg,52
 Dixon,Ponca Township-Ponca 3,State Treasurer,3,REP,Don Stenberg,137
 Dixon,Ponca 1,State Treasurer,3,REP,Don Stenberg,62
 Dixon,Ponca 2,State Treasurer,3,REP,Don Stenberg,54
-Dixon,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Dixon,Provisional,State Treasurer,3,REP,Don Stenberg,4
 Dixon,Countywide,Attorney General,3,REP,Doug Peterson,0
 Dixon,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,103
@@ -269,7 +253,6 @@ Dixon,Ottercreek,Attorney General,3,REP,Doug Peterson,60
 Dixon,Ponca Township-Ponca 3,Attorney General,3,REP,Doug Peterson,139
 Dixon,Ponca 1,Attorney General,3,REP,Doug Peterson,57
 Dixon,Ponca 2,Attorney General,3,REP,Doug Peterson,55
-Dixon,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Dixon,Provisional,Attorney General,3,REP,Doug Peterson,4
 Dixon,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Dixon,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,31
@@ -285,7 +268,6 @@ Dixon,Ottercreek,Attorney General,3,DEM,Janet Stewart,29
 Dixon,Ponca Township-Ponca 3,Attorney General,3,DEM,Janet Stewart,48
 Dixon,Ponca 1,Attorney General,3,DEM,Janet Stewart,22
 Dixon,Ponca 2,Attorney General,3,DEM,Janet Stewart,14
-Dixon,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Dixon,Provisional,Attorney General,3,DEM,Janet Stewart,3
 Dixon,Countywide,Auditor,3,REP,Charlie Janssen,0
 Dixon,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,86
@@ -301,7 +283,6 @@ Dixon,Ottercreek,Auditor,3,REP,Charlie Janssen,58
 Dixon,Ponca Township-Ponca 3,Auditor,3,REP,Charlie Janssen,116
 Dixon,Ponca 1,Auditor,3,REP,Charlie Janssen,47
 Dixon,Ponca 2,Auditor,3,REP,Charlie Janssen,54
-Dixon,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Dixon,Provisional,Auditor,3,REP,Charlie Janssen,4
 Dixon,Countywide,Auditor,3,DEM,Amanda McGill,0
 Dixon,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,40
@@ -317,7 +298,6 @@ Dixon,Ottercreek,Auditor,3,DEM,Amanda McGill,33
 Dixon,Ponca Township-Ponca 3,Auditor,3,DEM,Amanda McGill,59
 Dixon,Ponca 1,Auditor,3,DEM,Amanda McGill,29
 Dixon,Ponca 2,Auditor,3,DEM,Amanda McGill,13
-Dixon,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Dixon,Provisional,Auditor,3,DEM,Amanda McGill,3
 Dixon,Countywide,Legislature,LD0040,NON,Keith F. Kube,0
 Dixon,Absentee/Early Vote,Legislature,LD0040,NON,Keith F. Kube,42
@@ -333,7 +313,6 @@ Dixon,Ottercreek,Legislature,LD0040,NON,Keith F. Kube,30
 Dixon,Ponca Township-Ponca 3,Legislature,LD0040,NON,Keith F. Kube,52
 Dixon,Ponca 1,Legislature,LD0040,NON,Keith F. Kube,21
 Dixon,Ponca 2,Legislature,LD0040,NON,Keith F. Kube,18
-Dixon,Absentee/Early Vote,Legislature,LD0040,NON,Keith F. Kube,0
 Dixon,Provisional,Legislature,LD0040,NON,Keith F. Kube,1
 Dixon,Countywide,Legislature,LD0040,NON,Tyson Rope Larson,0
 Dixon,Absentee/Early Vote,Legislature,LD0040,NON,Tyson Rope Larson,75
@@ -349,5 +328,4 @@ Dixon,Ottercreek,Legislature,LD0040,NON,Tyson Rope Larson,44
 Dixon,Ponca Township-Ponca 3,Legislature,LD0040,NON,Tyson Rope Larson,128
 Dixon,Ponca 1,Legislature,LD0040,NON,Tyson Rope Larson,59
 Dixon,Ponca 2,Legislature,LD0040,NON,Tyson Rope Larson,46
-Dixon,Absentee/Early Vote,Legislature,LD0040,NON,Tyson Rope Larson,0
 Dixon,Provisional,Legislature,LD0040,NON,Tyson Rope Larson,5

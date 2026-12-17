@@ -10,7 +10,6 @@ Thurston,Pender,President,1,LIB,Gary Johnson and James P. Gray,5
 Thurston,Perry,President,1,LIB,Gary Johnson and James P. Gray,3
 Thurston,Thayer,President,1,LIB,Gary Johnson and James P. Gray,0
 Thurston,Winnebago,President,1,LIB,Gary Johnson and James P. Gray,1
-Thurston,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Thurston,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Thurston,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Thurston,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -24,7 +23,6 @@ Thurston,Pender,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",147
 Thurston,Perry,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",36
 Thurston,Thayer,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",13
 Thurston,Winnebago,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",411
-Thurston,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Thurston,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Thurston,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",6
 Thurston,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -38,7 +36,6 @@ Thurston,Pender,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Thurston,Perry,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Thurston,Thayer,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Thurston,Winnebago,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
-Thurston,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Thurston,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Thurston,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Thurston,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -52,7 +49,6 @@ Thurston,Pender,President,1,REP,Mitt Romney and Paul Ryan,373
 Thurston,Perry,President,1,REP,Mitt Romney and Paul Ryan,57
 Thurston,Thayer,President,1,REP,Mitt Romney and Paul Ryan,43
 Thurston,Winnebago,President,1,REP,Mitt Romney and Paul Ryan,51
-Thurston,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Thurston,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
 Thurston,Provisional,President,1,REP,Mitt Romney and Paul Ryan,2
 Thurston,Countywide,Senator,1,REP,Deb Fischer,0
@@ -66,7 +62,6 @@ Thurston,Pender,Senator,1,REP,Deb Fischer,343
 Thurston,Perry,Senator,1,REP,Deb Fischer,56
 Thurston,Thayer,Senator,1,REP,Deb Fischer,38
 Thurston,Winnebago,Senator,1,REP,Deb Fischer,57
-Thurston,EV/AB,Senator,1,REP,Deb Fischer,0
 Thurston,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Thurston,Provisional,Senator,1,REP,Deb Fischer,4
 Thurston,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -80,7 +75,6 @@ Thurston,Pender,Senator,1,DEM,Bob Kerrey,184
 Thurston,Perry,Senator,1,DEM,Bob Kerrey,42
 Thurston,Thayer,Senator,1,DEM,Bob Kerrey,18
 Thurston,Winnebago,Senator,1,DEM,Bob Kerrey,416
-Thurston,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Thurston,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Thurston,Provisional,Senator,1,DEM,Bob Kerrey,6
 Thurston,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -94,7 +88,6 @@ Thurston,Pender,Representative,1,REP,Jeff Fortenberry,442
 Thurston,Perry,Representative,1,REP,Jeff Fortenberry,74
 Thurston,Thayer,Representative,1,REP,Jeff Fortenberry,51
 Thurston,Winnebago,Representative,1,REP,Jeff Fortenberry,125
-Thurston,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Thurston,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Thurston,Provisional,Representative,1,REP,Jeff Fortenberry,6
 Thurston,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -108,7 +101,6 @@ Thurston,Pender,Representative,1,DEM,Korey L. Reiman,65
 Thurston,Perry,Representative,1,DEM,Korey L. Reiman,21
 Thurston,Thayer,Representative,1,DEM,Korey L. Reiman,4
 Thurston,Winnebago,Representative,1,DEM,Korey L. Reiman,317
-Thurston,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Thurston,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Thurston,Provisional,Representative,1,DEM,Korey L. Reiman,4
 Thurston,Countywide,Legislature,LD0017,NON,Dave Bloomfield,0
@@ -122,7 +114,6 @@ Thurston,Pender,Legislature,LD0017,NON,Dave Bloomfield,326
 Thurston,Perry,Legislature,LD0017,NON,Dave Bloomfield,66
 Thurston,Thayer,Legislature,LD0017,NON,Dave Bloomfield,34
 Thurston,Winnebago,Legislature,LD0017,NON,Dave Bloomfield,286
-Thurston,EV/AB,Legislature,LD0017,NON,Dave Bloomfield,0
 Thurston,New/Former Resident,Legislature,LD0017,NON,Dave Bloomfield,0
 Thurston,Provisional,Legislature,LD0017,NON,Dave Bloomfield,7
 Thurston,Countywide,Legislature,LD0017,NON,Van Phillips,0
@@ -136,6 +127,5 @@ Thurston,Pender,Legislature,LD0017,NON,Van Phillips,138
 Thurston,Perry,Legislature,LD0017,NON,Van Phillips,24
 Thurston,Thayer,Legislature,LD0017,NON,Van Phillips,12
 Thurston,Winnebago,Legislature,LD0017,NON,Van Phillips,107
-Thurston,EV/AB,Legislature,LD0017,NON,Van Phillips,0
 Thurston,New/Former Resident,Legislature,LD0017,NON,Van Phillips,0
 Thurston,Provisional,Legislature,LD0017,NON,Van Phillips,1

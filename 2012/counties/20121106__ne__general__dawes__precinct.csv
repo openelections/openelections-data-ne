@@ -12,7 +12,6 @@ Dawes,Precinct 8,President,3,LIB,Gary Johnson and James P. Gray,6
 Dawes,Precinct 9,President,3,LIB,Gary Johnson and James P. Gray,2
 Dawes,Precinct 10,President,3,LIB,Gary Johnson and James P. Gray,5
 Dawes,Precinct 11,President,3,LIB,Gary Johnson and James P. Gray,3
-Dawes,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Dawes,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Dawes,Provisional,President,3,LIB,Gary Johnson and James P. Gray,3
 Dawes,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -28,7 +27,6 @@ Dawes,Precinct 8,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",63
 Dawes,Precinct 9,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",22
 Dawes,Precinct 10,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",74
 Dawes,Precinct 11,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",61
-Dawes,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dawes,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dawes,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",30
 Dawes,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -44,7 +42,6 @@ Dawes,Precinct 8,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Dawes,Precinct 9,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dawes,Precinct 10,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Dawes,Precinct 11,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
-Dawes,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dawes,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dawes,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Dawes,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -60,7 +57,6 @@ Dawes,Precinct 8,President,3,REP,Mitt Romney and Paul Ryan,166
 Dawes,Precinct 9,President,3,REP,Mitt Romney and Paul Ryan,70
 Dawes,Precinct 10,President,3,REP,Mitt Romney and Paul Ryan,270
 Dawes,Precinct 11,President,3,REP,Mitt Romney and Paul Ryan,163
-Dawes,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Dawes,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Dawes,Provisional,President,3,REP,Mitt Romney and Paul Ryan,43
 Dawes,Countywide,Senator,3,REP,Deb Fischer,0
@@ -76,7 +72,6 @@ Dawes,Precinct 8,Senator,3,REP,Deb Fischer,160
 Dawes,Precinct 9,Senator,3,REP,Deb Fischer,66
 Dawes,Precinct 10,Senator,3,REP,Deb Fischer,262
 Dawes,Precinct 11,Senator,3,REP,Deb Fischer,161
-Dawes,EV/AB,Senator,3,REP,Deb Fischer,0
 Dawes,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Dawes,Provisional,Senator,3,REP,Deb Fischer,39
 Dawes,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -92,7 +87,6 @@ Dawes,Precinct 8,Senator,3,DEM,Bob Kerrey,79
 Dawes,Precinct 9,Senator,3,DEM,Bob Kerrey,28
 Dawes,Precinct 10,Senator,3,DEM,Bob Kerrey,88
 Dawes,Precinct 11,Senator,3,DEM,Bob Kerrey,67
-Dawes,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Dawes,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Dawes,Provisional,Senator,3,DEM,Bob Kerrey,37
 Dawes,Countywide,Representative,3,REP,Adrian Smith,0
@@ -108,7 +102,6 @@ Dawes,Precinct 8,Representative,3,REP,Adrian Smith,186
 Dawes,Precinct 9,Representative,3,REP,Adrian Smith,74
 Dawes,Precinct 10,Representative,3,REP,Adrian Smith,286
 Dawes,Precinct 11,Representative,3,REP,Adrian Smith,181
-Dawes,EV/AB,Representative,3,REP,Adrian Smith,0
 Dawes,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Dawes,Provisional,Representative,3,REP,Adrian Smith,49
 Dawes,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -124,7 +117,6 @@ Dawes,Precinct 8,Representative,3,DEM,Mark Sullivan,51
 Dawes,Precinct 9,Representative,3,DEM,Mark Sullivan,18
 Dawes,Precinct 10,Representative,3,DEM,Mark Sullivan,61
 Dawes,Precinct 11,Representative,3,DEM,Mark Sullivan,48
-Dawes,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Dawes,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Dawes,Provisional,Representative,3,DEM,Mark Sullivan,22
 Dawes,Countywide,Legislature,LD0043,NON,Al Davis,0
@@ -140,7 +132,6 @@ Dawes,Precinct 8,Legislature,LD0043,NON,Al Davis,130
 Dawes,Precinct 9,Legislature,LD0043,NON,Al Davis,54
 Dawes,Precinct 10,Legislature,LD0043,NON,Al Davis,184
 Dawes,Precinct 11,Legislature,LD0043,NON,Al Davis,134
-Dawes,EV/AB,Legislature,LD0043,NON,Al Davis,0
 Dawes,New/Former Resident,Legislature,LD0043,NON,Al Davis,0
 Dawes,Provisional,Legislature,LD0043,NON,Al Davis,39
 Dawes,Countywide,Legislature,LD0043,NON,John W. Ravenscroft,0
@@ -156,6 +147,5 @@ Dawes,Precinct 8,Legislature,LD0043,NON,John W. Ravenscroft,102
 Dawes,Precinct 9,Legislature,LD0043,NON,John W. Ravenscroft,36
 Dawes,Precinct 10,Legislature,LD0043,NON,John W. Ravenscroft,152
 Dawes,Precinct 11,Legislature,LD0043,NON,John W. Ravenscroft,88
-Dawes,EV/AB,Legislature,LD0043,NON,John W. Ravenscroft,0
 Dawes,New/Former Resident,Legislature,LD0043,NON,John W. Ravenscroft,0
 Dawes,Provisional,Legislature,LD0043,NON,John W. Ravenscroft,28

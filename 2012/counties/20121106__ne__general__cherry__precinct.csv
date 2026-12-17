@@ -22,8 +22,6 @@ Cherry,Valentine South,President,3,LIB,Gary Johnson and James P. Gray,15
 Cherry,Wells,President,3,LIB,Gary Johnson and James P. Gray,2
 Cherry,Wood Lake,President,3,LIB,Gary Johnson and James P. Gray,1
 Cherry,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
-Cherry,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
-Cherry,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Cherry,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Cherry,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cherry,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -47,8 +45,6 @@ Cherry,Valentine North,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",1
 Cherry,Valentine South,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",92
 Cherry,Wells,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",14
 Cherry,Wood Lake,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",13
-Cherry,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Cherry,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cherry,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cherry,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cherry,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -74,8 +70,6 @@ Cherry,Valentine South,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Cherry,Wells,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cherry,Wood Lake,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Cherry,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Cherry,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Cherry,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cherry,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cherry,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
 Cherry,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -99,8 +93,6 @@ Cherry,Valentine North,President,3,REP,Mitt Romney and Paul Ryan,529
 Cherry,Valentine South,President,3,REP,Mitt Romney and Paul Ryan,390
 Cherry,Wells,President,3,REP,Mitt Romney and Paul Ryan,78
 Cherry,Wood Lake,President,3,REP,Mitt Romney and Paul Ryan,107
-Cherry,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
-Cherry,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Cherry,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Cherry,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Cherry,Countywide,Senator,3,REP,Deb Fischer,0
@@ -126,8 +118,6 @@ Cherry,Valentine South,Senator,3,REP,Deb Fischer,359
 Cherry,Wells,Senator,3,REP,Deb Fischer,81
 Cherry,Wood Lake,Senator,3,REP,Deb Fischer,94
 Cherry,New/Former Resident,Senator,3,REP,Deb Fischer,0
-Cherry,EV/AB,Senator,3,REP,Deb Fischer,0
-Cherry,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Cherry,Provisional,Senator,3,REP,Deb Fischer,0
 Cherry,Countywide,Senator,3,DEM,Bob Kerrey,0
 Cherry,EV/AB,Senator,3,DEM,Bob Kerrey,0
@@ -151,8 +141,6 @@ Cherry,Valentine North,Senator,3,DEM,Bob Kerrey,181
 Cherry,Valentine South,Senator,3,DEM,Bob Kerrey,129
 Cherry,Wells,Senator,3,DEM,Bob Kerrey,13
 Cherry,Wood Lake,Senator,3,DEM,Bob Kerrey,18
-Cherry,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
-Cherry,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Cherry,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Cherry,Provisional,Senator,3,DEM,Bob Kerrey,0
 Cherry,Countywide,Representative,3,REP,Adrian Smith,0
@@ -178,8 +166,6 @@ Cherry,Valentine South,Representative,3,REP,Adrian Smith,388
 Cherry,Wells,Representative,3,REP,Adrian Smith,81
 Cherry,Wood Lake,Representative,3,REP,Adrian Smith,102
 Cherry,New/Former Resident,Representative,3,REP,Adrian Smith,0
-Cherry,EV/AB,Representative,3,REP,Adrian Smith,0
-Cherry,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Cherry,Provisional,Representative,3,REP,Adrian Smith,0
 Cherry,Countywide,Representative,3,DEM,Mark Sullivan,0
 Cherry,EV/AB,Representative,3,DEM,Mark Sullivan,0
@@ -203,8 +189,6 @@ Cherry,Valentine North,Representative,3,DEM,Mark Sullivan,100
 Cherry,Valentine South,Representative,3,DEM,Mark Sullivan,91
 Cherry,Wells,Representative,3,DEM,Mark Sullivan,10
 Cherry,Wood Lake,Representative,3,DEM,Mark Sullivan,15
-Cherry,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
-Cherry,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Cherry,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Cherry,Provisional,Representative,3,DEM,Mark Sullivan,0
 Cherry,Countywide,Legislature,LD0043,NON,Al Davis,0
@@ -230,8 +214,6 @@ Cherry,Valentine South,Legislature,LD0043,NON,Al Davis,122
 Cherry,Wells,Legislature,LD0043,NON,Al Davis,34
 Cherry,Wood Lake,Legislature,LD0043,NON,Al Davis,33
 Cherry,New/Former Resident,Legislature,LD0043,NON,Al Davis,0
-Cherry,EV/AB,Legislature,LD0043,NON,Al Davis,0
-Cherry,New/Former Resident,Legislature,LD0043,NON,Al Davis,0
 Cherry,Provisional,Legislature,LD0043,NON,Al Davis,0
 Cherry,Countywide,Legislature,LD0043,NON,John W. Ravenscroft,0
 Cherry,EV/AB,Legislature,LD0043,NON,John W. Ravenscroft,0
@@ -255,7 +237,5 @@ Cherry,Valentine North,Legislature,LD0043,NON,John W. Ravenscroft,460
 Cherry,Valentine South,Legislature,LD0043,NON,John W. Ravenscroft,363
 Cherry,Wells,Legislature,LD0043,NON,John W. Ravenscroft,58
 Cherry,Wood Lake,Legislature,LD0043,NON,John W. Ravenscroft,85
-Cherry,New/Former Resident,Legislature,LD0043,NON,John W. Ravenscroft,0
-Cherry,EV/AB,Legislature,LD0043,NON,John W. Ravenscroft,0
 Cherry,New/Former Resident,Legislature,LD0043,NON,John W. Ravenscroft,0
 Cherry,Provisional,Legislature,LD0043,NON,John W. Ravenscroft,0

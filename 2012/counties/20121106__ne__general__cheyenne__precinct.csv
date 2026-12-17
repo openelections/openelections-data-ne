@@ -10,7 +10,7 @@ Cheyenne,Gurley,President,3,LIB,Gary Johnson and James P. Gray,3
 Cheyenne,Lodgepole,President,3,LIB,Gary Johnson and James P. Gray,5
 Cheyenne,Potter,President,3,LIB,Gary Johnson and James P. Gray,1
 Cheyenne,Union Valley,President,3,LIB,Gary Johnson and James P. Gray,3
-Cheyenne,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,4
+Cheyenne,EV/AB 2,President,3,LIB,Gary Johnson and James P. Gray,4
 Cheyenne,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Cheyenne,Provisional,President,3,LIB,Gary Johnson and James P. Gray,1
 Cheyenne,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -24,7 +24,7 @@ Cheyenne,Gurley,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",31
 Cheyenne,Lodgepole,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",67
 Cheyenne,Potter,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",51
 Cheyenne,Union Valley,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",30
-Cheyenne,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",84
+Cheyenne,EV/AB 2,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",84
 Cheyenne,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",2
 Cheyenne,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",15
 Cheyenne,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -38,7 +38,7 @@ Cheyenne,Gurley,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Cheyenne,Lodgepole,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cheyenne,Potter,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cheyenne,Union Valley,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Cheyenne,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,4
+Cheyenne,EV/AB 2,President,3,ZZZ,Randall A. Terry and Marjorie Smith,4
 Cheyenne,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cheyenne,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Cheyenne,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -52,7 +52,7 @@ Cheyenne,Gurley,President,3,REP,Mitt Romney and Paul Ryan,188
 Cheyenne,Lodgepole,President,3,REP,Mitt Romney and Paul Ryan,222
 Cheyenne,Potter,President,3,REP,Mitt Romney and Paul Ryan,221
 Cheyenne,Union Valley,President,3,REP,Mitt Romney and Paul Ryan,184
-Cheyenne,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,264
+Cheyenne,EV/AB 2,President,3,REP,Mitt Romney and Paul Ryan,264
 Cheyenne,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,3
 Cheyenne,Provisional,President,3,REP,Mitt Romney and Paul Ryan,48
 Cheyenne,Countywide,Senator,3,REP,Deb Fischer,0
@@ -66,7 +66,7 @@ Cheyenne,Gurley,Senator,3,REP,Deb Fischer,183
 Cheyenne,Lodgepole,Senator,3,REP,Deb Fischer,209
 Cheyenne,Potter,Senator,3,REP,Deb Fischer,222
 Cheyenne,Union Valley,Senator,3,REP,Deb Fischer,174
-Cheyenne,EV/AB,Senator,3,REP,Deb Fischer,252
+Cheyenne,EV/AB 2,Senator,3,REP,Deb Fischer,252
 Cheyenne,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Cheyenne,Provisional,Senator,3,REP,Deb Fischer,45
 Cheyenne,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -80,7 +80,7 @@ Cheyenne,Gurley,Senator,3,DEM,Bob Kerrey,44
 Cheyenne,Lodgepole,Senator,3,DEM,Bob Kerrey,82
 Cheyenne,Potter,Senator,3,DEM,Bob Kerrey,56
 Cheyenne,Union Valley,Senator,3,DEM,Bob Kerrey,45
-Cheyenne,EV/AB,Senator,3,DEM,Bob Kerrey,105
+Cheyenne,EV/AB 2,Senator,3,DEM,Bob Kerrey,105
 Cheyenne,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Cheyenne,Provisional,Senator,3,DEM,Bob Kerrey,23
 Cheyenne,Countywide,Representative,3,REP,Adrian Smith,0
@@ -94,7 +94,7 @@ Cheyenne,Gurley,Representative,3,REP,Adrian Smith,206
 Cheyenne,Lodgepole,Representative,3,REP,Adrian Smith,238
 Cheyenne,Potter,Representative,3,REP,Adrian Smith,232
 Cheyenne,Union Valley,Representative,3,REP,Adrian Smith,189
-Cheyenne,EV/AB,Representative,3,REP,Adrian Smith,286
+Cheyenne,EV/AB 2,Representative,3,REP,Adrian Smith,286
 Cheyenne,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Cheyenne,Provisional,Representative,3,REP,Adrian Smith,56
 Cheyenne,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -108,7 +108,7 @@ Cheyenne,Gurley,Representative,3,DEM,Mark Sullivan,20
 Cheyenne,Lodgepole,Representative,3,DEM,Mark Sullivan,51
 Cheyenne,Potter,Representative,3,DEM,Mark Sullivan,39
 Cheyenne,Union Valley,Representative,3,DEM,Mark Sullivan,28
-Cheyenne,EV/AB,Representative,3,DEM,Mark Sullivan,61
+Cheyenne,EV/AB 2,Representative,3,DEM,Mark Sullivan,61
 Cheyenne,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Cheyenne,Provisional,Representative,3,DEM,Mark Sullivan,12
 Cheyenne,Countywide,Legislature,LD0047,NON,Ken Schilz,0
@@ -122,6 +122,6 @@ Cheyenne,Gurley,Legislature,LD0047,NON,Ken Schilz,186
 Cheyenne,Lodgepole,Legislature,LD0047,NON,Ken Schilz,240
 Cheyenne,Potter,Legislature,LD0047,NON,Ken Schilz,230
 Cheyenne,Union Valley,Legislature,LD0047,NON,Ken Schilz,178
-Cheyenne,EV/AB,Legislature,LD0047,NON,Ken Schilz,278
+Cheyenne,EV/AB 2,Legislature,LD0047,NON,Ken Schilz,278
 Cheyenne,New/Former Resident,Legislature,LD0047,NON,Ken Schilz,0
 Cheyenne,Provisional,Legislature,LD0047,NON,Ken Schilz,57

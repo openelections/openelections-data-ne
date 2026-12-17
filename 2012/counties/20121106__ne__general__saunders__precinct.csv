@@ -18,7 +18,6 @@ Saunders,Ashland Ward 1 14,President,1,LIB,Gary Johnson and James P. Gray,11
 Saunders,Ashland Ward 2 15,President,1,LIB,Gary Johnson and James P. Gray,11
 Saunders,Ashland Rural 16,President,1,LIB,Gary Johnson and James P. Gray,3
 Saunders,Yutan 17,President,1,LIB,Gary Johnson and James P. Gray,14
-Saunders,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Saunders,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Saunders,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Saunders,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -40,7 +39,6 @@ Saunders,Ashland Ward 1 14,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr
 Saunders,Ashland Ward 2 15,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",154
 Saunders,Ashland Rural 16,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",130
 Saunders,Yutan 17,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",246
-Saunders,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Saunders,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Saunders,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Saunders,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -62,7 +60,6 @@ Saunders,Ashland Ward 1 14,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Saunders,Ashland Ward 2 15,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Saunders,Ashland Rural 16,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Saunders,Yutan 17,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
-Saunders,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saunders,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saunders,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saunders,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -84,7 +81,6 @@ Saunders,Ashland Ward 1 14,President,1,REP,Mitt Romney and Paul Ryan,246
 Saunders,Ashland Ward 2 15,President,1,REP,Mitt Romney and Paul Ryan,266
 Saunders,Ashland Rural 16,President,1,REP,Mitt Romney and Paul Ryan,385
 Saunders,Yutan 17,President,1,REP,Mitt Romney and Paul Ryan,616
-Saunders,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Saunders,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,1
 Saunders,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Saunders,Countywide,Senator,1,REP,Deb Fischer,0
@@ -106,7 +102,6 @@ Saunders,Ashland Ward 1 14,Senator,1,REP,Deb Fischer,221
 Saunders,Ashland Ward 2 15,Senator,1,REP,Deb Fischer,260
 Saunders,Ashland Rural 16,Senator,1,REP,Deb Fischer,367
 Saunders,Yutan 17,Senator,1,REP,Deb Fischer,594
-Saunders,EV/AB,Senator,1,REP,Deb Fischer,0
 Saunders,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Saunders,Provisional,Senator,1,REP,Deb Fischer,0
 Saunders,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -128,7 +123,6 @@ Saunders,Ashland Ward 1 14,Senator,1,DEM,Bob Kerrey,154
 Saunders,Ashland Ward 2 15,Senator,1,DEM,Bob Kerrey,169
 Saunders,Ashland Rural 16,Senator,1,DEM,Bob Kerrey,154
 Saunders,Yutan 17,Senator,1,DEM,Bob Kerrey,285
-Saunders,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Saunders,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Saunders,Provisional,Senator,1,DEM,Bob Kerrey,0
 Saunders,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -150,7 +144,6 @@ Saunders,Ashland Ward 1 14,Representative,1,REP,Jeff Fortenberry,261
 Saunders,Ashland Ward 2 15,Representative,1,REP,Jeff Fortenberry,287
 Saunders,Ashland Rural 16,Representative,1,REP,Jeff Fortenberry,406
 Saunders,Yutan 17,Representative,1,REP,Jeff Fortenberry,654
-Saunders,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Saunders,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Saunders,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Saunders,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -172,7 +165,6 @@ Saunders,Ashland Ward 1 14,Representative,1,DEM,Korey L. Reiman,93
 Saunders,Ashland Ward 2 15,Representative,1,DEM,Korey L. Reiman,131
 Saunders,Ashland Rural 16,Representative,1,DEM,Korey L. Reiman,101
 Saunders,Yutan 17,Representative,1,DEM,Korey L. Reiman,169
-Saunders,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Saunders,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Saunders,Provisional,Representative,1,DEM,Korey L. Reiman,0
 Saunders,Countywide,Legislature,LD0023,NON,Vern Barrett,0
@@ -194,7 +186,6 @@ Saunders,Ashland Ward 1 14,Legislature,LD0023,NON,Vern Barrett,207
 Saunders,Ashland Ward 2 15,Legislature,LD0023,NON,Vern Barrett,239
 Saunders,Ashland Rural 16,Legislature,LD0023,NON,Vern Barrett,223
 Saunders,Yutan 17,Legislature,LD0023,NON,Vern Barrett,350
-Saunders,EV/AB,Legislature,LD0023,NON,Vern Barrett,0
 Saunders,New/Former Resident,Legislature,LD0023,NON,Vern Barrett,0
 Saunders,Provisional,Legislature,LD0023,NON,Vern Barrett,0
 Saunders,Countywide,Legislature,LD0023,NON,Jerry Johnson,0
@@ -216,6 +207,5 @@ Saunders,Ashland Ward 1 14,Legislature,LD0023,NON,Jerry Johnson,153
 Saunders,Ashland Ward 2 15,Legislature,LD0023,NON,Jerry Johnson,155
 Saunders,Ashland Rural 16,Legislature,LD0023,NON,Jerry Johnson,257
 Saunders,Yutan 17,Legislature,LD0023,NON,Jerry Johnson,404
-Saunders,EV/AB,Legislature,LD0023,NON,Jerry Johnson,0
 Saunders,New/Former Resident,Legislature,LD0023,NON,Jerry Johnson,0
 Saunders,Provisional,Legislature,LD0023,NON,Jerry Johnson,0

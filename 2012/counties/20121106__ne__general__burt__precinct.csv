@@ -12,7 +12,6 @@ Burt,OAKLAND II,President,1,LIB,Gary Johnson and James P. Gray,4
 Burt,SILVERCREEK-SUMMIT,President,1,LIB,Gary Johnson and James P. Gray,1
 Burt,TEKAMAH I,President,1,LIB,Gary Johnson and James P. Gray,2
 Burt,TEKAMAH II,President,1,LIB,Gary Johnson and James P. Gray,3
-Burt,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Burt,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Burt,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Burt,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -28,7 +27,6 @@ Burt,OAKLAND II,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",83
 Burt,SILVERCREEK-SUMMIT,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",65
 Burt,TEKAMAH I,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",156
 Burt,TEKAMAH II,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",134
-Burt,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Burt,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Burt,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",9
 Burt,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -44,7 +42,6 @@ Burt,OAKLAND II,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
 Burt,SILVERCREEK-SUMMIT,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Burt,TEKAMAH I,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Burt,TEKAMAH II,President,1,ZZZ,Randall A. Terry and Marjorie Smith,1
-Burt,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Burt,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Burt,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Burt,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -60,7 +57,6 @@ Burt,OAKLAND II,President,1,REP,Mitt Romney and Paul Ryan,175
 Burt,SILVERCREEK-SUMMIT,President,1,REP,Mitt Romney and Paul Ryan,137
 Burt,TEKAMAH I,President,1,REP,Mitt Romney and Paul Ryan,183
 Burt,TEKAMAH II,President,1,REP,Mitt Romney and Paul Ryan,170
-Burt,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Burt,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
 Burt,Provisional,President,1,REP,Mitt Romney and Paul Ryan,9
 Burt,Countywide,Senator,1,REP,Deb Fischer,0
@@ -76,7 +72,6 @@ Burt,OAKLAND II,Senator,1,REP,Deb Fischer,162
 Burt,SILVERCREEK-SUMMIT,Senator,1,REP,Deb Fischer,133
 Burt,TEKAMAH I,Senator,1,REP,Deb Fischer,188
 Burt,TEKAMAH II,Senator,1,REP,Deb Fischer,167
-Burt,EV/AB,Senator,1,REP,Deb Fischer,0
 Burt,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Burt,Provisional,Senator,1,REP,Deb Fischer,7
 Burt,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -92,7 +87,6 @@ Burt,OAKLAND II,Senator,1,DEM,Bob Kerrey,100
 Burt,SILVERCREEK-SUMMIT,Senator,1,DEM,Bob Kerrey,67
 Burt,TEKAMAH I,Senator,1,DEM,Bob Kerrey,156
 Burt,TEKAMAH II,Senator,1,DEM,Bob Kerrey,137
-Burt,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Burt,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Burt,Provisional,Senator,1,DEM,Bob Kerrey,11
 Burt,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -108,7 +102,6 @@ Burt,OAKLAND II,Representative,1,REP,Jeff Fortenberry,196
 Burt,SILVERCREEK-SUMMIT,Representative,1,REP,Jeff Fortenberry,148
 Burt,TEKAMAH I,Representative,1,REP,Jeff Fortenberry,231
 Burt,TEKAMAH II,Representative,1,REP,Jeff Fortenberry,211
-Burt,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Burt,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Burt,Provisional,Representative,1,REP,Jeff Fortenberry,10
 Burt,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -124,6 +117,5 @@ Burt,OAKLAND II,Representative,1,DEM,Korey L. Reiman,58
 Burt,SILVERCREEK-SUMMIT,Representative,1,DEM,Korey L. Reiman,48
 Burt,TEKAMAH I,Representative,1,DEM,Korey L. Reiman,100
 Burt,TEKAMAH II,Representative,1,DEM,Korey L. Reiman,84
-Burt,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Burt,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Burt,Provisional,Representative,1,DEM,Korey L. Reiman,7

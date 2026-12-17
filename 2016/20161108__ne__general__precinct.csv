@@ -499,46 +499,46 @@ Box Butte,Box 15,,President,REP,Donald Trump,482
 Box Butte,Early,,President,REP,Donald Trump,950
 Box Butte,Handcount,,President,REP,Donald Trump,4
 Box Butte,Prov,,President,REP,Donald Trump,63
-Box Butte,,,President,REP,Donald Trump,3617
-Box Butte,Alliance 1,,President,,,86
-Box Butte,Alliance 2,,President,,,89
-Box Butte,Alliance 3,,President,,,80
-Box Butte,Alliance 4,,President,,,86
-Box Butte,Box 5,,President,,,88
-Box Butte,Box 6,,President,,,99
-Box Butte,Box 11,,President,,,15
-Box Butte,Box 12,,President,,,14
-Box Butte,Box 15,,President,,,71
-Box Butte,Early,,President,,,325
-Box Butte,Handcount,,President,,,0
-Box Butte,Prov,,President,,,12
-Box Butte,,,President,,,965
-Box Butte,Alliance 1,,President,,,27
-Box Butte,Alliance 2,,President,,,26
-Box Butte,Alliance 3,,President,,,25
-Box Butte,Alliance 4,,President,,,16
-Box Butte,Box 5,,President,,,14
-Box Butte,Box 6,,President,,,17
-Box Butte,Box 11,,President,,,7
-Box Butte,Box 12,,President,,,5
-Box Butte,Box 15,,President,,,22
-Box Butte,Early,,President,,,64
-Box Butte,Handcount,,President,,,0
-Box Butte,Prov,,President,,,7
-Box Butte,,,President,,,230
-Box Butte,Alliance 1,,President,,,5
-Box Butte,Alliance 2,,President,,,6
-Box Butte,Alliance 3,,President,,,1
-Box Butte,Alliance 4,,President,,,4
-Box Butte,Box 5,,President,,,5
-Box Butte,Box 6,,President,,,1
-Box Butte,Box 11,,President,,,1
-Box Butte,Box 12,,President,,,2
-Box Butte,Box 15,,President,,,0
-Box Butte,Early,,President,,,10
-Box Butte,Handcount,,President,,,0
-Box Butte,Prov,,President,,,1
-Box Butte,,,President,,,36
+Box Butte,Countywide,,President,REP,Donald Trump,3617
+Box Butte,Alliance 1,,President,Democratic,Hillary Clinton,86
+Box Butte,Alliance 2,,President,Democratic,Hillary Clinton,89
+Box Butte,Alliance 3,,President,Democratic,Hillary Clinton,80
+Box Butte,Alliance 4,,President,Democratic,Hillary Clinton,86
+Box Butte,Box 5,,President,Democratic,Hillary Clinton,88
+Box Butte,Box 6,,President,Democratic,Hillary Clinton,99
+Box Butte,Box 11,,President,Democratic,Hillary Clinton,15
+Box Butte,Box 12,,President,Democratic,Hillary Clinton,14
+Box Butte,Box 15,,President,Democratic,Hillary Clinton,71
+Box Butte,Early,,President,Democratic,Hillary Clinton,325
+Box Butte,Handcount,,President,Democratic,Hillary Clinton,0
+Box Butte,Prov,,President,Democratic,Hillary Clinton,12
+Box Butte,Countywide,,President,Democratic,Hillary Clinton,965
+Box Butte,Alliance 1,,President,Libertarian,Gary Johnson,27
+Box Butte,Alliance 2,,President,Libertarian,Gary Johnson,26
+Box Butte,Alliance 3,,President,Libertarian,Gary Johnson,25
+Box Butte,Alliance 4,,President,Libertarian,Gary Johnson,16
+Box Butte,Box 5,,President,Libertarian,Gary Johnson,14
+Box Butte,Box 6,,President,Libertarian,Gary Johnson,17
+Box Butte,Box 11,,President,Libertarian,Gary Johnson,7
+Box Butte,Box 12,,President,Libertarian,Gary Johnson,5
+Box Butte,Box 15,,President,Libertarian,Gary Johnson,22
+Box Butte,Early,,President,Libertarian,Gary Johnson,64
+Box Butte,Handcount,,President,Libertarian,Gary Johnson,0
+Box Butte,Prov,,President,Libertarian,Gary Johnson,7
+Box Butte,Countywide,,President,Libertarian,Gary Johnson,230
+Box Butte,Alliance 1,,President,,Jill Stein,5
+Box Butte,Alliance 2,,President,,Jill Stein,6
+Box Butte,Alliance 3,,President,,Jill Stein,1
+Box Butte,Alliance 4,,President,,Jill Stein,4
+Box Butte,Box 5,,President,,Jill Stein,5
+Box Butte,Box 6,,President,,Jill Stein,1
+Box Butte,Box 11,,President,,Jill Stein,1
+Box Butte,Box 12,,President,,Jill Stein,2
+Box Butte,Box 15,,President,,Jill Stein,0
+Box Butte,Early,,President,,Jill Stein,10
+Box Butte,Handcount,,President,,Jill Stein,0
+Box Butte,Prov,,President,,Jill Stein,1
+Box Butte,Countywide,,President,,Jill Stein,36
 Box Butte,Alliance 1,3,U.S. House,REP,Adrian Smith,291
 Box Butte,Alliance 2,3,U.S. House,REP,Adrian Smith,327
 Box Butte,Alliance 3,3,U.S. House,REP,Adrian Smith,294
@@ -551,7 +551,7 @@ Box Butte,Box 15,3,U.S. House,REP,Adrian Smith,515
 Box Butte,Early,3,U.S. House,REP,Adrian Smith,1123
 Box Butte,Handcount,3,U.S. House,REP,Adrian Smith,4
 Box Butte,Prov,3,U.S. House,REP,Adrian Smith,75
-Box Butte,,3,U.S. House,REP,Adrian Smith,4202
+Box Butte,Countywide,3,U.S. House,REP,Adrian Smith,4202
 Box Butte,Alliance 1,43,State Legislature,,Al Davis,233
 Box Butte,Alliance 2,43,State Legislature,,Al Davis,240
 Box Butte,Alliance 3,43,State Legislature,,Al Davis,231
@@ -567,25 +567,25 @@ Box Butte,Box 5,43,State Legislature,,Tom Brewer,139
 Box Butte,Box 6,43,State Legislature,,Tom Brewer,114
 Box Butte,Box 11,43,State Legislature,,Tom Brewer,81
 Box Butte,Early,43,State Legislature,,Al Davis,707
-Box Butte,Early,43,State Legislature,,Al Davis,1
+Box Butte,Early 2,43,State Legislature,,Al Davis,1
 Box Butte,Handcount,43,State Legislature,,Tom Brewer,358
-Box Butte,Handcount,43,State Legislature,,Tom Brewer,2
+Box Butte,Handcount 2,43,State Legislature,,Tom Brewer,2
 Box Butte,Prov,43,State Legislature,,Al Davis,53
 Box Butte,Prov,43,State Legislature,,Tom Brewer,23
-Box Butte,,43,State Legislature,,Al Davis,2482
-Box Butte,,43,State Legislature,,Tom Brewer,1216
+Box Butte,Countywide,43,State Legislature,,Al Davis,2482
+Box Butte,Countywide,43,State Legislature,,Tom Brewer,1216
 Box Butte,Box 12,47,State Legislature,,Karl Elmshaeuser,41
 Box Butte,Box 15,47,State Legislature,,Karl Elmshaeuser,85
 Box Butte,Early,47,State Legislature,,Karl Elmshaeuser,67
 Box Butte,Handcount,47,State Legislature,,Karl Elmshaeuser,0
 Box Butte,Prov,47,State Legislature,,Karl Elmshaeuser,0
-Box Butte,,47,State Legislature,,Karl Elmshaeuser,193
+Box Butte,Countywide,47,State Legislature,,Karl Elmshaeuser,193
 Box Butte,Box 12,47,State Legislature,,Steve Erdman,157
 Box Butte,Box 15,47,State Legislature,,Steve Erdman,442
 Box Butte,Early,47,State Legislature,,Steve Erdman,155
 Box Butte,Handcount,47,State Legislature,,Steve Erdman,0
 Box Butte,Prov,47,State Legislature,,Steve Erdman,2
-Box Butte,,47,State Legislature,,Steve Erdman,756
+Box Butte,Countywide,47,State Legislature,,Steve Erdman,756
 Boyd,Butte,,Ballots Cast,,,483
 Boyd,Lynch,,Ballots Cast,,,252
 Boyd,Spencer,,Ballots Cast,,,452
@@ -7710,18 +7710,6 @@ Greeley,Wolbach,41,State Legislature,,Write-ins,1
 Greeley,Greeley,41,State Legislature,,Write-ins,3
 Greeley,Early,41,State Legislature,,Write-ins,0
 Greeley,Total,41,State Legislature,,Write-ins,7
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
 Hall,1,3,United States Representative,REP,Adrian Smith,765
 Hall,2,3,United States Representative,REP,Adrian Smith,314
 Hall,3,3,United States Representative,REP,Adrian Smith,660
@@ -8043,14 +8031,6 @@ Harlan,Oxford,,President,,Jill Stein,1
 Harlan,Oxford,,President,,Write-ins,0
 Harlan,Oxford,3,U.S. House,Republican,Adrian Smith,187
 Harlan,Oxford,3,U.S. House,,Write-ins,6
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
-,,NA,,,,NA
 Hayes,1,,President,Republican,Donald Trump,167
 Hayes,1,,President,Democratic,Hillary Clinton,7
 Hayes,1,,President,Libertarian,Gary Johnson,2
@@ -8280,7 +8260,6 @@ Howard,Loup Fork,41,State Legislature,,Tom Briese,141
 Howard,St. Libory,41,State Legislature,,Tom Briese,238
 Howard,Early,41,State Legislature,,Tom Briese,271
 Howard,Total,41,State Legislature,,Tom Briese,2099
-,,NA,,,,NA
 Jefferson,Plymouth-Gibson,,Registered Voters,,,543
 Jefferson,Eureka-Washington,,Registered Voters,,,266
 Jefferson,Lincoln-Meridian-Fairbury-Rich,,Registered Voters,,,383
@@ -8831,14 +8810,14 @@ Lancaster,01D07,,Registered Voters,,,808
 Lancaster,01D08,,Registered Voters,,,1202
 Lancaster,01D09,,Registered Voters,,,900
 Lancaster,01D10,,Registered Voters,,,1241
-Lancaster,1.00E+02,,Registered Voters,,,1577
-Lancaster,1.00E+03,,Registered Voters,,,1123
-Lancaster,1.00E+04,,Registered Voters,,,958
-Lancaster,1.00E+05,,Registered Voters,,,1022
-Lancaster,1.00E+06,,Registered Voters,,,918
-Lancaster,1.00E+07,,Registered Voters,,,1224
-Lancaster,1.00E+08,,Registered Voters,,,926
-Lancaster,1.00E+09,,Registered Voters,,,1114
+Lancaster,01E02,,Registered Voters,,,1577
+Lancaster,01E03,,Registered Voters,,,1123
+Lancaster,01E04,,Registered Voters,,,958
+Lancaster,01E05,,Registered Voters,,,1022
+Lancaster,01E06,,Registered Voters,,,918
+Lancaster,01E07,,Registered Voters,,,1224
+Lancaster,01E08,,Registered Voters,,,926
+Lancaster,01E09,,Registered Voters,,,1114
 Lancaster,01F01,,Registered Voters,,,1171
 Lancaster,01F02,,Registered Voters,,,1191
 Lancaster,01F03,,Registered Voters,,,1648
@@ -8856,17 +8835,17 @@ Lancaster,04A00,,Registered Voters,,,1173
 Lancaster,05B01,,Registered Voters,,,1357
 Lancaster,05C01,,Registered Voters,,,889
 Lancaster,05C03,,Registered Voters,,,1031
-Lancaster,5.00E+03,,Registered Voters,,,1043
-Lancaster,5.00E+04,,Registered Voters,,,987
-Lancaster,5.00E+05,,Registered Voters,,,759
-Lancaster,5.00E+06,,Registered Voters,,,1021
-Lancaster,5.00E+07,,Registered Voters,,,816
-Lancaster,5.00E+08,,Registered Voters,,,510
-Lancaster,5.00E+09,,Registered Voters,,,1369
+Lancaster,05E03,,Registered Voters,,,1043
+Lancaster,05E04,,Registered Voters,,,987
+Lancaster,05E05,,Registered Voters,,,759
+Lancaster,05E06,,Registered Voters,,,1021
+Lancaster,05E07,,Registered Voters,,,816
+Lancaster,05E08,,Registered Voters,,,510
+Lancaster,05E09,,Registered Voters,,,1369
 Lancaster,06A01,,Registered Voters,,,1426
 Lancaster,06D02,,Registered Voters,,,1409
-Lancaster,6.00E+01,,Registered Voters,,,953
-Lancaster,6.00E+02,,Registered Voters,,,916
+Lancaster,06E01,,Registered Voters,,,953
+Lancaster,06E02,,Registered Voters,,,916
 Lancaster,06F01,,Registered Voters,,,1160
 Lancaster,07A00,,Registered Voters,,,1375
 Lancaster,07D02,,Registered Voters,,,1214
@@ -8876,10 +8855,10 @@ Lancaster,09A01,,Registered Voters,,,925
 Lancaster,09B01,,Registered Voters,,,835
 Lancaster,09C01,,Registered Voters,,,1079
 Lancaster,09D01,,Registered Voters,,,765
-Lancaster,9.00E+01,,Registered Voters,,,952
-Lancaster,9.00E+02,,Registered Voters,,,942
-Lancaster,9.00E+04,,Registered Voters,,,873
-Lancaster,9.00E+05,,Registered Voters,,,900
+Lancaster,09E01,,Registered Voters,,,952
+Lancaster,09E02,,Registered Voters,,,942
+Lancaster,09E04,,Registered Voters,,,873
+Lancaster,09E05,,Registered Voters,,,900
 Lancaster,09F01,,Registered Voters,,,955
 Lancaster,09F02,,Registered Voters,,,1091
 Lancaster,09F03,,Registered Voters,,,909
@@ -8921,17 +8900,17 @@ Lancaster,10D02,,Registered Voters,,,785
 Lancaster,10D03,,Registered Voters,,,514
 Lancaster,10D04,,Registered Voters,,,939
 Lancaster,10D08,,Registered Voters,,,1119
-Lancaster,1.00E+02,,Registered Voters,,,948
-Lancaster,1.00E+05,,Registered Voters,,,1127
-Lancaster,1.00E+06,,Registered Voters,,,1189
-Lancaster,1.00E+08,,Registered Voters,,,1028
-Lancaster,1.00E+09,,Registered Voters,,,1011
-Lancaster,1.00E+11,,Registered Voters,,,683
-Lancaster,1.00E+12,,Registered Voters,,,579
-Lancaster,1.00E+13,,Registered Voters,,,1297
-Lancaster,1.00E+15,,Registered Voters,,,758
-Lancaster,1.00E+16,,Registered Voters,,,944
-Lancaster,1.00E+17,,Registered Voters,,,1615
+Lancaster,10E01,,Registered Voters,,,948
+Lancaster,10E04,,Registered Voters,,,1127
+Lancaster,10E05,,Registered Voters,,,1189
+Lancaster,10E07,,Registered Voters,,,1028
+Lancaster,10E08,,Registered Voters,,,1011
+Lancaster,10E10,,Registered Voters,,,683
+Lancaster,10E11,,Registered Voters,,,579
+Lancaster,10E12,,Registered Voters,,,1297
+Lancaster,10E14,,Registered Voters,,,758
+Lancaster,10E15,,Registered Voters,,,944
+Lancaster,10E16,,Registered Voters,,,1615
 Lancaster,10F01,,Registered Voters,,,732
 Lancaster,10F02,,Registered Voters,,,561
 Lancaster,10F03,,Registered Voters,,,622
@@ -8963,12 +8942,12 @@ Lancaster,11A01,,Registered Voters,,,863
 Lancaster,11A02,,Registered Voters,,,937
 Lancaster,11B01,,Registered Voters,,,1129
 Lancaster,11D02,,Registered Voters,,,909
-Lancaster,1.10E+02,,Registered Voters,,,1050
-Lancaster,1.10E+04,,Registered Voters,,,1320
-Lancaster,1.10E+06,,Registered Voters,,,630
-Lancaster,1.10E+07,,Registered Voters,,,1110
-Lancaster,1.10E+08,,Registered Voters,,,700
-Lancaster,1.10E+11,,Registered Voters,,,605
+Lancaster,11E01,,Registered Voters,,,1050
+Lancaster,11E03,,Registered Voters,,,1320
+Lancaster,11E05,,Registered Voters,,,630
+Lancaster,11E06,,Registered Voters,,,1110
+Lancaster,11E07,,Registered Voters,,,700
+Lancaster,11E10,,Registered Voters,,,605
 Lancaster,12A04,,Registered Voters,,,1394
 Lancaster,12A05,,Registered Voters,,,932
 Lancaster,12A07,,Registered Voters,,,1250
@@ -9029,14 +9008,14 @@ Lancaster,01D07,,Ballots Cast,,,449
 Lancaster,01D08,,Ballots Cast,,,632
 Lancaster,01D09,,Ballots Cast,,,491
 Lancaster,01D10,,Ballots Cast,,,644
-Lancaster,1.00E+02,,Ballots Cast,,,633
-Lancaster,1.00E+03,,Ballots Cast,,,561
-Lancaster,1.00E+04,,Ballots Cast,,,581
-Lancaster,1.00E+05,,Ballots Cast,,,488
-Lancaster,1.00E+06,,Ballots Cast,,,562
-Lancaster,1.00E+07,,Ballots Cast,,,562
-Lancaster,1.00E+08,,Ballots Cast,,,586
-Lancaster,1.00E+09,,Ballots Cast,,,587
+Lancaster,01E02,,Ballots Cast,,,633
+Lancaster,01E03,,Ballots Cast,,,561
+Lancaster,01E04,,Ballots Cast,,,581
+Lancaster,01E05,,Ballots Cast,,,488
+Lancaster,01E06,,Ballots Cast,,,562
+Lancaster,01E07,,Ballots Cast,,,562
+Lancaster,01E08,,Ballots Cast,,,586
+Lancaster,01E09,,Ballots Cast,,,587
 Lancaster,01F01,,Ballots Cast,,,540
 Lancaster,01F02,,Ballots Cast,,,576
 Lancaster,01F03,,Ballots Cast,,,788
@@ -9054,17 +9033,17 @@ Lancaster,04A00,,Ballots Cast,,,466
 Lancaster,05B01,,Ballots Cast,,,592
 Lancaster,05C01,,Ballots Cast,,,389
 Lancaster,05C03,,Ballots Cast,,,477
-Lancaster,5.00E+03,,Ballots Cast,,,514
-Lancaster,5.00E+04,,Ballots Cast,,,549
-Lancaster,5.00E+05,,Ballots Cast,,,466
-Lancaster,5.00E+06,,Ballots Cast,,,596
-Lancaster,5.00E+07,,Ballots Cast,,,530
-Lancaster,5.00E+08,,Ballots Cast,,,319
-Lancaster,5.00E+09,,Ballots Cast,,,718
+Lancaster,05E03,,Ballots Cast,,,514
+Lancaster,05E04,,Ballots Cast,,,549
+Lancaster,05E05,,Ballots Cast,,,466
+Lancaster,05E06,,Ballots Cast,,,596
+Lancaster,05E07,,Ballots Cast,,,530
+Lancaster,05E08,,Ballots Cast,,,319
+Lancaster,05E09,,Ballots Cast,,,718
 Lancaster,06A01,,Ballots Cast,,,657
 Lancaster,06D02,,Ballots Cast,,,666
-Lancaster,6.00E+01,,Ballots Cast,,,560
-Lancaster,6.00E+02,,Ballots Cast,,,536
+Lancaster,06E01,,Ballots Cast,,,560
+Lancaster,06E02,,Ballots Cast,,,536
 Lancaster,06F01,,Ballots Cast,,,630
 Lancaster,07A00,,Ballots Cast,,,575
 Lancaster,07D02,,Ballots Cast,,,502
@@ -9074,10 +9053,10 @@ Lancaster,09A01,,Ballots Cast,,,455
 Lancaster,09B01,,Ballots Cast,,,446
 Lancaster,09C01,,Ballots Cast,,,577
 Lancaster,09D01,,Ballots Cast,,,414
-Lancaster,9.00E+01,,Ballots Cast,,,556
-Lancaster,9.00E+02,,Ballots Cast,,,588
-Lancaster,9.00E+04,,Ballots Cast,,,534
-Lancaster,9.00E+05,,Ballots Cast,,,568
+Lancaster,09E01,,Ballots Cast,,,556
+Lancaster,09E02,,Ballots Cast,,,588
+Lancaster,09E04,,Ballots Cast,,,534
+Lancaster,09E05,,Ballots Cast,,,568
 Lancaster,09F01,,Ballots Cast,,,573
 Lancaster,09F02,,Ballots Cast,,,624
 Lancaster,09F03,,Ballots Cast,,,546
@@ -9119,17 +9098,17 @@ Lancaster,10D02,,Ballots Cast,,,496
 Lancaster,10D03,,Ballots Cast,,,311
 Lancaster,10D04,,Ballots Cast,,,556
 Lancaster,10D08,,Ballots Cast,,,652
-Lancaster,1.00E+02,,Ballots Cast,,,497
-Lancaster,1.00E+05,,Ballots Cast,,,638
-Lancaster,1.00E+06,,Ballots Cast,,,601
-Lancaster,1.00E+08,,Ballots Cast,,,590
-Lancaster,1.00E+09,,Ballots Cast,,,572
-Lancaster,1.00E+11,,Ballots Cast,,,357
-Lancaster,1.00E+12,,Ballots Cast,,,300
-Lancaster,1.00E+13,,Ballots Cast,,,583
-Lancaster,1.00E+15,,Ballots Cast,,,397
-Lancaster,1.00E+16,,Ballots Cast,,,528
-Lancaster,1.00E+17,,Ballots Cast,,,1078
+Lancaster,10E01,,Ballots Cast,,,497
+Lancaster,10E04,,Ballots Cast,,,638
+Lancaster,10E05,,Ballots Cast,,,601
+Lancaster,10E07,,Ballots Cast,,,590
+Lancaster,10E08,,Ballots Cast,,,572
+Lancaster,10E10,,Ballots Cast,,,357
+Lancaster,10E11,,Ballots Cast,,,300
+Lancaster,10E12,,Ballots Cast,,,583
+Lancaster,10E14,,Ballots Cast,,,397
+Lancaster,10E15,,Ballots Cast,,,528
+Lancaster,10E16,,Ballots Cast,,,1078
 Lancaster,10F01,,Ballots Cast,,,403
 Lancaster,10F02,,Ballots Cast,,,293
 Lancaster,10F03,,Ballots Cast,,,362
@@ -9161,12 +9140,12 @@ Lancaster,11A01,,Ballots Cast,,,405
 Lancaster,11A02,,Ballots Cast,,,458
 Lancaster,11B01,,Ballots Cast,,,528
 Lancaster,11D02,,Ballots Cast,,,411
-Lancaster,1.10E+02,,Ballots Cast,,,506
-Lancaster,1.10E+04,,Ballots Cast,,,612
-Lancaster,1.10E+06,,Ballots Cast,,,359
-Lancaster,1.10E+07,,Ballots Cast,,,510
-Lancaster,1.10E+08,,Ballots Cast,,,367
-Lancaster,1.10E+11,,Ballots Cast,,,343
+Lancaster,11E01,,Ballots Cast,,,506
+Lancaster,11E03,,Ballots Cast,,,612
+Lancaster,11E05,,Ballots Cast,,,359
+Lancaster,11E06,,Ballots Cast,,,510
+Lancaster,11E07,,Ballots Cast,,,367
+Lancaster,11E10,,Ballots Cast,,,343
 Lancaster,12A04,,Ballots Cast,,,747
 Lancaster,12A05,,Ballots Cast,,,568
 Lancaster,12A07,,Ballots Cast,,,679
@@ -9229,14 +9208,14 @@ Lancaster,01D07,,President,Republican,Donald J. Trump,272
 Lancaster,01D08,,President,Republican,Donald J. Trump,321
 Lancaster,01D09,,President,Republican,Donald J. Trump,272
 Lancaster,01D10,,President,Republican,Donald J. Trump,346
-Lancaster,1.00E+02,,President,Republican,Donald J. Trump,263
-Lancaster,1.00E+03,,President,Republican,Donald J. Trump,279
-Lancaster,1.00E+04,,President,Republican,Donald J. Trump,332
-Lancaster,1.00E+05,,President,Republican,Donald J. Trump,207
-Lancaster,1.00E+06,,President,Republican,Donald J. Trump,327
-Lancaster,1.00E+07,,President,Republican,Donald J. Trump,282
-Lancaster,1.00E+08,,President,Republican,Donald J. Trump,310
-Lancaster,1.00E+09,,President,Republican,Donald J. Trump,305
+Lancaster,01E02,,President,Republican,Donald J. Trump,263
+Lancaster,01E03,,President,Republican,Donald J. Trump,279
+Lancaster,01E04,,President,Republican,Donald J. Trump,332
+Lancaster,01E05,,President,Republican,Donald J. Trump,207
+Lancaster,01E06,,President,Republican,Donald J. Trump,327
+Lancaster,01E07,,President,Republican,Donald J. Trump,282
+Lancaster,01E08,,President,Republican,Donald J. Trump,310
+Lancaster,01E09,,President,Republican,Donald J. Trump,305
 Lancaster,01F01,,President,Republican,Donald J. Trump,263
 Lancaster,01F02,,President,Republican,Donald J. Trump,276
 Lancaster,01F03,,President,Republican,Donald J. Trump,448
@@ -9254,17 +9233,17 @@ Lancaster,04A00,,President,Republican,Donald J. Trump,95
 Lancaster,05B01,,President,Republican,Donald J. Trump,107
 Lancaster,05C01,,President,Republican,Donald J. Trump,116
 Lancaster,05C03,,President,Republican,Donald J. Trump,139
-Lancaster,5.00E+03,,President,Republican,Donald J. Trump,237
-Lancaster,5.00E+04,,President,Republican,Donald J. Trump,257
-Lancaster,5.00E+05,,President,Republican,Donald J. Trump,215
-Lancaster,5.00E+06,,President,Republican,Donald J. Trump,273
-Lancaster,5.00E+07,,President,Republican,Donald J. Trump,284
-Lancaster,5.00E+08,,President,Republican,Donald J. Trump,155
-Lancaster,5.00E+09,,President,Republican,Donald J. Trump,435
+Lancaster,05E03,,President,Republican,Donald J. Trump,237
+Lancaster,05E04,,President,Republican,Donald J. Trump,257
+Lancaster,05E05,,President,Republican,Donald J. Trump,215
+Lancaster,05E06,,President,Republican,Donald J. Trump,273
+Lancaster,05E07,,President,Republican,Donald J. Trump,284
+Lancaster,05E08,,President,Republican,Donald J. Trump,155
+Lancaster,05E09,,President,Republican,Donald J. Trump,435
 Lancaster,06A01,,President,Republican,Donald J. Trump,125
 Lancaster,06D02,,President,Republican,Donald J. Trump,149
-Lancaster,6.00E+01,,President,Republican,Donald J. Trump,145
-Lancaster,6.00E+02,,President,Republican,Donald J. Trump,170
+Lancaster,06E01,,President,Republican,Donald J. Trump,145
+Lancaster,06E02,,President,Republican,Donald J. Trump,170
 Lancaster,06F01,,President,Republican,Donald J. Trump,228
 Lancaster,07A00,,President,Republican,Donald J. Trump,189
 Lancaster,07D02,,President,Republican,Donald J. Trump,143
@@ -9274,10 +9253,10 @@ Lancaster,09A01,,President,Republican,Donald J. Trump,108
 Lancaster,09B01,,President,Republican,Donald J. Trump,129
 Lancaster,09C01,,President,Republican,Donald J. Trump,125
 Lancaster,09D01,,President,Republican,Donald J. Trump,98
-Lancaster,9.00E+01,,President,Republican,Donald J. Trump,185
-Lancaster,9.00E+02,,President,Republican,Donald J. Trump,153
-Lancaster,9.00E+04,,President,Republican,Donald J. Trump,146
-Lancaster,9.00E+05,,President,Republican,Donald J. Trump,148
+Lancaster,09E01,,President,Republican,Donald J. Trump,185
+Lancaster,09E02,,President,Republican,Donald J. Trump,153
+Lancaster,09E04,,President,Republican,Donald J. Trump,146
+Lancaster,09E05,,President,Republican,Donald J. Trump,148
 Lancaster,09F01,,President,Republican,Donald J. Trump,234
 Lancaster,09F02,,President,Republican,Donald J. Trump,251
 Lancaster,09F03,,President,Republican,Donald J. Trump,260
@@ -9319,17 +9298,17 @@ Lancaster,10D02,,President,Republican,Donald J. Trump,172
 Lancaster,10D03,,President,Republican,Donald J. Trump,114
 Lancaster,10D04,,President,Republican,Donald J. Trump,207
 Lancaster,10D08,,President,Republican,Donald J. Trump,279
-Lancaster,1.00E+02,,President,Republican,Donald J. Trump,233
-Lancaster,1.00E+05,,President,Republican,Donald J. Trump,262
-Lancaster,1.00E+06,,President,Republican,Donald J. Trump,230
-Lancaster,1.00E+08,,President,Republican,Donald J. Trump,261
-Lancaster,1.00E+09,,President,Republican,Donald J. Trump,258
-Lancaster,1.00E+11,,President,Republican,Donald J. Trump,158
-Lancaster,1.00E+12,,President,Republican,Donald J. Trump,128
-Lancaster,1.00E+13,,President,Republican,Donald J. Trump,256
-Lancaster,1.00E+15,,President,Republican,Donald J. Trump,205
-Lancaster,1.00E+16,,President,Republican,Donald J. Trump,301
-Lancaster,1.00E+17,,President,Republican,Donald J. Trump,567
+Lancaster,10E01,,President,Republican,Donald J. Trump,233
+Lancaster,10E04,,President,Republican,Donald J. Trump,262
+Lancaster,10E05,,President,Republican,Donald J. Trump,230
+Lancaster,10E07,,President,Republican,Donald J. Trump,261
+Lancaster,10E08,,President,Republican,Donald J. Trump,258
+Lancaster,10E10,,President,Republican,Donald J. Trump,158
+Lancaster,10E11,,President,Republican,Donald J. Trump,128
+Lancaster,10E12,,President,Republican,Donald J. Trump,256
+Lancaster,10E14,,President,Republican,Donald J. Trump,205
+Lancaster,10E15,,President,Republican,Donald J. Trump,301
+Lancaster,10E16,,President,Republican,Donald J. Trump,567
 Lancaster,10F01,,President,Republican,Donald J. Trump,149
 Lancaster,10F02,,President,Republican,Donald J. Trump,137
 Lancaster,10F03,,President,Republican,Donald J. Trump,155
@@ -9361,12 +9340,12 @@ Lancaster,11A01,,President,Republican,Donald J. Trump,138
 Lancaster,11A02,,President,Republican,Donald J. Trump,180
 Lancaster,11B01,,President,Republican,Donald J. Trump,228
 Lancaster,11D02,,President,Republican,Donald J. Trump,152
-Lancaster,1.10E+02,,President,Republican,Donald J. Trump,211
-Lancaster,1.10E+04,,President,Republican,Donald J. Trump,226
-Lancaster,1.10E+06,,President,Republican,Donald J. Trump,145
-Lancaster,1.10E+07,,President,Republican,Donald J. Trump,182
-Lancaster,1.10E+08,,President,Republican,Donald J. Trump,169
-Lancaster,1.10E+11,,President,Republican,Donald J. Trump,173
+Lancaster,11E01,,President,Republican,Donald J. Trump,211
+Lancaster,11E03,,President,Republican,Donald J. Trump,226
+Lancaster,11E05,,President,Republican,Donald J. Trump,145
+Lancaster,11E06,,President,Republican,Donald J. Trump,182
+Lancaster,11E07,,President,Republican,Donald J. Trump,169
+Lancaster,11E10,,President,Republican,Donald J. Trump,173
 Lancaster,12A04,,President,Republican,Donald J. Trump,320
 Lancaster,12A05,,President,Republican,Donald J. Trump,250
 Lancaster,12A07,,President,Republican,Donald J. Trump,353
@@ -9429,14 +9408,14 @@ Lancaster,01D07,,President,Democratic,Hillary Clinton,129
 Lancaster,01D08,,President,Democratic,Hillary Clinton,247
 Lancaster,01D09,,President,Democratic,Hillary Clinton,167
 Lancaster,01D10,,President,Democratic,Hillary Clinton,226
-Lancaster,1.00E+02,,President,Democratic,Hillary Clinton,268
-Lancaster,1.00E+03,,President,Democratic,Hillary Clinton,227
-Lancaster,1.00E+04,,President,Democratic,Hillary Clinton,184
-Lancaster,1.00E+05,,President,Democratic,Hillary Clinton,198
-Lancaster,1.00E+06,,President,Democratic,Hillary Clinton,186
-Lancaster,1.00E+07,,President,Democratic,Hillary Clinton,220
-Lancaster,1.00E+08,,President,Democratic,Hillary Clinton,189
-Lancaster,1.00E+09,,President,Democratic,Hillary Clinton,221
+Lancaster,01E02,,President,Democratic,Hillary Clinton,268
+Lancaster,01E03,,President,Democratic,Hillary Clinton,227
+Lancaster,01E04,,President,Democratic,Hillary Clinton,184
+Lancaster,01E05,,President,Democratic,Hillary Clinton,198
+Lancaster,01E06,,President,Democratic,Hillary Clinton,186
+Lancaster,01E07,,President,Democratic,Hillary Clinton,220
+Lancaster,01E08,,President,Democratic,Hillary Clinton,189
+Lancaster,01E09,,President,Democratic,Hillary Clinton,221
 Lancaster,01F01,,President,Democratic,Hillary Clinton,212
 Lancaster,01F02,,President,Democratic,Hillary Clinton,220
 Lancaster,01F03,,President,Democratic,Hillary Clinton,262
@@ -9454,17 +9433,17 @@ Lancaster,04A00,,President,Democratic,Hillary Clinton,292
 Lancaster,05B01,,President,Democratic,Hillary Clinton,388
 Lancaster,05C01,,President,Democratic,Hillary Clinton,230
 Lancaster,05C03,,President,Democratic,Hillary Clinton,292
-Lancaster,5.00E+03,,President,Democratic,Hillary Clinton,210
-Lancaster,5.00E+04,,President,Democratic,Hillary Clinton,229
-Lancaster,5.00E+05,,President,Democratic,Hillary Clinton,201
-Lancaster,5.00E+06,,President,Democratic,Hillary Clinton,256
-Lancaster,5.00E+07,,President,Democratic,Hillary Clinton,204
-Lancaster,5.00E+08,,President,Democratic,Hillary Clinton,140
-Lancaster,5.00E+09,,President,Democratic,Hillary Clinton,247
+Lancaster,05E03,,President,Democratic,Hillary Clinton,210
+Lancaster,05E04,,President,Democratic,Hillary Clinton,229
+Lancaster,05E05,,President,Democratic,Hillary Clinton,201
+Lancaster,05E06,,President,Democratic,Hillary Clinton,256
+Lancaster,05E07,,President,Democratic,Hillary Clinton,204
+Lancaster,05E08,,President,Democratic,Hillary Clinton,140
+Lancaster,05E09,,President,Democratic,Hillary Clinton,247
 Lancaster,06A01,,President,Democratic,Hillary Clinton,449
 Lancaster,06D02,,President,Democratic,Hillary Clinton,388
-Lancaster,6.00E+01,,President,Democratic,Hillary Clinton,355
-Lancaster,6.00E+02,,President,Democratic,Hillary Clinton,286
+Lancaster,06E01,,President,Democratic,Hillary Clinton,355
+Lancaster,06E02,,President,Democratic,Hillary Clinton,286
 Lancaster,06F01,,President,Democratic,Hillary Clinton,313
 Lancaster,07A00,,President,Democratic,Hillary Clinton,308
 Lancaster,07D02,,President,Democratic,Hillary Clinton,299
@@ -9474,10 +9453,10 @@ Lancaster,09A01,,President,Democratic,Hillary Clinton,286
 Lancaster,09B01,,President,Democratic,Hillary Clinton,258
 Lancaster,09C01,,President,Democratic,Hillary Clinton,371
 Lancaster,09D01,,President,Democratic,Hillary Clinton,247
-Lancaster,9.00E+01,,President,Democratic,Hillary Clinton,313
-Lancaster,9.00E+02,,President,Democratic,Hillary Clinton,374
-Lancaster,9.00E+04,,President,Democratic,Hillary Clinton,330
-Lancaster,9.00E+05,,President,Democratic,Hillary Clinton,362
+Lancaster,09E01,,President,Democratic,Hillary Clinton,313
+Lancaster,09E02,,President,Democratic,Hillary Clinton,374
+Lancaster,09E04,,President,Democratic,Hillary Clinton,330
+Lancaster,09E05,,President,Democratic,Hillary Clinton,362
 Lancaster,09F01,,President,Democratic,Hillary Clinton,283
 Lancaster,09F02,,President,Democratic,Hillary Clinton,308
 Lancaster,09F03,,President,Democratic,Hillary Clinton,224
@@ -9519,17 +9498,17 @@ Lancaster,10D02,,President,Democratic,Hillary Clinton,253
 Lancaster,10D03,,President,Democratic,Hillary Clinton,160
 Lancaster,10D04,,President,Democratic,Hillary Clinton,275
 Lancaster,10D08,,President,Democratic,Hillary Clinton,284
-Lancaster,1.00E+02,,President,Democratic,Hillary Clinton,202
-Lancaster,1.00E+05,,President,Democratic,Hillary Clinton,298
-Lancaster,1.00E+06,,President,Democratic,Hillary Clinton,295
-Lancaster,1.00E+08,,President,Democratic,Hillary Clinton,258
-Lancaster,1.00E+09,,President,Democratic,Hillary Clinton,251
-Lancaster,1.00E+11,,President,Democratic,Hillary Clinton,161
-Lancaster,1.00E+12,,President,Democratic,Hillary Clinton,118
-Lancaster,1.00E+13,,President,Democratic,Hillary Clinton,238
-Lancaster,1.00E+15,,President,Democratic,Hillary Clinton,157
-Lancaster,1.00E+16,,President,Democratic,Hillary Clinton,179
-Lancaster,1.00E+17,,President,Democratic,Hillary Clinton,410
+Lancaster,10E01,,President,Democratic,Hillary Clinton,202
+Lancaster,10E04,,President,Democratic,Hillary Clinton,298
+Lancaster,10E05,,President,Democratic,Hillary Clinton,295
+Lancaster,10E07,,President,Democratic,Hillary Clinton,258
+Lancaster,10E08,,President,Democratic,Hillary Clinton,251
+Lancaster,10E10,,President,Democratic,Hillary Clinton,161
+Lancaster,10E11,,President,Democratic,Hillary Clinton,118
+Lancaster,10E12,,President,Democratic,Hillary Clinton,238
+Lancaster,10E14,,President,Democratic,Hillary Clinton,157
+Lancaster,10E15,,President,Democratic,Hillary Clinton,179
+Lancaster,10E16,,President,Democratic,Hillary Clinton,410
 Lancaster,10F01,,President,Democratic,Hillary Clinton,221
 Lancaster,10F02,,President,Democratic,Hillary Clinton,119
 Lancaster,10F03,,President,Democratic,Hillary Clinton,166
@@ -9561,12 +9540,12 @@ Lancaster,11A01,,President,Democratic,Hillary Clinton,200
 Lancaster,11A02,,President,Democratic,Hillary Clinton,211
 Lancaster,11B01,,President,Democratic,Hillary Clinton,242
 Lancaster,11D02,,President,Democratic,Hillary Clinton,192
-Lancaster,1.10E+02,,President,Democratic,Hillary Clinton,223
-Lancaster,1.10E+04,,President,Democratic,Hillary Clinton,309
-Lancaster,1.10E+06,,President,Democratic,Hillary Clinton,167
-Lancaster,1.10E+07,,President,Democratic,Hillary Clinton,269
-Lancaster,1.10E+08,,President,Democratic,Hillary Clinton,148
-Lancaster,1.10E+11,,President,Democratic,Hillary Clinton,134
+Lancaster,11E01,,President,Democratic,Hillary Clinton,223
+Lancaster,11E03,,President,Democratic,Hillary Clinton,309
+Lancaster,11E05,,President,Democratic,Hillary Clinton,167
+Lancaster,11E06,,President,Democratic,Hillary Clinton,269
+Lancaster,11E07,,President,Democratic,Hillary Clinton,148
+Lancaster,11E10,,President,Democratic,Hillary Clinton,134
 Lancaster,12A04,,President,Democratic,Hillary Clinton,310
 Lancaster,12A05,,President,Democratic,Hillary Clinton,244
 Lancaster,12A07,,President,Democratic,Hillary Clinton,259
@@ -9629,14 +9608,14 @@ Lancaster,01D07,,President,Libertarian,Gary Johnson,21
 Lancaster,01D08,,President,Libertarian,Gary Johnson,33
 Lancaster,01D09,,President,Libertarian,Gary Johnson,27
 Lancaster,01D10,,President,Libertarian,Gary Johnson,41
-Lancaster,1.00E+02,,President,Libertarian,Gary Johnson,60
-Lancaster,1.00E+03,,President,Libertarian,Gary Johnson,35
-Lancaster,1.00E+04,,President,Libertarian,Gary Johnson,41
-Lancaster,1.00E+05,,President,Libertarian,Gary Johnson,46
-Lancaster,1.00E+06,,President,Libertarian,Gary Johnson,24
-Lancaster,1.00E+07,,President,Libertarian,Gary Johnson,37
-Lancaster,1.00E+08,,President,Libertarian,Gary Johnson,44
-Lancaster,1.00E+09,,President,Libertarian,Gary Johnson,26
+Lancaster,01E02,,President,Libertarian,Gary Johnson,60
+Lancaster,01E03,,President,Libertarian,Gary Johnson,35
+Lancaster,01E04,,President,Libertarian,Gary Johnson,41
+Lancaster,01E05,,President,Libertarian,Gary Johnson,46
+Lancaster,01E06,,President,Libertarian,Gary Johnson,24
+Lancaster,01E07,,President,Libertarian,Gary Johnson,37
+Lancaster,01E08,,President,Libertarian,Gary Johnson,44
+Lancaster,01E09,,President,Libertarian,Gary Johnson,26
 Lancaster,01F01,,President,Libertarian,Gary Johnson,37
 Lancaster,01F02,,President,Libertarian,Gary Johnson,44
 Lancaster,01F03,,President,Libertarian,Gary Johnson,51
@@ -9654,17 +9633,17 @@ Lancaster,04A00,,President,Libertarian,Gary Johnson,32
 Lancaster,05B01,,President,Libertarian,Gary Johnson,33
 Lancaster,05C01,,President,Libertarian,Gary Johnson,24
 Lancaster,05C03,,President,Libertarian,Gary Johnson,17
-Lancaster,5.00E+03,,President,Libertarian,Gary Johnson,39
-Lancaster,5.00E+04,,President,Libertarian,Gary Johnson,29
-Lancaster,5.00E+05,,President,Libertarian,Gary Johnson,21
-Lancaster,5.00E+06,,President,Libertarian,Gary Johnson,33
-Lancaster,5.00E+07,,President,Libertarian,Gary Johnson,24
-Lancaster,5.00E+08,,President,Libertarian,Gary Johnson,9
-Lancaster,5.00E+09,,President,Libertarian,Gary Johnson,17
+Lancaster,05E03,,President,Libertarian,Gary Johnson,39
+Lancaster,05E04,,President,Libertarian,Gary Johnson,29
+Lancaster,05E05,,President,Libertarian,Gary Johnson,21
+Lancaster,05E06,,President,Libertarian,Gary Johnson,33
+Lancaster,05E07,,President,Libertarian,Gary Johnson,24
+Lancaster,05E08,,President,Libertarian,Gary Johnson,9
+Lancaster,05E09,,President,Libertarian,Gary Johnson,17
 Lancaster,06A01,,President,Libertarian,Gary Johnson,36
 Lancaster,06D02,,President,Libertarian,Gary Johnson,59
-Lancaster,6.00E+01,,President,Libertarian,Gary Johnson,24
-Lancaster,6.00E+02,,President,Libertarian,Gary Johnson,44
+Lancaster,06E01,,President,Libertarian,Gary Johnson,24
+Lancaster,06E02,,President,Libertarian,Gary Johnson,44
 Lancaster,06F01,,President,Libertarian,Gary Johnson,47
 Lancaster,07A00,,President,Libertarian,Gary Johnson,25
 Lancaster,07D02,,President,Libertarian,Gary Johnson,26
@@ -9674,10 +9653,10 @@ Lancaster,09A01,,President,Libertarian,Gary Johnson,28
 Lancaster,09B01,,President,Libertarian,Gary Johnson,30
 Lancaster,09C01,,President,Libertarian,Gary Johnson,28
 Lancaster,09D01,,President,Libertarian,Gary Johnson,32
-Lancaster,9.00E+01,,President,Libertarian,Gary Johnson,31
-Lancaster,9.00E+02,,President,Libertarian,Gary Johnson,21
-Lancaster,9.00E+04,,President,Libertarian,Gary Johnson,28
-Lancaster,9.00E+05,,President,Libertarian,Gary Johnson,29
+Lancaster,09E01,,President,Libertarian,Gary Johnson,31
+Lancaster,09E02,,President,Libertarian,Gary Johnson,21
+Lancaster,09E04,,President,Libertarian,Gary Johnson,28
+Lancaster,09E05,,President,Libertarian,Gary Johnson,29
 Lancaster,09F01,,President,Libertarian,Gary Johnson,24
 Lancaster,09F02,,President,Libertarian,Gary Johnson,34
 Lancaster,09F03,,President,Libertarian,Gary Johnson,30
@@ -9719,17 +9698,17 @@ Lancaster,10D02,,President,Libertarian,Gary Johnson,31
 Lancaster,10D03,,President,Libertarian,Gary Johnson,13
 Lancaster,10D04,,President,Libertarian,Gary Johnson,42
 Lancaster,10D08,,President,Libertarian,Gary Johnson,55
-Lancaster,1.00E+02,,President,Libertarian,Gary Johnson,31
-Lancaster,1.00E+05,,President,Libertarian,Gary Johnson,36
-Lancaster,1.00E+06,,President,Libertarian,Gary Johnson,40
-Lancaster,1.00E+08,,President,Libertarian,Gary Johnson,33
-Lancaster,1.00E+09,,President,Libertarian,Gary Johnson,33
-Lancaster,1.00E+11,,President,Libertarian,Gary Johnson,16
-Lancaster,1.00E+12,,President,Libertarian,Gary Johnson,32
-Lancaster,1.00E+13,,President,Libertarian,Gary Johnson,38
-Lancaster,1.00E+15,,President,Libertarian,Gary Johnson,18
-Lancaster,1.00E+16,,President,Libertarian,Gary Johnson,30
-Lancaster,1.00E+17,,President,Libertarian,Gary Johnson,49
+Lancaster,10E01,,President,Libertarian,Gary Johnson,31
+Lancaster,10E04,,President,Libertarian,Gary Johnson,36
+Lancaster,10E05,,President,Libertarian,Gary Johnson,40
+Lancaster,10E07,,President,Libertarian,Gary Johnson,33
+Lancaster,10E08,,President,Libertarian,Gary Johnson,33
+Lancaster,10E10,,President,Libertarian,Gary Johnson,16
+Lancaster,10E11,,President,Libertarian,Gary Johnson,32
+Lancaster,10E12,,President,Libertarian,Gary Johnson,38
+Lancaster,10E14,,President,Libertarian,Gary Johnson,18
+Lancaster,10E15,,President,Libertarian,Gary Johnson,30
+Lancaster,10E16,,President,Libertarian,Gary Johnson,49
 Lancaster,10F01,,President,Libertarian,Gary Johnson,14
 Lancaster,10F02,,President,Libertarian,Gary Johnson,15
 Lancaster,10F03,,President,Libertarian,Gary Johnson,18
@@ -9761,12 +9740,12 @@ Lancaster,11A01,,President,Libertarian,Gary Johnson,36
 Lancaster,11A02,,President,Libertarian,Gary Johnson,35
 Lancaster,11B01,,President,Libertarian,Gary Johnson,29
 Lancaster,11D02,,President,Libertarian,Gary Johnson,35
-Lancaster,1.10E+02,,President,Libertarian,Gary Johnson,34
-Lancaster,1.10E+04,,President,Libertarian,Gary Johnson,47
-Lancaster,1.10E+06,,President,Libertarian,Gary Johnson,22
-Lancaster,1.10E+07,,President,Libertarian,Gary Johnson,29
-Lancaster,1.10E+08,,President,Libertarian,Gary Johnson,24
-Lancaster,1.10E+11,,President,Libertarian,Gary Johnson,17
+Lancaster,11E01,,President,Libertarian,Gary Johnson,34
+Lancaster,11E03,,President,Libertarian,Gary Johnson,47
+Lancaster,11E05,,President,Libertarian,Gary Johnson,22
+Lancaster,11E06,,President,Libertarian,Gary Johnson,29
+Lancaster,11E07,,President,Libertarian,Gary Johnson,24
+Lancaster,11E10,,President,Libertarian,Gary Johnson,17
 Lancaster,12A04,,President,Libertarian,Gary Johnson,62
 Lancaster,12A05,,President,Libertarian,Gary Johnson,41
 Lancaster,12A07,,President,Libertarian,Gary Johnson,39
@@ -9829,14 +9808,14 @@ Lancaster,01D07,,President,,Jill Stein,4
 Lancaster,01D08,,President,,Jill Stein,10
 Lancaster,01D09,,President,,Jill Stein,5
 Lancaster,01D10,,President,,Jill Stein,9
-Lancaster,1.00E+02,,President,,Jill Stein,15
-Lancaster,1.00E+03,,President,,Jill Stein,2
-Lancaster,1.00E+04,,President,,Jill Stein,4
-Lancaster,1.00E+05,,President,,Jill Stein,8
-Lancaster,1.00E+06,,President,,Jill Stein,8
-Lancaster,1.00E+07,,President,,Jill Stein,6
-Lancaster,1.00E+08,,President,,Jill Stein,6
-Lancaster,1.00E+09,,President,,Jill Stein,8
+Lancaster,01E02,,President,,Jill Stein,15
+Lancaster,01E03,,President,,Jill Stein,2
+Lancaster,01E04,,President,,Jill Stein,4
+Lancaster,01E05,,President,,Jill Stein,8
+Lancaster,01E06,,President,,Jill Stein,8
+Lancaster,01E07,,President,,Jill Stein,6
+Lancaster,01E08,,President,,Jill Stein,6
+Lancaster,01E09,,President,,Jill Stein,8
 Lancaster,01F01,,President,,Jill Stein,12
 Lancaster,01F02,,President,,Jill Stein,11
 Lancaster,01F03,,President,,Jill Stein,10
@@ -9854,17 +9833,17 @@ Lancaster,04A00,,President,,Jill Stein,20
 Lancaster,05B01,,President,,Jill Stein,34
 Lancaster,05C01,,President,,Jill Stein,7
 Lancaster,05C03,,President,,Jill Stein,14
-Lancaster,5.00E+03,,President,,Jill Stein,9
-Lancaster,5.00E+04,,President,,Jill Stein,5
-Lancaster,5.00E+05,,President,,Jill Stein,5
-Lancaster,5.00E+06,,President,,Jill Stein,5
-Lancaster,5.00E+07,,President,,Jill Stein,2
-Lancaster,5.00E+08,,President,,Jill Stein,5
-Lancaster,5.00E+09,,President,,Jill Stein,1
+Lancaster,05E03,,President,,Jill Stein,9
+Lancaster,05E04,,President,,Jill Stein,5
+Lancaster,05E05,,President,,Jill Stein,5
+Lancaster,05E06,,President,,Jill Stein,5
+Lancaster,05E07,,President,,Jill Stein,2
+Lancaster,05E08,,President,,Jill Stein,5
+Lancaster,05E09,,President,,Jill Stein,1
 Lancaster,06A01,,President,,Jill Stein,20
 Lancaster,06D02,,President,,Jill Stein,37
-Lancaster,6.00E+01,,President,,Jill Stein,13
-Lancaster,6.00E+02,,President,,Jill Stein,10
+Lancaster,06E01,,President,,Jill Stein,13
+Lancaster,06E02,,President,,Jill Stein,10
 Lancaster,06F01,,President,,Jill Stein,16
 Lancaster,07A00,,President,,Jill Stein,21
 Lancaster,07D02,,President,,Jill Stein,12
@@ -9874,10 +9853,10 @@ Lancaster,09A01,,President,,Jill Stein,18
 Lancaster,09B01,,President,,Jill Stein,16
 Lancaster,09C01,,President,,Jill Stein,22
 Lancaster,09D01,,President,,Jill Stein,11
-Lancaster,9.00E+01,,President,,Jill Stein,8
-Lancaster,9.00E+02,,President,,Jill Stein,12
-Lancaster,9.00E+04,,President,,Jill Stein,4
-Lancaster,9.00E+05,,President,,Jill Stein,8
+Lancaster,09E01,,President,,Jill Stein,8
+Lancaster,09E02,,President,,Jill Stein,12
+Lancaster,09E04,,President,,Jill Stein,4
+Lancaster,09E05,,President,,Jill Stein,8
 Lancaster,09F01,,President,,Jill Stein,14
 Lancaster,09F02,,President,,Jill Stein,6
 Lancaster,09F03,,President,,Jill Stein,13
@@ -9919,17 +9898,17 @@ Lancaster,10D02,,President,,Jill Stein,9
 Lancaster,10D03,,President,,Jill Stein,7
 Lancaster,10D04,,President,,Jill Stein,13
 Lancaster,10D08,,President,,Jill Stein,10
-Lancaster,1.00E+02,,President,,Jill Stein,7
-Lancaster,1.00E+05,,President,,Jill Stein,12
-Lancaster,1.00E+06,,President,,Jill Stein,12
-Lancaster,1.00E+08,,President,,Jill Stein,10
-Lancaster,1.00E+09,,President,,Jill Stein,6
-Lancaster,1.00E+11,,President,,Jill Stein,7
-Lancaster,1.00E+12,,President,,Jill Stein,4
-Lancaster,1.00E+13,,President,,Jill Stein,22
-Lancaster,1.00E+15,,President,,Jill Stein,4
-Lancaster,1.00E+16,,President,,Jill Stein,7
-Lancaster,1.00E+17,,President,,Jill Stein,5
+Lancaster,10E01,,President,,Jill Stein,7
+Lancaster,10E04,,President,,Jill Stein,12
+Lancaster,10E05,,President,,Jill Stein,12
+Lancaster,10E07,,President,,Jill Stein,10
+Lancaster,10E08,,President,,Jill Stein,6
+Lancaster,10E10,,President,,Jill Stein,7
+Lancaster,10E11,,President,,Jill Stein,4
+Lancaster,10E12,,President,,Jill Stein,22
+Lancaster,10E14,,President,,Jill Stein,4
+Lancaster,10E15,,President,,Jill Stein,7
+Lancaster,10E16,,President,,Jill Stein,5
 Lancaster,10F01,,President,,Jill Stein,11
 Lancaster,10F02,,President,,Jill Stein,7
 Lancaster,10F03,,President,,Jill Stein,6
@@ -9961,12 +9940,12 @@ Lancaster,11A01,,President,,Jill Stein,12
 Lancaster,11A02,,President,,Jill Stein,16
 Lancaster,11B01,,President,,Jill Stein,14
 Lancaster,11D02,,President,,Jill Stein,18
-Lancaster,1.10E+02,,President,,Jill Stein,17
-Lancaster,1.10E+04,,President,,Jill Stein,8
-Lancaster,1.10E+06,,President,,Jill Stein,13
-Lancaster,1.10E+07,,President,,Jill Stein,10
-Lancaster,1.10E+08,,President,,Jill Stein,10
-Lancaster,1.10E+11,,President,,Jill Stein,6
+Lancaster,11E01,,President,,Jill Stein,17
+Lancaster,11E03,,President,,Jill Stein,8
+Lancaster,11E05,,President,,Jill Stein,13
+Lancaster,11E06,,President,,Jill Stein,10
+Lancaster,11E07,,President,,Jill Stein,10
+Lancaster,11E10,,President,,Jill Stein,6
 Lancaster,12A04,,President,,Jill Stein,23
 Lancaster,12A05,,President,,Jill Stein,12
 Lancaster,12A07,,President,,Jill Stein,7
@@ -10029,14 +10008,14 @@ Lancaster,01D07,,President,,Write-ins,15
 Lancaster,01D08,,President,,Write-ins,13
 Lancaster,01D09,,President,,Write-ins,13
 Lancaster,01D10,,President,,Write-ins,14
-Lancaster,1.00E+02,,President,,Write-ins,16
-Lancaster,1.00E+03,,President,,Write-ins,8
-Lancaster,1.00E+04,,President,,Write-ins,14
-Lancaster,1.00E+05,,President,,Write-ins,20
-Lancaster,1.00E+06,,President,,Write-ins,10
-Lancaster,1.00E+07,,President,,Write-ins,12
-Lancaster,1.00E+08,,President,,Write-ins,28
-Lancaster,1.00E+09,,President,,Write-ins,23
+Lancaster,01E02,,President,,Write-ins,16
+Lancaster,01E03,,President,,Write-ins,8
+Lancaster,01E04,,President,,Write-ins,14
+Lancaster,01E05,,President,,Write-ins,20
+Lancaster,01E06,,President,,Write-ins,10
+Lancaster,01E07,,President,,Write-ins,12
+Lancaster,01E08,,President,,Write-ins,28
+Lancaster,01E09,,President,,Write-ins,23
 Lancaster,01F01,,President,,Write-ins,11
 Lancaster,01F02,,President,,Write-ins,20
 Lancaster,01F03,,President,,Write-ins,12
@@ -10054,17 +10033,17 @@ Lancaster,04A00,,President,,Write-ins,16
 Lancaster,05B01,,President,,Write-ins,23
 Lancaster,05C01,,President,,Write-ins,8
 Lancaster,05C03,,President,,Write-ins,12
-Lancaster,5.00E+03,,President,,Write-ins,10
-Lancaster,5.00E+04,,President,,Write-ins,23
-Lancaster,5.00E+05,,President,,Write-ins,18
-Lancaster,5.00E+06,,President,,Write-ins,26
-Lancaster,5.00E+07,,President,,Write-ins,12
-Lancaster,5.00E+08,,President,,Write-ins,8
-Lancaster,5.00E+09,,President,,Write-ins,14
+Lancaster,05E03,,President,,Write-ins,10
+Lancaster,05E04,,President,,Write-ins,23
+Lancaster,05E05,,President,,Write-ins,18
+Lancaster,05E06,,President,,Write-ins,26
+Lancaster,05E07,,President,,Write-ins,12
+Lancaster,05E08,,President,,Write-ins,8
+Lancaster,05E09,,President,,Write-ins,14
 Lancaster,06A01,,President,,Write-ins,16
 Lancaster,06D02,,President,,Write-ins,24
-Lancaster,6.00E+01,,President,,Write-ins,15
-Lancaster,6.00E+02,,President,,Write-ins,18
+Lancaster,06E01,,President,,Write-ins,15
+Lancaster,06E02,,President,,Write-ins,18
 Lancaster,06F01,,President,,Write-ins,16
 Lancaster,07A00,,President,,Write-ins,18
 Lancaster,07D02,,President,,Write-ins,13
@@ -10074,10 +10053,10 @@ Lancaster,09A01,,President,,Write-ins,11
 Lancaster,09B01,,President,,Write-ins,8
 Lancaster,09C01,,President,,Write-ins,17
 Lancaster,09D01,,President,,Write-ins,15
-Lancaster,9.00E+01,,President,,Write-ins,13
-Lancaster,9.00E+02,,President,,Write-ins,22
-Lancaster,9.00E+04,,President,,Write-ins,19
-Lancaster,9.00E+05,,President,,Write-ins,12
+Lancaster,09E01,,President,,Write-ins,13
+Lancaster,09E02,,President,,Write-ins,22
+Lancaster,09E04,,President,,Write-ins,19
+Lancaster,09E05,,President,,Write-ins,12
 Lancaster,09F01,,President,,Write-ins,12
 Lancaster,09F02,,President,,Write-ins,12
 Lancaster,09F03,,President,,Write-ins,12
@@ -10119,17 +10098,17 @@ Lancaster,10D02,,President,,Write-ins,25
 Lancaster,10D03,,President,,Write-ins,13
 Lancaster,10D04,,President,,Write-ins,12
 Lancaster,10D08,,President,,Write-ins,10
-Lancaster,1.00E+02,,President,,Write-ins,12
-Lancaster,1.00E+05,,President,,Write-ins,22
-Lancaster,1.00E+06,,President,,Write-ins,20
-Lancaster,1.00E+08,,President,,Write-ins,21
-Lancaster,1.00E+09,,President,,Write-ins,15
-Lancaster,1.00E+11,,President,,Write-ins,7
-Lancaster,1.00E+12,,President,,Write-ins,12
-Lancaster,1.00E+13,,President,,Write-ins,16
-Lancaster,1.00E+15,,President,,Write-ins,12
-Lancaster,1.00E+16,,President,,Write-ins,10
-Lancaster,1.00E+17,,President,,Write-ins,33
+Lancaster,10E01,,President,,Write-ins,12
+Lancaster,10E04,,President,,Write-ins,22
+Lancaster,10E05,,President,,Write-ins,20
+Lancaster,10E07,,President,,Write-ins,21
+Lancaster,10E08,,President,,Write-ins,15
+Lancaster,10E10,,President,,Write-ins,7
+Lancaster,10E11,,President,,Write-ins,12
+Lancaster,10E12,,President,,Write-ins,16
+Lancaster,10E14,,President,,Write-ins,12
+Lancaster,10E15,,President,,Write-ins,10
+Lancaster,10E16,,President,,Write-ins,33
 Lancaster,10F01,,President,,Write-ins,5
 Lancaster,10F02,,President,,Write-ins,9
 Lancaster,10F03,,President,,Write-ins,15
@@ -10161,12 +10140,12 @@ Lancaster,11A01,,President,,Write-ins,13
 Lancaster,11A02,,President,,Write-ins,10
 Lancaster,11B01,,President,,Write-ins,13
 Lancaster,11D02,,President,,Write-ins,9
-Lancaster,1.10E+02,,President,,Write-ins,15
-Lancaster,1.10E+04,,President,,Write-ins,15
-Lancaster,1.10E+06,,President,,Write-ins,5
-Lancaster,1.10E+07,,President,,Write-ins,11
-Lancaster,1.10E+08,,President,,Write-ins,13
-Lancaster,1.10E+11,,President,,Write-ins,8
+Lancaster,11E01,,President,,Write-ins,15
+Lancaster,11E03,,President,,Write-ins,15
+Lancaster,11E05,,President,,Write-ins,5
+Lancaster,11E06,,President,,Write-ins,11
+Lancaster,11E07,,President,,Write-ins,13
+Lancaster,11E10,,President,,Write-ins,8
 Lancaster,12A04,,President,,Write-ins,19
 Lancaster,12A05,,President,,Write-ins,17
 Lancaster,12A07,,President,,Write-ins,14
@@ -10229,14 +10208,14 @@ Lancaster,01D07,1,U.S. House,Republican,Jeff Fortenberry,317
 Lancaster,01D08,1,U.S. House,Republican,Jeff Fortenberry,399
 Lancaster,01D09,1,U.S. House,Republican,Jeff Fortenberry,337
 Lancaster,01D10,1,U.S. House,Republican,Jeff Fortenberry,431
-Lancaster,1.00E+02,1,U.S. House,Republican,Jeff Fortenberry,349
-Lancaster,1.00E+03,1,U.S. House,Republican,Jeff Fortenberry,347
-Lancaster,1.00E+04,1,U.S. House,Republican,Jeff Fortenberry,430
-Lancaster,1.00E+05,1,U.S. House,Republican,Jeff Fortenberry,298
-Lancaster,1.00E+06,1,U.S. House,Republican,Jeff Fortenberry,401
-Lancaster,1.00E+07,1,U.S. House,Republican,Jeff Fortenberry,331
-Lancaster,1.00E+08,1,U.S. House,Republican,Jeff Fortenberry,407
-Lancaster,1.00E+09,1,U.S. House,Republican,Jeff Fortenberry,393
+Lancaster,01E02,1,U.S. House,Republican,Jeff Fortenberry,349
+Lancaster,01E03,1,U.S. House,Republican,Jeff Fortenberry,347
+Lancaster,01E04,1,U.S. House,Republican,Jeff Fortenberry,430
+Lancaster,01E05,1,U.S. House,Republican,Jeff Fortenberry,298
+Lancaster,01E06,1,U.S. House,Republican,Jeff Fortenberry,401
+Lancaster,01E07,1,U.S. House,Republican,Jeff Fortenberry,331
+Lancaster,01E08,1,U.S. House,Republican,Jeff Fortenberry,407
+Lancaster,01E09,1,U.S. House,Republican,Jeff Fortenberry,393
 Lancaster,01F01,1,U.S. House,Republican,Jeff Fortenberry,299
 Lancaster,01F02,1,U.S. House,Republican,Jeff Fortenberry,341
 Lancaster,01F03,1,U.S. House,Republican,Jeff Fortenberry,527
@@ -10254,17 +10233,17 @@ Lancaster,04A00,1,U.S. House,Republican,Jeff Fortenberry,162
 Lancaster,05B01,1,U.S. House,Republican,Jeff Fortenberry,177
 Lancaster,05C01,1,U.S. House,Republican,Jeff Fortenberry,150
 Lancaster,05C03,1,U.S. House,Republican,Jeff Fortenberry,174
-Lancaster,5.00E+03,1,U.S. House,Republican,Jeff Fortenberry,295
-Lancaster,5.00E+04,1,U.S. House,Republican,Jeff Fortenberry,349
-Lancaster,5.00E+05,1,U.S. House,Republican,Jeff Fortenberry,310
-Lancaster,5.00E+06,1,U.S. House,Republican,Jeff Fortenberry,386
-Lancaster,5.00E+07,1,U.S. House,Republican,Jeff Fortenberry,390
-Lancaster,5.00E+08,1,U.S. House,Republican,Jeff Fortenberry,224
-Lancaster,5.00E+09,1,U.S. House,Republican,Jeff Fortenberry,539
+Lancaster,05E03,1,U.S. House,Republican,Jeff Fortenberry,295
+Lancaster,05E04,1,U.S. House,Republican,Jeff Fortenberry,349
+Lancaster,05E05,1,U.S. House,Republican,Jeff Fortenberry,310
+Lancaster,05E06,1,U.S. House,Republican,Jeff Fortenberry,386
+Lancaster,05E07,1,U.S. House,Republican,Jeff Fortenberry,390
+Lancaster,05E08,1,U.S. House,Republican,Jeff Fortenberry,224
+Lancaster,05E09,1,U.S. House,Republican,Jeff Fortenberry,539
 Lancaster,06A01,1,U.S. House,Republican,Jeff Fortenberry,192
 Lancaster,06D02,1,U.S. House,Republican,Jeff Fortenberry,246
-Lancaster,6.00E+01,1,U.S. House,Republican,Jeff Fortenberry,230
-Lancaster,6.00E+02,1,U.S. House,Republican,Jeff Fortenberry,264
+Lancaster,06E01,1,U.S. House,Republican,Jeff Fortenberry,230
+Lancaster,06E02,1,U.S. House,Republican,Jeff Fortenberry,264
 Lancaster,06F01,1,U.S. House,Republican,Jeff Fortenberry,316
 Lancaster,07A00,1,U.S. House,Republican,Jeff Fortenberry,241
 Lancaster,07D02,1,U.S. House,Republican,Jeff Fortenberry,213
@@ -10274,10 +10253,10 @@ Lancaster,09A01,1,U.S. House,Republican,Jeff Fortenberry,168
 Lancaster,09B01,1,U.S. House,Republican,Jeff Fortenberry,169
 Lancaster,09C01,1,U.S. House,Republican,Jeff Fortenberry,198
 Lancaster,09D01,1,U.S. House,Republican,Jeff Fortenberry,158
-Lancaster,9.00E+01,1,U.S. House,Republican,Jeff Fortenberry,269
-Lancaster,9.00E+02,1,U.S. House,Republican,Jeff Fortenberry,262
-Lancaster,9.00E+04,1,U.S. House,Republican,Jeff Fortenberry,246
-Lancaster,9.00E+05,1,U.S. House,Republican,Jeff Fortenberry,268
+Lancaster,09E01,1,U.S. House,Republican,Jeff Fortenberry,269
+Lancaster,09E02,1,U.S. House,Republican,Jeff Fortenberry,262
+Lancaster,09E04,1,U.S. House,Republican,Jeff Fortenberry,246
+Lancaster,09E05,1,U.S. House,Republican,Jeff Fortenberry,268
 Lancaster,09F01,1,U.S. House,Republican,Jeff Fortenberry,328
 Lancaster,09F02,1,U.S. House,Republican,Jeff Fortenberry,348
 Lancaster,09F03,1,U.S. House,Republican,Jeff Fortenberry,346
@@ -10319,17 +10298,17 @@ Lancaster,10D02,1,U.S. House,Republican,Jeff Fortenberry,266
 Lancaster,10D03,1,U.S. House,Republican,Jeff Fortenberry,154
 Lancaster,10D04,1,U.S. House,Republican,Jeff Fortenberry,285
 Lancaster,10D08,1,U.S. House,Republican,Jeff Fortenberry,395
-Lancaster,1.00E+02,1,U.S. House,Republican,Jeff Fortenberry,322
-Lancaster,1.00E+05,1,U.S. House,Republican,Jeff Fortenberry,367
-Lancaster,1.00E+06,1,U.S. House,Republican,Jeff Fortenberry,322
-Lancaster,1.00E+08,1,U.S. House,Republican,Jeff Fortenberry,347
-Lancaster,1.00E+09,1,U.S. House,Republican,Jeff Fortenberry,338
-Lancaster,1.00E+11,1,U.S. House,Republican,Jeff Fortenberry,214
-Lancaster,1.00E+12,1,U.S. House,Republican,Jeff Fortenberry,195
-Lancaster,1.00E+13,1,U.S. House,Republican,Jeff Fortenberry,330
-Lancaster,1.00E+15,1,U.S. House,Republican,Jeff Fortenberry,280
-Lancaster,1.00E+16,1,U.S. House,Republican,Jeff Fortenberry,387
-Lancaster,1.00E+17,1,U.S. House,Republican,Jeff Fortenberry,770
+Lancaster,10E01,1,U.S. House,Republican,Jeff Fortenberry,322
+Lancaster,10E04,1,U.S. House,Republican,Jeff Fortenberry,367
+Lancaster,10E05,1,U.S. House,Republican,Jeff Fortenberry,322
+Lancaster,10E07,1,U.S. House,Republican,Jeff Fortenberry,347
+Lancaster,10E08,1,U.S. House,Republican,Jeff Fortenberry,338
+Lancaster,10E10,1,U.S. House,Republican,Jeff Fortenberry,214
+Lancaster,10E11,1,U.S. House,Republican,Jeff Fortenberry,195
+Lancaster,10E12,1,U.S. House,Republican,Jeff Fortenberry,330
+Lancaster,10E14,1,U.S. House,Republican,Jeff Fortenberry,280
+Lancaster,10E15,1,U.S. House,Republican,Jeff Fortenberry,387
+Lancaster,10E16,1,U.S. House,Republican,Jeff Fortenberry,770
 Lancaster,10F01,1,U.S. House,Republican,Jeff Fortenberry,201
 Lancaster,10F02,1,U.S. House,Republican,Jeff Fortenberry,184
 Lancaster,10F03,1,U.S. House,Republican,Jeff Fortenberry,235
@@ -10361,12 +10340,12 @@ Lancaster,11A01,1,U.S. House,Republican,Jeff Fortenberry,188
 Lancaster,11A02,1,U.S. House,Republican,Jeff Fortenberry,223
 Lancaster,11B01,1,U.S. House,Republican,Jeff Fortenberry,286
 Lancaster,11D02,1,U.S. House,Republican,Jeff Fortenberry,219
-Lancaster,1.10E+02,1,U.S. House,Republican,Jeff Fortenberry,271
-Lancaster,1.10E+04,1,U.S. House,Republican,Jeff Fortenberry,305
-Lancaster,1.10E+06,1,U.S. House,Republican,Jeff Fortenberry,206
-Lancaster,1.10E+07,1,U.S. House,Republican,Jeff Fortenberry,272
-Lancaster,1.10E+08,1,U.S. House,Republican,Jeff Fortenberry,226
-Lancaster,1.10E+11,1,U.S. House,Republican,Jeff Fortenberry,207
+Lancaster,11E01,1,U.S. House,Republican,Jeff Fortenberry,271
+Lancaster,11E03,1,U.S. House,Republican,Jeff Fortenberry,305
+Lancaster,11E05,1,U.S. House,Republican,Jeff Fortenberry,206
+Lancaster,11E06,1,U.S. House,Republican,Jeff Fortenberry,272
+Lancaster,11E07,1,U.S. House,Republican,Jeff Fortenberry,226
+Lancaster,11E10,1,U.S. House,Republican,Jeff Fortenberry,207
 Lancaster,12A04,1,U.S. House,Republican,Jeff Fortenberry,412
 Lancaster,12A05,1,U.S. House,Republican,Jeff Fortenberry,340
 Lancaster,12A07,1,U.S. House,Republican,Jeff Fortenberry,453
@@ -10428,14 +10407,14 @@ Lancaster,01D07,1,U.S. House,Democratic,Daniel M. Wik,114
 Lancaster,01D08,1,U.S. House,Democratic,Daniel M. Wik,202
 Lancaster,01D09,1,U.S. House,Democratic,Daniel M. Wik,137
 Lancaster,01D10,1,U.S. House,Democratic,Daniel M. Wik,183
-Lancaster,1.00E+02,1,U.S. House,Democratic,Daniel M. Wik,254
-Lancaster,1.00E+03,1,U.S. House,Democratic,Daniel M. Wik,194
-Lancaster,1.00E+04,1,U.S. House,Democratic,Daniel M. Wik,136
-Lancaster,1.00E+05,1,U.S. House,Democratic,Daniel M. Wik,169
-Lancaster,1.00E+06,1,U.S. House,Democratic,Daniel M. Wik,143
-Lancaster,1.00E+07,1,U.S. House,Democratic,Daniel M. Wik,204
-Lancaster,1.00E+08,1,U.S. House,Democratic,Daniel M. Wik,163
-Lancaster,1.00E+09,1,U.S. House,Democratic,Daniel M. Wik,166
+Lancaster,01E02,1,U.S. House,Democratic,Daniel M. Wik,254
+Lancaster,01E03,1,U.S. House,Democratic,Daniel M. Wik,194
+Lancaster,01E04,1,U.S. House,Democratic,Daniel M. Wik,136
+Lancaster,01E05,1,U.S. House,Democratic,Daniel M. Wik,169
+Lancaster,01E06,1,U.S. House,Democratic,Daniel M. Wik,143
+Lancaster,01E07,1,U.S. House,Democratic,Daniel M. Wik,204
+Lancaster,01E08,1,U.S. House,Democratic,Daniel M. Wik,163
+Lancaster,01E09,1,U.S. House,Democratic,Daniel M. Wik,166
 Lancaster,01F01,1,U.S. House,Democratic,Daniel M. Wik,214
 Lancaster,01F02,1,U.S. House,Democratic,Daniel M. Wik,202
 Lancaster,01F03,1,U.S. House,Democratic,Daniel M. Wik,225
@@ -10453,17 +10432,17 @@ Lancaster,04A00,1,U.S. House,Democratic,Daniel M. Wik,278
 Lancaster,05B01,1,U.S. House,Democratic,Daniel M. Wik,380
 Lancaster,05C01,1,U.S. House,Democratic,Daniel M. Wik,211
 Lancaster,05C03,1,U.S. House,Democratic,Daniel M. Wik,275
-Lancaster,5.00E+03,1,U.S. House,Democratic,Daniel M. Wik,187
-Lancaster,5.00E+04,1,U.S. House,Democratic,Daniel M. Wik,175
-Lancaster,5.00E+05,1,U.S. House,Democratic,Daniel M. Wik,146
-Lancaster,5.00E+06,1,U.S. House,Democratic,Daniel M. Wik,181
-Lancaster,5.00E+07,1,U.S. House,Democratic,Daniel M. Wik,117
-Lancaster,5.00E+08,1,U.S. House,Democratic,Daniel M. Wik,87
-Lancaster,5.00E+09,1,U.S. House,Democratic,Daniel M. Wik,155
+Lancaster,05E03,1,U.S. House,Democratic,Daniel M. Wik,187
+Lancaster,05E04,1,U.S. House,Democratic,Daniel M. Wik,175
+Lancaster,05E05,1,U.S. House,Democratic,Daniel M. Wik,146
+Lancaster,05E06,1,U.S. House,Democratic,Daniel M. Wik,181
+Lancaster,05E07,1,U.S. House,Democratic,Daniel M. Wik,117
+Lancaster,05E08,1,U.S. House,Democratic,Daniel M. Wik,87
+Lancaster,05E09,1,U.S. House,Democratic,Daniel M. Wik,155
 Lancaster,06A01,1,U.S. House,Democratic,Daniel M. Wik,423
 Lancaster,06D02,1,U.S. House,Democratic,Daniel M. Wik,387
-Lancaster,6.00E+01,1,U.S. House,Democratic,Daniel M. Wik,300
-Lancaster,6.00E+02,1,U.S. House,Democratic,Daniel M. Wik,257
+Lancaster,06E01,1,U.S. House,Democratic,Daniel M. Wik,300
+Lancaster,06E02,1,U.S. House,Democratic,Daniel M. Wik,257
 Lancaster,06F01,1,U.S. House,Democratic,Daniel M. Wik,292
 Lancaster,07A00,1,U.S. House,Democratic,Daniel M. Wik,300
 Lancaster,07D02,1,U.S. House,Democratic,Daniel M. Wik,269
@@ -10473,10 +10452,10 @@ Lancaster,09A01,1,U.S. House,Democratic,Daniel M. Wik,267
 Lancaster,09B01,1,U.S. House,Democratic,Daniel M. Wik,259
 Lancaster,09C01,1,U.S. House,Democratic,Daniel M. Wik,356
 Lancaster,09D01,1,U.S. House,Democratic,Daniel M. Wik,233
-Lancaster,9.00E+01,1,U.S. House,Democratic,Daniel M. Wik,267
-Lancaster,9.00E+02,1,U.S. House,Democratic,Daniel M. Wik,303
-Lancaster,9.00E+04,1,U.S. House,Democratic,Daniel M. Wik,264
-Lancaster,9.00E+05,1,U.S. House,Democratic,Daniel M. Wik,266
+Lancaster,09E01,1,U.S. House,Democratic,Daniel M. Wik,267
+Lancaster,09E02,1,U.S. House,Democratic,Daniel M. Wik,303
+Lancaster,09E04,1,U.S. House,Democratic,Daniel M. Wik,264
+Lancaster,09E05,1,U.S. House,Democratic,Daniel M. Wik,266
 Lancaster,09F01,1,U.S. House,Democratic,Daniel M. Wik,218
 Lancaster,09F02,1,U.S. House,Democratic,Daniel M. Wik,248
 Lancaster,09F03,1,U.S. House,Democratic,Daniel M. Wik,178
@@ -10518,17 +10497,17 @@ Lancaster,10D02,1,U.S. House,Democratic,Daniel M. Wik,206
 Lancaster,10D03,1,U.S. House,Democratic,Daniel M. Wik,143
 Lancaster,10D04,1,U.S. House,Democratic,Daniel M. Wik,245
 Lancaster,10D08,1,U.S. House,Democratic,Daniel M. Wik,225
-Lancaster,1.00E+02,1,U.S. House,Democratic,Daniel M. Wik,152
-Lancaster,1.00E+05,1,U.S. House,Democratic,Daniel M. Wik,247
-Lancaster,1.00E+06,1,U.S. House,Democratic,Daniel M. Wik,247
-Lancaster,1.00E+08,1,U.S. House,Democratic,Daniel M. Wik,220
-Lancaster,1.00E+09,1,U.S. House,Democratic,Daniel M. Wik,210
-Lancaster,1.00E+11,1,U.S. House,Democratic,Daniel M. Wik,128
-Lancaster,1.00E+12,1,U.S. House,Democratic,Daniel M. Wik,96
-Lancaster,1.00E+13,1,U.S. House,Democratic,Daniel M. Wik,209
-Lancaster,1.00E+15,1,U.S. House,Democratic,Daniel M. Wik,110
-Lancaster,1.00E+16,1,U.S. House,Democratic,Daniel M. Wik,132
-Lancaster,1.00E+17,1,U.S. House,Democratic,Daniel M. Wik,271
+Lancaster,10E01,1,U.S. House,Democratic,Daniel M. Wik,152
+Lancaster,10E04,1,U.S. House,Democratic,Daniel M. Wik,247
+Lancaster,10E05,1,U.S. House,Democratic,Daniel M. Wik,247
+Lancaster,10E07,1,U.S. House,Democratic,Daniel M. Wik,220
+Lancaster,10E08,1,U.S. House,Democratic,Daniel M. Wik,210
+Lancaster,10E10,1,U.S. House,Democratic,Daniel M. Wik,128
+Lancaster,10E11,1,U.S. House,Democratic,Daniel M. Wik,96
+Lancaster,10E12,1,U.S. House,Democratic,Daniel M. Wik,209
+Lancaster,10E14,1,U.S. House,Democratic,Daniel M. Wik,110
+Lancaster,10E15,1,U.S. House,Democratic,Daniel M. Wik,132
+Lancaster,10E16,1,U.S. House,Democratic,Daniel M. Wik,271
 Lancaster,10F01,1,U.S. House,Democratic,Daniel M. Wik,176
 Lancaster,10F02,1,U.S. House,Democratic,Daniel M. Wik,99
 Lancaster,10F03,1,U.S. House,Democratic,Daniel M. Wik,120
@@ -10560,12 +10539,12 @@ Lancaster,11A01,1,U.S. House,Democratic,Daniel M. Wik,199
 Lancaster,11A02,1,U.S. House,Democratic,Daniel M. Wik,217
 Lancaster,11B01,1,U.S. House,Democratic,Daniel M. Wik,217
 Lancaster,11D02,1,U.S. House,Democratic,Daniel M. Wik,176
-Lancaster,1.10E+02,1,U.S. House,Democratic,Daniel M. Wik,200
-Lancaster,1.10E+04,1,U.S. House,Democratic,Daniel M. Wik,275
-Lancaster,1.10E+06,1,U.S. House,Democratic,Daniel M. Wik,136
-Lancaster,1.10E+07,1,U.S. House,Democratic,Daniel M. Wik,218
-Lancaster,1.10E+08,1,U.S. House,Democratic,Daniel M. Wik,132
-Lancaster,1.10E+11,1,U.S. House,Democratic,Daniel M. Wik,117
+Lancaster,11E01,1,U.S. House,Democratic,Daniel M. Wik,200
+Lancaster,11E03,1,U.S. House,Democratic,Daniel M. Wik,275
+Lancaster,11E05,1,U.S. House,Democratic,Daniel M. Wik,136
+Lancaster,11E06,1,U.S. House,Democratic,Daniel M. Wik,218
+Lancaster,11E07,1,U.S. House,Democratic,Daniel M. Wik,132
+Lancaster,11E10,1,U.S. House,Democratic,Daniel M. Wik,117
 Lancaster,12A04,1,U.S. House,Democratic,Daniel M. Wik,292
 Lancaster,12A05,1,U.S. House,Democratic,Daniel M. Wik,215
 Lancaster,12A07,1,U.S. House,Democratic,Daniel M. Wik,210
@@ -10627,14 +10606,14 @@ Lancaster,01D07,1,U.S. House,,Write-ins,0
 Lancaster,01D08,1,U.S. House,,Write-ins,3
 Lancaster,01D09,1,U.S. House,,Write-ins,0
 Lancaster,01D10,1,U.S. House,,Write-ins,0
-Lancaster,1.00E+02,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+03,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+04,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+05,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+06,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+07,1,U.S. House,,Write-ins,2
-Lancaster,1.00E+08,1,U.S. House,,Write-ins,0
-Lancaster,1.00E+09,1,U.S. House,,Write-ins,1
+Lancaster,01E02,1,U.S. House,,Write-ins,1
+Lancaster,01E03,1,U.S. House,,Write-ins,1
+Lancaster,01E04,1,U.S. House,,Write-ins,1
+Lancaster,01E05,1,U.S. House,,Write-ins,1
+Lancaster,01E06,1,U.S. House,,Write-ins,1
+Lancaster,01E07,1,U.S. House,,Write-ins,2
+Lancaster,01E08,1,U.S. House,,Write-ins,0
+Lancaster,01E09,1,U.S. House,,Write-ins,1
 Lancaster,01F01,1,U.S. House,,Write-ins,2
 Lancaster,01F02,1,U.S. House,,Write-ins,0
 Lancaster,01F03,1,U.S. House,,Write-ins,2
@@ -10652,17 +10631,17 @@ Lancaster,04A00,1,U.S. House,,Write-ins,3
 Lancaster,05B01,1,U.S. House,,Write-ins,1
 Lancaster,05C01,1,U.S. House,,Write-ins,5
 Lancaster,05C03,1,U.S. House,,Write-ins,5
-Lancaster,5.00E+03,1,U.S. House,,Write-ins,0
-Lancaster,5.00E+04,1,U.S. House,,Write-ins,1
-Lancaster,5.00E+05,1,U.S. House,,Write-ins,0
-Lancaster,5.00E+06,1,U.S. House,,Write-ins,3
-Lancaster,5.00E+07,1,U.S. House,,Write-ins,0
-Lancaster,5.00E+08,1,U.S. House,,Write-ins,0
-Lancaster,5.00E+09,1,U.S. House,,Write-ins,0
+Lancaster,05E03,1,U.S. House,,Write-ins,0
+Lancaster,05E04,1,U.S. House,,Write-ins,1
+Lancaster,05E05,1,U.S. House,,Write-ins,0
+Lancaster,05E06,1,U.S. House,,Write-ins,3
+Lancaster,05E07,1,U.S. House,,Write-ins,0
+Lancaster,05E08,1,U.S. House,,Write-ins,0
+Lancaster,05E09,1,U.S. House,,Write-ins,0
 Lancaster,06A01,1,U.S. House,,Write-ins,3
 Lancaster,06D02,1,U.S. House,,Write-ins,4
-Lancaster,6.00E+01,1,U.S. House,,Write-ins,1
-Lancaster,6.00E+02,1,U.S. House,,Write-ins,0
+Lancaster,06E01,1,U.S. House,,Write-ins,1
+Lancaster,06E02,1,U.S. House,,Write-ins,0
 Lancaster,06F01,1,U.S. House,,Write-ins,1
 Lancaster,07A00,1,U.S. House,,Write-ins,3
 Lancaster,07D02,1,U.S. House,,Write-ins,3
@@ -10672,10 +10651,10 @@ Lancaster,09A01,1,U.S. House,,Write-ins,1
 Lancaster,09B01,1,U.S. House,,Write-ins,1
 Lancaster,09C01,1,U.S. House,,Write-ins,3
 Lancaster,09D01,1,U.S. House,,Write-ins,3
-Lancaster,9.00E+01,1,U.S. House,,Write-ins,2
-Lancaster,9.00E+02,1,U.S. House,,Write-ins,2
-Lancaster,9.00E+04,1,U.S. House,,Write-ins,1
-Lancaster,9.00E+05,1,U.S. House,,Write-ins,0
+Lancaster,09E01,1,U.S. House,,Write-ins,2
+Lancaster,09E02,1,U.S. House,,Write-ins,2
+Lancaster,09E04,1,U.S. House,,Write-ins,1
+Lancaster,09E05,1,U.S. House,,Write-ins,0
 Lancaster,09F01,1,U.S. House,,Write-ins,2
 Lancaster,09F02,1,U.S. House,,Write-ins,1
 Lancaster,09F03,1,U.S. House,,Write-ins,1
@@ -10717,17 +10696,17 @@ Lancaster,10D02,1,U.S. House,,Write-ins,1
 Lancaster,10D03,1,U.S. House,,Write-ins,0
 Lancaster,10D04,1,U.S. House,,Write-ins,2
 Lancaster,10D08,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+02,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+05,1,U.S. House,,Write-ins,2
-Lancaster,1.00E+06,1,U.S. House,,Write-ins,0
-Lancaster,1.00E+08,1,U.S. House,,Write-ins,2
-Lancaster,1.00E+09,1,U.S. House,,Write-ins,0
-Lancaster,1.00E+11,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+12,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+13,1,U.S. House,,Write-ins,2
-Lancaster,1.00E+15,1,U.S. House,,Write-ins,0
-Lancaster,1.00E+16,1,U.S. House,,Write-ins,1
-Lancaster,1.00E+17,1,U.S. House,,Write-ins,1
+Lancaster,10E01,1,U.S. House,,Write-ins,1
+Lancaster,10E04,1,U.S. House,,Write-ins,2
+Lancaster,10E05,1,U.S. House,,Write-ins,0
+Lancaster,10E07,1,U.S. House,,Write-ins,2
+Lancaster,10E08,1,U.S. House,,Write-ins,0
+Lancaster,10E10,1,U.S. House,,Write-ins,1
+Lancaster,10E11,1,U.S. House,,Write-ins,1
+Lancaster,10E12,1,U.S. House,,Write-ins,2
+Lancaster,10E14,1,U.S. House,,Write-ins,0
+Lancaster,10E15,1,U.S. House,,Write-ins,1
+Lancaster,10E16,1,U.S. House,,Write-ins,1
 Lancaster,10F01,1,U.S. House,,Write-ins,0
 Lancaster,10F02,1,U.S. House,,Write-ins,0
 Lancaster,10F03,1,U.S. House,,Write-ins,1
@@ -10759,12 +10738,12 @@ Lancaster,11A01,1,U.S. House,,Write-ins,3
 Lancaster,11A02,1,U.S. House,,Write-ins,0
 Lancaster,11B01,1,U.S. House,,Write-ins,0
 Lancaster,11D02,1,U.S. House,,Write-ins,3
-Lancaster,1.10E+02,1,U.S. House,,Write-ins,2
-Lancaster,1.10E+04,1,U.S. House,,Write-ins,0
-Lancaster,1.10E+06,1,U.S. House,,Write-ins,3
-Lancaster,1.10E+07,1,U.S. House,,Write-ins,0
-Lancaster,1.10E+08,1,U.S. House,,Write-ins,0
-Lancaster,1.10E+11,1,U.S. House,,Write-ins,3
+Lancaster,11E01,1,U.S. House,,Write-ins,2
+Lancaster,11E03,1,U.S. House,,Write-ins,0
+Lancaster,11E05,1,U.S. House,,Write-ins,3
+Lancaster,11E06,1,U.S. House,,Write-ins,0
+Lancaster,11E07,1,U.S. House,,Write-ins,0
+Lancaster,11E10,1,U.S. House,,Write-ins,3
 Lancaster,12A04,1,U.S. House,,Write-ins,0
 Lancaster,12A05,1,U.S. House,,Write-ins,0
 Lancaster,12A07,1,U.S. House,,Write-ins,0
@@ -10820,14 +10799,14 @@ Lancaster,01D06,21,State Legislature,,Larry Scherer,232
 Lancaster,01D07,21,State Legislature,,Larry Scherer,147
 Lancaster,01D09,21,State Legislature,,Larry Scherer,160
 Lancaster,01D10,21,State Legislature,,Larry Scherer,237
-Lancaster,1.00E+02,21,State Legislature,,Larry Scherer,277
-Lancaster,1.00E+03,21,State Legislature,,Larry Scherer,192
-Lancaster,1.00E+04,21,State Legislature,,Larry Scherer,149
-Lancaster,1.00E+05,21,State Legislature,,Larry Scherer,197
-Lancaster,1.00E+06,21,State Legislature,,Larry Scherer,177
-Lancaster,1.00E+07,21,State Legislature,,Larry Scherer,197
-Lancaster,1.00E+08,21,State Legislature,,Larry Scherer,199
-Lancaster,1.00E+09,21,State Legislature,,Larry Scherer,213
+Lancaster,01E02,21,State Legislature,,Larry Scherer,277
+Lancaster,01E03,21,State Legislature,,Larry Scherer,192
+Lancaster,01E04,21,State Legislature,,Larry Scherer,149
+Lancaster,01E05,21,State Legislature,,Larry Scherer,197
+Lancaster,01E06,21,State Legislature,,Larry Scherer,177
+Lancaster,01E07,21,State Legislature,,Larry Scherer,197
+Lancaster,01E08,21,State Legislature,,Larry Scherer,199
+Lancaster,01E09,21,State Legislature,,Larry Scherer,213
 Lancaster,01F01,21,State Legislature,,Larry Scherer,210
 Lancaster,01F02,21,State Legislature,,Larry Scherer,245
 Lancaster,01F03,21,State Legislature,,Larry Scherer,264
@@ -10845,14 +10824,14 @@ Lancaster,01D06,21,State Legislature,,Mike Hilgers,294
 Lancaster,01D07,21,State Legislature,,Mike Hilgers,265
 Lancaster,01D09,21,State Legislature,,Mike Hilgers,286
 Lancaster,01D10,21,State Legislature,,Mike Hilgers,346
-Lancaster,1.00E+02,21,State Legislature,,Mike Hilgers,295
-Lancaster,1.00E+03,21,State Legislature,,Mike Hilgers,309
-Lancaster,1.00E+04,21,State Legislature,,Mike Hilgers,392
-Lancaster,1.00E+05,21,State Legislature,,Mike Hilgers,243
-Lancaster,1.00E+06,21,State Legislature,,Mike Hilgers,335
-Lancaster,1.00E+07,21,State Legislature,,Mike Hilgers,326
-Lancaster,1.00E+08,21,State Legislature,,Mike Hilgers,343
-Lancaster,1.00E+09,21,State Legislature,,Mike Hilgers,319
+Lancaster,01E02,21,State Legislature,,Mike Hilgers,295
+Lancaster,01E03,21,State Legislature,,Mike Hilgers,309
+Lancaster,01E04,21,State Legislature,,Mike Hilgers,392
+Lancaster,01E05,21,State Legislature,,Mike Hilgers,243
+Lancaster,01E06,21,State Legislature,,Mike Hilgers,335
+Lancaster,01E07,21,State Legislature,,Mike Hilgers,326
+Lancaster,01E08,21,State Legislature,,Mike Hilgers,343
+Lancaster,01E09,21,State Legislature,,Mike Hilgers,319
 Lancaster,01F01,21,State Legislature,,Mike Hilgers,286
 Lancaster,01F02,21,State Legislature,,Mike Hilgers,291
 Lancaster,01F03,21,State Legislature,,Mike Hilgers,460
@@ -10870,14 +10849,14 @@ Lancaster,01D06,21,State Legislature,,Write-ins,2
 Lancaster,01D07,21,State Legislature,,Write-ins,1
 Lancaster,01D09,21,State Legislature,,Write-ins,0
 Lancaster,01D10,21,State Legislature,,Write-ins,1
-Lancaster,1.00E+02,21,State Legislature,,Write-ins,2
-Lancaster,1.00E+03,21,State Legislature,,Write-ins,4
-Lancaster,1.00E+04,21,State Legislature,,Write-ins,4
-Lancaster,1.00E+05,21,State Legislature,,Write-ins,1
-Lancaster,1.00E+06,21,State Legislature,,Write-ins,0
-Lancaster,1.00E+07,21,State Legislature,,Write-ins,2
-Lancaster,1.00E+08,21,State Legislature,,Write-ins,3
-Lancaster,1.00E+09,21,State Legislature,,Write-ins,3
+Lancaster,01E02,21,State Legislature,,Write-ins,2
+Lancaster,01E03,21,State Legislature,,Write-ins,4
+Lancaster,01E04,21,State Legislature,,Write-ins,4
+Lancaster,01E05,21,State Legislature,,Write-ins,1
+Lancaster,01E06,21,State Legislature,,Write-ins,0
+Lancaster,01E07,21,State Legislature,,Write-ins,2
+Lancaster,01E08,21,State Legislature,,Write-ins,3
+Lancaster,01E09,21,State Legislature,,Write-ins,3
 Lancaster,01F01,21,State Legislature,,Write-ins,4
 Lancaster,01F02,21,State Legislature,,Write-ins,0
 Lancaster,01F03,21,State Legislature,,Write-ins,4
@@ -10891,12 +10870,12 @@ Lancaster,ABSENTEE,21,State Legislature,,Write-ins,13
 Lancaster,TOTAL,21,State Legislature,,Write-ins,49
 Lancaster,09H04,25,State Legislature,,Jim Gordon,188
 Lancaster,09H06,25,State Legislature,,Jim Gordon,169
-Lancaster,1.00E+02,25,State Legislature,,Jim Gordon,222
-Lancaster,1.00E+11,25,State Legislature,,Jim Gordon,156
-Lancaster,1.00E+12,25,State Legislature,,Jim Gordon,121
-Lancaster,1.00E+15,25,State Legislature,,Jim Gordon,166
-Lancaster,1.00E+16,25,State Legislature,,Jim Gordon,194
-Lancaster,1.00E+17,25,State Legislature,,Jim Gordon,404
+Lancaster,10E01,25,State Legislature,,Jim Gordon,222
+Lancaster,10E10,25,State Legislature,,Jim Gordon,156
+Lancaster,10E11,25,State Legislature,,Jim Gordon,121
+Lancaster,10E14,25,State Legislature,,Jim Gordon,166
+Lancaster,10E15,25,State Legislature,,Jim Gordon,194
+Lancaster,10E16,25,State Legislature,,Jim Gordon,404
 Lancaster,10F06,25,State Legislature,,Jim Gordon,161
 Lancaster,10F10,25,State Legislature,,Jim Gordon,158
 Lancaster,10F11,25,State Legislature,,Jim Gordon,282
@@ -10925,12 +10904,12 @@ Lancaster,ABSENTEE,25,State Legislature,,Jim Gordon,3692
 Lancaster,TOTAL,25,State Legislature,,Jim Gordon,10258
 Lancaster,09H04,25,State Legislature,,Suzanne Geist,298
 Lancaster,09H06,25,State Legislature,,Suzanne Geist,350
-Lancaster,1.00E+02,25,State Legislature,,Suzanne Geist,233
-Lancaster,1.00E+11,25,State Legislature,,Suzanne Geist,168
-Lancaster,1.00E+12,25,State Legislature,,Suzanne Geist,159
-Lancaster,1.00E+15,25,State Legislature,,Suzanne Geist,214
-Lancaster,1.00E+16,25,State Legislature,,Suzanne Geist,310
-Lancaster,1.00E+17,25,State Legislature,,Suzanne Geist,592
+Lancaster,10E01,25,State Legislature,,Suzanne Geist,233
+Lancaster,10E10,25,State Legislature,,Suzanne Geist,168
+Lancaster,10E11,25,State Legislature,,Suzanne Geist,159
+Lancaster,10E14,25,State Legislature,,Suzanne Geist,214
+Lancaster,10E15,25,State Legislature,,Suzanne Geist,310
+Lancaster,10E16,25,State Legislature,,Suzanne Geist,592
 Lancaster,10F06,25,State Legislature,,Suzanne Geist,207
 Lancaster,10F10,25,State Legislature,,Suzanne Geist,274
 Lancaster,10F11,25,State Legislature,,Suzanne Geist,248
@@ -10959,12 +10938,12 @@ Lancaster,ABSENTEE,25,State Legislature,,Suzanne Geist,3295
 Lancaster,TOTAL,25,State Legislature,,Suzanne Geist,12899
 Lancaster,09H04,25,State Legislature,,Write-ins,1
 Lancaster,09H06,25,State Legislature,,Write-ins,0
-Lancaster,1.00E+02,25,State Legislature,,Write-ins,0
-Lancaster,1.00E+11,25,State Legislature,,Write-ins,0
-Lancaster,1.00E+12,25,State Legislature,,Write-ins,1
-Lancaster,1.00E+15,25,State Legislature,,Write-ins,0
-Lancaster,1.00E+16,25,State Legislature,,Write-ins,2
-Lancaster,1.00E+17,25,State Legislature,,Write-ins,1
+Lancaster,10E01,25,State Legislature,,Write-ins,0
+Lancaster,10E10,25,State Legislature,,Write-ins,0
+Lancaster,10E11,25,State Legislature,,Write-ins,1
+Lancaster,10E14,25,State Legislature,,Write-ins,0
+Lancaster,10E15,25,State Legislature,,Write-ins,2
+Lancaster,10E16,25,State Legislature,,Write-ins,1
 Lancaster,10F06,25,State Legislature,,Write-ins,1
 Lancaster,10F10,25,State Legislature,,Write-ins,0
 Lancaster,10F11,25,State Legislature,,Write-ins,4
@@ -11002,11 +10981,11 @@ Lancaster,02D02,27,State Legislature,,Anna Wishart,437
 Lancaster,05B01,27,State Legislature,,Anna Wishart,412
 Lancaster,05C01,27,State Legislature,,Anna Wishart,287
 Lancaster,05C03,27,State Legislature,,Anna Wishart,341
-Lancaster,5.00E+05,27,State Legislature,,Anna Wishart,273
-Lancaster,5.00E+06,27,State Legislature,,Anna Wishart,345
-Lancaster,5.00E+07,27,State Legislature,,Anna Wishart,290
-Lancaster,5.00E+08,27,State Legislature,,Anna Wishart,210
-Lancaster,5.00E+09,27,State Legislature,,Anna Wishart,403
+Lancaster,05E05,27,State Legislature,,Anna Wishart,273
+Lancaster,05E06,27,State Legislature,,Anna Wishart,345
+Lancaster,05E07,27,State Legislature,,Anna Wishart,290
+Lancaster,05E08,27,State Legislature,,Anna Wishart,210
+Lancaster,05E09,27,State Legislature,,Anna Wishart,403
 Lancaster,06F01,27,State Legislature,,Anna Wishart,405
 Lancaster,09F02,27,State Legislature,,Anna Wishart,402
 Lancaster,09F04,27,State Legislature,,Anna Wishart,344
@@ -11026,11 +11005,11 @@ Lancaster,02D02,27,State Legislature,,Dick Clark,172
 Lancaster,05B01,27,State Legislature,,Dick Clark,97
 Lancaster,05C01,27,State Legislature,,Dick Clark,72
 Lancaster,05C03,27,State Legislature,,Dick Clark,84
-Lancaster,5.00E+05,27,State Legislature,,Dick Clark,137
-Lancaster,5.00E+06,27,State Legislature,,Dick Clark,153
-Lancaster,5.00E+07,27,State Legislature,,Dick Clark,159
-Lancaster,5.00E+08,27,State Legislature,,Dick Clark,70
-Lancaster,5.00E+09,27,State Legislature,,Dick Clark,229
+Lancaster,05E05,27,State Legislature,,Dick Clark,137
+Lancaster,05E06,27,State Legislature,,Dick Clark,153
+Lancaster,05E07,27,State Legislature,,Dick Clark,159
+Lancaster,05E08,27,State Legislature,,Dick Clark,70
+Lancaster,05E09,27,State Legislature,,Dick Clark,229
 Lancaster,06F01,27,State Legislature,,Dick Clark,168
 Lancaster,09F02,27,State Legislature,,Dick Clark,157
 Lancaster,09F04,27,State Legislature,,Dick Clark,96
@@ -11050,11 +11029,11 @@ Lancaster,02D02,27,State Legislature,,Write-ins,0
 Lancaster,05B01,27,State Legislature,,Write-ins,4
 Lancaster,05C01,27,State Legislature,,Write-ins,1
 Lancaster,05C03,27,State Legislature,,Write-ins,3
-Lancaster,5.00E+05,27,State Legislature,,Write-ins,0
-Lancaster,5.00E+06,27,State Legislature,,Write-ins,1
-Lancaster,5.00E+07,27,State Legislature,,Write-ins,1
-Lancaster,5.00E+08,27,State Legislature,,Write-ins,0
-Lancaster,5.00E+09,27,State Legislature,,Write-ins,1
+Lancaster,05E05,27,State Legislature,,Write-ins,0
+Lancaster,05E06,27,State Legislature,,Write-ins,1
+Lancaster,05E07,27,State Legislature,,Write-ins,1
+Lancaster,05E08,27,State Legislature,,Write-ins,0
+Lancaster,05E09,27,State Legislature,,Write-ins,1
 Lancaster,06F01,27,State Legislature,,Write-ins,3
 Lancaster,09F02,27,State Legislature,,Write-ins,4
 Lancaster,09F04,27,State Legislature,,Write-ins,1
@@ -11063,8 +11042,8 @@ Lancaster,09G01,27,State Legislature,,Write-ins,0
 Lancaster,GARFIELD #1,27,State Legislature,,Write-ins,0
 Lancaster,ABSENTEE,27,State Legislature,,Write-ins,3
 Lancaster,TOTAL,27,State Legislature,,Write-ins,40
-Lancaster,9.00E+02,29,State Legislature,,Kate Bolz,413
-Lancaster,9.00E+05,29,State Legislature,,Kate Bolz,429
+Lancaster,09E02,29,State Legislature,,Kate Bolz,413
+Lancaster,09E05,29,State Legislature,,Kate Bolz,429
 Lancaster,09F01,29,State Legislature,,Kate Bolz,408
 Lancaster,09F03,29,State Legislature,,Kate Bolz,377
 Lancaster,09F09,29,State Legislature,,Kate Bolz,281
@@ -11086,18 +11065,18 @@ Lancaster,09H07,29,State Legislature,,Kate Bolz,376
 Lancaster,09H08,29,State Legislature,,Kate Bolz,423
 Lancaster,10D04,29,State Legislature,,Kate Bolz,373
 Lancaster,10D08,29,State Legislature,,Kate Bolz,437
-Lancaster,1.00E+05,29,State Legislature,,Kate Bolz,419
-Lancaster,1.00E+06,29,State Legislature,,Kate Bolz,378
-Lancaster,1.00E+08,29,State Legislature,,Kate Bolz,397
-Lancaster,1.00E+09,29,State Legislature,,Kate Bolz,394
-Lancaster,1.00E+13,29,State Legislature,,Kate Bolz,379
+Lancaster,10E04,29,State Legislature,,Kate Bolz,419
+Lancaster,10E05,29,State Legislature,,Kate Bolz,378
+Lancaster,10E07,29,State Legislature,,Kate Bolz,397
+Lancaster,10E08,29,State Legislature,,Kate Bolz,394
+Lancaster,10E12,29,State Legislature,,Kate Bolz,379
 Lancaster,10F01,29,State Legislature,,Kate Bolz,265
 Lancaster,10F02,29,State Legislature,,Kate Bolz,194
 Lancaster,GRANT #4,29,State Legislature,,Kate Bolz,0
 Lancaster,ABSENTEE,29,State Legislature,,Kate Bolz,0
 Lancaster,TOTAL,29,State Legislature,,Kate Bolz,10772
-Lancaster,9.00E+02,29,State Legislature,,Melody Vaccaro,81
-Lancaster,9.00E+05,29,State Legislature,,Melody Vaccaro,55
+Lancaster,09E02,29,State Legislature,,Melody Vaccaro,81
+Lancaster,09E05,29,State Legislature,,Melody Vaccaro,55
 Lancaster,09F01,29,State Legislature,,Melody Vaccaro,75
 Lancaster,09F03,29,State Legislature,,Melody Vaccaro,79
 Lancaster,09F09,29,State Legislature,,Melody Vaccaro,52
@@ -11119,18 +11098,18 @@ Lancaster,09H07,29,State Legislature,,Melody Vaccaro,107
 Lancaster,09H08,29,State Legislature,,Melody Vaccaro,76
 Lancaster,10D04,29,State Legislature,,Melody Vaccaro,97
 Lancaster,10D08,29,State Legislature,,Melody Vaccaro,82
-Lancaster,1.00E+05,29,State Legislature,,Melody Vaccaro,110
-Lancaster,1.00E+06,29,State Legislature,,Melody Vaccaro,101
-Lancaster,1.00E+08,29,State Legislature,,Melody Vaccaro,81
-Lancaster,1.00E+09,29,State Legislature,,Melody Vaccaro,94
-Lancaster,1.00E+13,29,State Legislature,,Melody Vaccaro,87
+Lancaster,10E04,29,State Legislature,,Melody Vaccaro,110
+Lancaster,10E05,29,State Legislature,,Melody Vaccaro,101
+Lancaster,10E07,29,State Legislature,,Melody Vaccaro,81
+Lancaster,10E08,29,State Legislature,,Melody Vaccaro,94
+Lancaster,10E12,29,State Legislature,,Melody Vaccaro,87
 Lancaster,10F01,29,State Legislature,,Melody Vaccaro,60
 Lancaster,10F02,29,State Legislature,,Melody Vaccaro,45
 Lancaster,GRANT #4,29,State Legislature,,Melody Vaccaro,0
 Lancaster,ABSENTEE,29,State Legislature,,Melody Vaccaro,0
 Lancaster,TOTAL,29,State Legislature,,Melody Vaccaro,2320
-Lancaster,9.00E+02,29,State Legislature,,Write-ins,6
-Lancaster,9.00E+05,29,State Legislature,,Write-ins,2
+Lancaster,09E02,29,State Legislature,,Write-ins,6
+Lancaster,09E05,29,State Legislature,,Write-ins,2
 Lancaster,09F01,29,State Legislature,,Write-ins,5
 Lancaster,09F03,29,State Legislature,,Write-ins,3
 Lancaster,09F09,29,State Legislature,,Write-ins,3
@@ -11152,11 +11131,11 @@ Lancaster,09H07,29,State Legislature,,Write-ins,6
 Lancaster,09H08,29,State Legislature,,Write-ins,6
 Lancaster,10D04,29,State Legislature,,Write-ins,4
 Lancaster,10D08,29,State Legislature,,Write-ins,4
-Lancaster,1.00E+05,29,State Legislature,,Write-ins,5
-Lancaster,1.00E+06,29,State Legislature,,Write-ins,3
-Lancaster,1.00E+08,29,State Legislature,,Write-ins,1
-Lancaster,1.00E+09,29,State Legislature,,Write-ins,0
-Lancaster,1.00E+13,29,State Legislature,,Write-ins,4
+Lancaster,10E04,29,State Legislature,,Write-ins,5
+Lancaster,10E05,29,State Legislature,,Write-ins,3
+Lancaster,10E07,29,State Legislature,,Write-ins,1
+Lancaster,10E08,29,State Legislature,,Write-ins,0
+Lancaster,10E12,29,State Legislature,,Write-ins,4
 Lancaster,10F01,29,State Legislature,,Write-ins,3
 Lancaster,10F02,29,State Legislature,,Write-ins,2
 Lancaster,GRANT #4,29,State Legislature,,Write-ins,0
@@ -12992,37 +12971,37 @@ Richardson,Liberty,,President,,Write-ins,1
 Richardson,New/Former Resident,,President,,Write-ins,0
 Richardson,Salem,,President,,Write-ins,1
 Richardson,WMuddy/Porter,,President,,Write-ins,2
-Richardson,Arago/Barada,,,,Registered Voters,259
-Richardson,East Muddy,,,,Registered Voters,170
-Richardson,FC Ward 1,,,,Registered Voters,816
-Richardson,FC Ward 2,,,,Registered Voters,693
-Richardson,FC Ward 3,,,,Registered Voters,692
-Richardson,FC Ward 4,,,,Registered Voters,627
-Richardson,FCRural/Ohio,,,,Registered Voters,357
-Richardson,Fran/Hrr/Spi,,,,Registered Voters,289
-Richardson,Grant/Nemaha,,,,Registered Voters,276
-Richardson,Humb. I,,,,Registered Voters,291
-Richardson,Humb.II,,,,Registered Voters,289
-Richardson,Jeff/Rulo,,,,Registered Voters,344
-Richardson,Liberty,,,,Registered Voters,219
-Richardson,Salem,,,,Registered Voters,147
-Richardson,WMuddy/Porter,,,,Registered Voters,243
-Richardson,Arago/Barada,,,,Ballots Cast,219
-Richardson,East Muddy,,,,Ballots Cast,112
-Richardson,FC Ward 1,,,,Ballots Cast,573
-Richardson,FC Ward 2,,,,Ballots Cast,423
-Richardson,FC Ward 3,,,,Ballots Cast,428
-Richardson,FC Ward 4,,,,Ballots Cast,315
-Richardson,FCRural/Ohio,,,,Ballots Cast,280
-Richardson,Fran/Hrr/Spi,,,,Ballots Cast,212
-Richardson,Grant/Nemaha,,,,Ballots Cast,200
-Richardson,Humb. I,,,,Ballots Cast,208
-Richardson,Humb.II,,,,Ballots Cast,195
-Richardson,Jeff/Rulo,,,,Ballots Cast,236
-Richardson,Liberty,,,,Ballots Cast,159
-Richardson,New/Former Resident,,,,Ballots Cast,5
-Richardson,Salem,,,,Ballots Cast,96
-Richardson,WMuddy/Porter,,,,Ballots Cast,190
+Richardson,Arago/Barada,,Registered Voters,,,259
+Richardson,East Muddy,,Registered Voters,,,170
+Richardson,FC Ward 1,,Registered Voters,,,816
+Richardson,FC Ward 2,,Registered Voters,,,693
+Richardson,FC Ward 3,,Registered Voters,,,692
+Richardson,FC Ward 4,,Registered Voters,,,627
+Richardson,FCRural/Ohio,,Registered Voters,,,357
+Richardson,Fran/Hrr/Spi,,Registered Voters,,,289
+Richardson,Grant/Nemaha,,Registered Voters,,,276
+Richardson,Humb. I,,Registered Voters,,,291
+Richardson,Humb.II,,Registered Voters,,,289
+Richardson,Jeff/Rulo,,Registered Voters,,,344
+Richardson,Liberty,,Registered Voters,,,219
+Richardson,Salem,,Registered Voters,,,147
+Richardson,WMuddy/Porter,,Registered Voters,,,243
+Richardson,Arago/Barada,,Ballots Cast,,,219
+Richardson,East Muddy,,Ballots Cast,,,112
+Richardson,FC Ward 1,,Ballots Cast,,,573
+Richardson,FC Ward 2,,Ballots Cast,,,423
+Richardson,FC Ward 3,,Ballots Cast,,,428
+Richardson,FC Ward 4,,Ballots Cast,,,315
+Richardson,FCRural/Ohio,,Ballots Cast,,,280
+Richardson,Fran/Hrr/Spi,,Ballots Cast,,,212
+Richardson,Grant/Nemaha,,Ballots Cast,,,200
+Richardson,Humb. I,,Ballots Cast,,,208
+Richardson,Humb.II,,Ballots Cast,,,195
+Richardson,Jeff/Rulo,,Ballots Cast,,,236
+Richardson,Liberty,,Ballots Cast,,,159
+Richardson,New/Former Resident,,Ballots Cast,,,5
+Richardson,Salem,,Ballots Cast,,,96
+Richardson,WMuddy/Porter,,Ballots Cast,,,190
 Richardson,Arago/Barada,3,U.S. House,,Write-ins,0
 Richardson,East Muddy,3,U.S. House,,Write-ins,2
 Richardson,FC Ward 1,3,U.S. House,,Write-ins,9
@@ -13162,7 +13141,7 @@ Saline,DeWitt,,President,,Jill Stein,6
 Saline,DeWitt,,President,,Write-in,4
 Saline,DeWitt,3,U.S. House,Republican,Adrian Smith,284
 Saline,DeWitt,3,U.S. House,,Write-in,2
-Sarpy,,NA,President/Vice President,REP,Trump/Pence,45143
+Sarpy,Countywide,NA,President/Vice President,REP,Trump/Pence,45143
 Sarpy,Precinct 1,,President/Vice President,REP,Trump/Pence,443
 Sarpy,Precinct 2,,President/Vice President,REP,Trump/Pence,551
 Sarpy,Precinct 3,,President/Vice President,REP,Trump/Pence,776
@@ -13217,7 +13196,7 @@ Sarpy,Precinct 61,,President/Vice President,REP,Trump/Pence,1817
 Sarpy,Precinct 62,,President/Vice President,REP,Trump/Pence,783
 Sarpy,New/Former Resident 1,,President/Vice President,REP,Trump/Pence,0
 Sarpy,New/Former Resident 2,,President/Vice President,REP,Trump/Pence,3
-Sarpy,,NA,President/Vice President,DEM,Clinton/Kaine,28033
+Sarpy,Countywide,NA,President/Vice President,DEM,Clinton/Kaine,28033
 Sarpy,Precinct 1,,President/Vice President,DEM,Clinton/Kaine,478
 Sarpy,Precinct 2,,President/Vice President,DEM,Clinton/Kaine,337
 Sarpy,Precinct 3,,President/Vice President,DEM,Clinton/Kaine,578
@@ -13272,7 +13251,7 @@ Sarpy,Precinct 61,,President/Vice President,DEM,Clinton/Kaine,747
 Sarpy,Precinct 62,,President/Vice President,DEM,Clinton/Kaine,520
 Sarpy,New/Former Resident 1,,President/Vice President,DEM,Clinton/Kaine,1
 Sarpy,New/Former Resident 2,,President/Vice President,DEM,Clinton/Kaine,1
-Sarpy,,NA,President/Vice President,LIB,Johnson/Weld,4682
+Sarpy,Countywide,NA,President/Vice President,LIB,Johnson/Weld,4682
 Sarpy,Precinct 1,,President/Vice President,LIB,Johnson/Weld,41
 Sarpy,Precinct 2,,President/Vice President,LIB,Johnson/Weld,65
 Sarpy,Precinct 3,,President/Vice President,LIB,Johnson/Weld,84
@@ -13327,7 +13306,7 @@ Sarpy,Precinct 61,,President/Vice President,LIB,Johnson/Weld,121
 Sarpy,Precinct 62,,President/Vice President,LIB,Johnson/Weld,94
 Sarpy,New/Former Resident 1,,President/Vice President,LIB,Johnson/Weld,0
 Sarpy,New/Former Resident 2,,President/Vice President,LIB,Johnson/Weld,0
-Sarpy,,NA,President/Vice President,PET,Stein/Baraka,836
+Sarpy,Countywide,NA,President/Vice President,PET,Stein/Baraka,836
 Sarpy,Precinct 1,,President/Vice President,PET,Stein/Baraka,23
 Sarpy,Precinct 2,,President/Vice President,PET,Stein/Baraka,15
 Sarpy,Precinct 3,,President/Vice President,PET,Stein/Baraka,23
@@ -13382,7 +13361,7 @@ Sarpy,Precinct 61,,President/Vice President,PET,Stein/Baraka,19
 Sarpy,Precinct 62,,President/Vice President,PET,Stein/Baraka,16
 Sarpy,New/Former Resident 1,,President/Vice President,PET,Stein/Baraka,0
 Sarpy,New/Former Resident 2,,President/Vice President,PET,Stein/Baraka,0
-Sarpy,,NA,President/Vice President,,WRITE-IN,1886
+Sarpy,Countywide,NA,President/Vice President,,WRITE-IN,1886
 Sarpy,Precinct 1,,President/Vice President,,WRITE-IN,13
 Sarpy,Precinct 2,,President/Vice President,,WRITE-IN,12
 Sarpy,Precinct 3,,President/Vice President,,WRITE-IN,51
@@ -13437,7 +13416,7 @@ Sarpy,Precinct 61,,President/Vice President,,WRITE-IN,49
 Sarpy,Precinct 62,,President/Vice President,,WRITE-IN,48
 Sarpy,New/Former Resident 1,,President/Vice President,,WRITE-IN,1
 Sarpy,New/Former Resident 2,,President/Vice President,,WRITE-IN,0
-Sarpy,,1,President/Vice President CNG,REP,Trump/Pence,15656
+Sarpy,Countywide,1,President/Vice President CNG,REP,Trump/Pence,15656
 Sarpy,Precinct 1,1,President/Vice President CNG,REP,Trump/Pence,443
 Sarpy,Precinct 2,1,President/Vice President CNG,REP,Trump/Pence,551
 Sarpy,Precinct 3,1,President/Vice President CNG,REP,Trump/Pence,776
@@ -13462,7 +13441,7 @@ Sarpy,Precinct 24,1,President/Vice President CNG,REP,Trump/Pence,602
 Sarpy,Precinct 25,1,President/Vice President CNG,REP,Trump/Pence,560
 Sarpy,Precinct 26,1,President/Vice President CNG,REP,Trump/Pence,769
 Sarpy,New/Former Resident 1,1,President/Vice President CNG,REP,Trump/Pence,0
-Sarpy,,1,President/Vice President CNG,DEM,Clinton/Kaine,10801
+Sarpy,Countywide,1,President/Vice President CNG,DEM,Clinton/Kaine,10801
 Sarpy,Precinct 1,1,President/Vice President CNG,DEM,Clinton/Kaine,478
 Sarpy,Precinct 2,1,President/Vice President CNG,DEM,Clinton/Kaine,337
 Sarpy,Precinct 3,1,President/Vice President CNG,DEM,Clinton/Kaine,578
@@ -13487,7 +13466,7 @@ Sarpy,Precinct 24,1,President/Vice President CNG,DEM,Clinton/Kaine,316
 Sarpy,Precinct 25,1,President/Vice President CNG,DEM,Clinton/Kaine,386
 Sarpy,Precinct 26,1,President/Vice President CNG,DEM,Clinton/Kaine,440
 Sarpy,New/Former Resident 1,1,President/Vice President CNG,DEM,Clinton/Kaine,1
-Sarpy,,1,President/Vice President CNG,LIB,Johnson/Weld,1839
+Sarpy,Countywide,1,President/Vice President CNG,LIB,Johnson/Weld,1839
 Sarpy,Precinct 1,1,President/Vice President CNG,LIB,Johnson/Weld,41
 Sarpy,Precinct 2,1,President/Vice President CNG,LIB,Johnson/Weld,65
 Sarpy,Precinct 3,1,President/Vice President CNG,LIB,Johnson/Weld,84
@@ -13512,7 +13491,7 @@ Sarpy,Precinct 24,1,President/Vice President CNG,LIB,Johnson/Weld,78
 Sarpy,Precinct 25,1,President/Vice President CNG,LIB,Johnson/Weld,88
 Sarpy,Precinct 26,1,President/Vice President CNG,LIB,Johnson/Weld,106
 Sarpy,New/Former Resident 1,1,President/Vice President CNG,LIB,Johnson/Weld,0
-Sarpy,,1,President/Vice President CNG,PET,Stein/Baraka,371
+Sarpy,Countywide,1,President/Vice President CNG,PET,Stein/Baraka,371
 Sarpy,Precinct 1,1,President/Vice President CNG,PET,Stein/Baraka,23
 Sarpy,Precinct 2,1,President/Vice President CNG,PET,Stein/Baraka,15
 Sarpy,Precinct 3,1,President/Vice President CNG,PET,Stein/Baraka,23
@@ -13537,7 +13516,7 @@ Sarpy,Precinct 24,1,President/Vice President CNG,PET,Stein/Baraka,10
 Sarpy,Precinct 25,1,President/Vice President CNG,PET,Stein/Baraka,16
 Sarpy,Precinct 26,1,President/Vice President CNG,PET,Stein/Baraka,11
 Sarpy,New/Former Resident 1,1,President/Vice President CNG,PET,Stein/Baraka,0
-Sarpy,,1,President/Vice President CNG,,WRITE-IN,666
+Sarpy,Countywide,1,President/Vice President CNG,,WRITE-IN,666
 Sarpy,Precinct 1,1,President/Vice President CNG,,WRITE-IN,13
 Sarpy,Precinct 2,1,President/Vice President CNG,,WRITE-IN,12
 Sarpy,Precinct 3,1,President/Vice President CNG,,WRITE-IN,51
@@ -13562,7 +13541,7 @@ Sarpy,Precinct 24,1,President/Vice President CNG,,WRITE-IN,17
 Sarpy,Precinct 25,1,President/Vice President CNG,,WRITE-IN,28
 Sarpy,Precinct 26,1,President/Vice President CNG,,WRITE-IN,36
 Sarpy,New/Former Resident 1,1,President/Vice President CNG,,WRITE-IN,1
-Sarpy,,2,President/Vice President CNG,REP,Trump/Pence,29487
+Sarpy,Countywide,2,President/Vice President CNG,REP,Trump/Pence,29487
 Sarpy,Precinct 19,2,President/Vice President CNG,REP,Trump/Pence,606
 Sarpy,Precinct 21,2,President/Vice President CNG,REP,Trump/Pence,760
 Sarpy,Precinct 23,2,President/Vice President CNG,REP,Trump/Pence,1242
@@ -13595,7 +13574,7 @@ Sarpy,Precinct 60,2,President/Vice President CNG,REP,Trump/Pence,675
 Sarpy,Precinct 61,2,President/Vice President CNG,REP,Trump/Pence,1817
 Sarpy,Precinct 62,2,President/Vice President CNG,REP,Trump/Pence,783
 Sarpy,New/Former Resident 2,2,President/Vice President CNG,REP,Trump/Pence,3
-Sarpy,,2,President/Vice President CNG,DEM,Clinton/Kaine,17232
+Sarpy,Countywide,2,President/Vice President CNG,DEM,Clinton/Kaine,17232
 Sarpy,Precinct 19,2,President/Vice President CNG,DEM,Clinton/Kaine,311
 Sarpy,Precinct 21,2,President/Vice President CNG,DEM,Clinton/Kaine,380
 Sarpy,Precinct 23,2,President/Vice President CNG,DEM,Clinton/Kaine,656
@@ -13628,7 +13607,7 @@ Sarpy,Precinct 60,2,President/Vice President CNG,DEM,Clinton/Kaine,356
 Sarpy,Precinct 61,2,President/Vice President CNG,DEM,Clinton/Kaine,747
 Sarpy,Precinct 62,2,President/Vice President CNG,DEM,Clinton/Kaine,520
 Sarpy,New/Former Resident 2,2,President/Vice President CNG,DEM,Clinton/Kaine,1
-Sarpy,,2,President/Vice President CNG,LIB,Johnson/Weld,2843
+Sarpy,Countywide,2,President/Vice President CNG,LIB,Johnson/Weld,2843
 Sarpy,Precinct 19,2,President/Vice President CNG,LIB,Johnson/Weld,61
 Sarpy,Precinct 21,2,President/Vice President CNG,LIB,Johnson/Weld,58
 Sarpy,Precinct 23,2,President/Vice President CNG,LIB,Johnson/Weld,112
@@ -13661,7 +13640,7 @@ Sarpy,Precinct 60,2,President/Vice President CNG,LIB,Johnson/Weld,72
 Sarpy,Precinct 61,2,President/Vice President CNG,LIB,Johnson/Weld,121
 Sarpy,Precinct 62,2,President/Vice President CNG,LIB,Johnson/Weld,94
 Sarpy,New/Former Resident 2,2,President/Vice President CNG,LIB,Johnson/Weld,0
-Sarpy,,2,President/Vice President CNG,PET,Stein/Baraka,465
+Sarpy,Countywide,2,President/Vice President CNG,PET,Stein/Baraka,465
 Sarpy,Precinct 19,2,President/Vice President CNG,PET,Stein/Baraka,12
 Sarpy,Precinct 21,2,President/Vice President CNG,PET,Stein/Baraka,8
 Sarpy,Precinct 23,2,President/Vice President CNG,PET,Stein/Baraka,13
@@ -13694,7 +13673,7 @@ Sarpy,Precinct 60,2,President/Vice President CNG,PET,Stein/Baraka,13
 Sarpy,Precinct 61,2,President/Vice President CNG,PET,Stein/Baraka,19
 Sarpy,Precinct 62,2,President/Vice President CNG,PET,Stein/Baraka,16
 Sarpy,New/Former Resident 2,2,President/Vice President CNG,PET,Stein/Baraka,0
-Sarpy,,2,President/Vice President CNG,,WRITE-IN,1220
+Sarpy,Countywide,2,President/Vice President CNG,,WRITE-IN,1220
 Sarpy,Precinct 19,2,President/Vice President CNG,,WRITE-IN,36
 Sarpy,Precinct 21,2,President/Vice President CNG,,WRITE-IN,54
 Sarpy,Precinct 23,2,President/Vice President CNG,,WRITE-IN,58
@@ -13727,7 +13706,7 @@ Sarpy,Precinct 60,2,President/Vice President CNG,,WRITE-IN,35
 Sarpy,Precinct 61,2,President/Vice President CNG,,WRITE-IN,49
 Sarpy,Precinct 62,2,President/Vice President CNG,,WRITE-IN,48
 Sarpy,New/Former Resident 2,2,President/Vice President CNG,,WRITE-IN,0
-Sarpy,,1,United States Representative,REP,Jeff Fortenberry,18745
+Sarpy,Countywide,1,United States Representative,REP,Jeff Fortenberry,18745
 Sarpy,Precinct 1,1,United States Representative,REP,Jeff Fortenberry,519
 Sarpy,Precinct 2,1,United States Representative,REP,Jeff Fortenberry,659
 Sarpy,Precinct 3,1,United States Representative,REP,Jeff Fortenberry,952
@@ -13751,7 +13730,7 @@ Sarpy,Precinct 22,1,United States Representative,REP,Jeff Fortenberry,889
 Sarpy,Precinct 24,1,United States Representative,REP,Jeff Fortenberry,741
 Sarpy,Precinct 25,1,United States Representative,REP,Jeff Fortenberry,691
 Sarpy,Precinct 26,1,United States Representative,REP,Jeff Fortenberry,945
-Sarpy,,1,United States Representative,DEM,Daniel M. Wik,9544
+Sarpy,Countywide,1,United States Representative,DEM,Daniel M. Wik,9544
 Sarpy,Precinct 1,1,United States Representative,DEM,Daniel M. Wik,437
 Sarpy,Precinct 2,1,United States Representative,DEM,Daniel M. Wik,285
 Sarpy,Precinct 3,1,United States Representative,DEM,Daniel M. Wik,491
@@ -13775,7 +13754,7 @@ Sarpy,Precinct 22,1,United States Representative,DEM,Daniel M. Wik,486
 Sarpy,Precinct 24,1,United States Representative,DEM,Daniel M. Wik,238
 Sarpy,Precinct 25,1,United States Representative,DEM,Daniel M. Wik,346
 Sarpy,Precinct 26,1,United States Representative,DEM,Daniel M. Wik,384
-Sarpy,,1,United States Representative,,WRITE-IN,94
+Sarpy,Countywide,1,United States Representative,,WRITE-IN,94
 Sarpy,Precinct 1,1,United States Representative,,WRITE-IN,7
 Sarpy,Precinct 2,1,United States Representative,,WRITE-IN,4
 Sarpy,Precinct 3,1,United States Representative,,WRITE-IN,5
@@ -13799,7 +13778,7 @@ Sarpy,Precinct 22,1,United States Representative,,WRITE-IN,8
 Sarpy,Precinct 24,1,United States Representative,,WRITE-IN,1
 Sarpy,Precinct 25,1,United States Representative,,WRITE-IN,3
 Sarpy,Precinct 26,1,United States Representative,,WRITE-IN,3
-Sarpy,,2,United States Representative,REP,Don Bacon,30675
+Sarpy,Countywide,2,United States Representative,REP,Don Bacon,30675
 Sarpy,Precinct 19,2,United States Representative,REP,Don Bacon,658
 Sarpy,Precinct 21,2,United States Representative,REP,Don Bacon,825
 Sarpy,Precinct 23,2,United States Representative,REP,Don Bacon,1351
@@ -13831,7 +13810,7 @@ Sarpy,Precinct 59,2,United States Representative,REP,Don Bacon,814
 Sarpy,Precinct 60,2,United States Representative,REP,Don Bacon,693
 Sarpy,Precinct 61,2,United States Representative,REP,Don Bacon,1826
 Sarpy,Precinct 62,2,United States Representative,REP,Don Bacon,837
-Sarpy,,2,United States Representative,DEM,Brad Ashford,18372
+Sarpy,Countywide,2,United States Representative,DEM,Brad Ashford,18372
 Sarpy,Precinct 19,2,United States Representative,DEM,Brad Ashford,342
 Sarpy,Precinct 21,2,United States Representative,DEM,Brad Ashford,385
 Sarpy,Precinct 23,2,United States Representative,DEM,Brad Ashford,646
@@ -13863,7 +13842,7 @@ Sarpy,Precinct 59,2,United States Representative,DEM,Brad Ashford,407
 Sarpy,Precinct 60,2,United States Representative,DEM,Brad Ashford,399
 Sarpy,Precinct 61,2,United States Representative,DEM,Brad Ashford,822
 Sarpy,Precinct 62,2,United States Representative,DEM,Brad Ashford,539
-Sarpy,,2,United States Representative,LIB,Steven Laird,1696
+Sarpy,Countywide,2,United States Representative,LIB,Steven Laird,1696
 Sarpy,Precinct 19,2,United States Representative,LIB,Steven Laird,29
 Sarpy,Precinct 21,2,United States Representative,LIB,Steven Laird,41
 Sarpy,Precinct 23,2,United States Representative,LIB,Steven Laird,65
@@ -13895,7 +13874,7 @@ Sarpy,Precinct 59,2,United States Representative,LIB,Steven Laird,46
 Sarpy,Precinct 60,2,United States Representative,LIB,Steven Laird,50
 Sarpy,Precinct 61,2,United States Representative,LIB,Steven Laird,64
 Sarpy,Precinct 62,2,United States Representative,LIB,Steven Laird,62
-Sarpy,,2,United States Representative,,WRITE-IN,34
+Sarpy,Countywide,2,United States Representative,,WRITE-IN,34
 Sarpy,Precinct 19,2,United States Representative,,WRITE-IN,0
 Sarpy,Precinct 21,2,United States Representative,,WRITE-IN,0
 Sarpy,Precinct 23,2,United States Representative,,WRITE-IN,1
@@ -13927,7 +13906,7 @@ Sarpy,Precinct 59,2,United States Representative,,WRITE-IN,0
 Sarpy,Precinct 60,2,United States Representative,,WRITE-IN,1
 Sarpy,Precinct 61,2,United States Representative,,WRITE-IN,1
 Sarpy,Precinct 62,2,United States Representative,,WRITE-IN,2
-Sarpy,,NA,Public Defender,REP,Thomas P. Strigenz,62603
+Sarpy,Countywide,NA,Public Defender,REP,Thomas P. Strigenz,62603
 Sarpy,Precinct 1,,Public Defender,REP,Thomas P. Strigenz,726
 Sarpy,Precinct 2,,Public Defender,REP,Thomas P. Strigenz,774
 Sarpy,Precinct 3,,Public Defender,REP,Thomas P. Strigenz,1162
@@ -13980,7 +13959,7 @@ Sarpy,Precinct 59,,Public Defender,REP,Thomas P. Strigenz,972
 Sarpy,Precinct 60,,Public Defender,REP,Thomas P. Strigenz,919
 Sarpy,Precinct 61,,Public Defender,REP,Thomas P. Strigenz,2155
 Sarpy,Precinct 62,,Public Defender,REP,Thomas P. Strigenz,1190
-Sarpy,,NA,Public Defender,,WRITE-IN,1258
+Sarpy,Countywide,NA,Public Defender,,WRITE-IN,1258
 Sarpy,Precinct 1,,Public Defender,,WRITE-IN,39
 Sarpy,Precinct 2,,Public Defender,,WRITE-IN,17
 Sarpy,Precinct 3,,Public Defender,,WRITE-IN,35
@@ -14033,7 +14012,7 @@ Sarpy,Precinct 59,,Public Defender,,WRITE-IN,13
 Sarpy,Precinct 60,,Public Defender,,WRITE-IN,8
 Sarpy,Precinct 61,,Public Defender,,WRITE-IN,26
 Sarpy,Precinct 62,,Public Defender,,WRITE-IN,18
-Sarpy,,1,Co Comm,REP,Don Kelly,12472
+Sarpy,Countywide,1,Co Comm,REP,Don Kelly,12472
 Sarpy,Precinct 2,1,Co Comm,REP,Don Kelly,238
 Sarpy,Precinct 8,1,Co Comm,REP,Don Kelly,952
 Sarpy,Precinct 9,1,Co Comm,REP,Don Kelly,976
@@ -14046,7 +14025,7 @@ Sarpy,Precinct 24,1,Co Comm,REP,Don Kelly,830
 Sarpy,Precinct 25,1,Co Comm,REP,Don Kelly,863
 Sarpy,Precinct 26,1,Co Comm,REP,Don Kelly,1107
 Sarpy,Precinct 48,1,Co Comm,REP,Don Kelly,837
-Sarpy,,1,Co Comm,,WRITE-IN,281
+Sarpy,Countywide,1,Co Comm,,WRITE-IN,281
 Sarpy,Precinct 2,1,Co Comm,,WRITE-IN,8
 Sarpy,Precinct 8,1,Co Comm,,WRITE-IN,23
 Sarpy,Precinct 9,1,Co Comm,,WRITE-IN,18
@@ -14059,7 +14038,7 @@ Sarpy,Precinct 24,1,Co Comm,,WRITE-IN,21
 Sarpy,Precinct 25,1,Co Comm,,WRITE-IN,19
 Sarpy,Precinct 26,1,Co Comm,,WRITE-IN,27
 Sarpy,Precinct 48,1,Co Comm,,WRITE-IN,16
-Sarpy,,3,Co Comm,REP,Brian Zuger,6692
+Sarpy,Countywide,3,Co Comm,REP,Brian Zuger,6692
 Sarpy,Precinct 1,3,Co Comm,REP,Brian Zuger,405
 Sarpy,Precinct 2,3,Co Comm,REP,Brian Zuger,351
 Sarpy,Precinct 3,3,Co Comm,REP,Brian Zuger,751
@@ -14071,7 +14050,7 @@ Sarpy,Precinct 13,3,Co Comm,REP,Brian Zuger,872
 Sarpy,Precinct 18,3,Co Comm,REP,Brian Zuger,489
 Sarpy,Precinct 20,3,Co Comm,REP,Brian Zuger,768
 Sarpy,Precinct 22,3,Co Comm,REP,Brian Zuger,708
-Sarpy,,3,Co Comm,DEM,Tom Richards,6430
+Sarpy,Countywide,3,Co Comm,DEM,Tom Richards,6430
 Sarpy,Precinct 1,3,Co Comm,DEM,Tom Richards,520
 Sarpy,Precinct 2,3,Co Comm,DEM,Tom Richards,294
 Sarpy,Precinct 3,3,Co Comm,DEM,Tom Richards,651
@@ -14083,7 +14062,7 @@ Sarpy,Precinct 13,3,Co Comm,DEM,Tom Richards,718
 Sarpy,Precinct 18,3,Co Comm,DEM,Tom Richards,593
 Sarpy,Precinct 20,3,Co Comm,DEM,Tom Richards,733
 Sarpy,Precinct 22,3,Co Comm,DEM,Tom Richards,632
-Sarpy,,3,Co Comm,,WRITE-IN,40
+Sarpy,Countywide,3,Co Comm,,WRITE-IN,40
 Sarpy,Precinct 1,3,Co Comm,,WRITE-IN,9
 Sarpy,Precinct 2,3,Co Comm,,WRITE-IN,0
 Sarpy,Precinct 3,3,Co Comm,,WRITE-IN,4
@@ -14095,7 +14074,7 @@ Sarpy,Precinct 13,3,Co Comm,,WRITE-IN,1
 Sarpy,Precinct 18,3,Co Comm,,WRITE-IN,6
 Sarpy,Precinct 20,3,Co Comm,,WRITE-IN,2
 Sarpy,Precinct 22,3,Co Comm,,WRITE-IN,4
-Sarpy,,4,Co Comm,REP,Gary F. Mixan,12755
+Sarpy,Countywide,4,Co Comm,REP,Gary F. Mixan,12755
 Sarpy,Precinct 16,4,Co Comm,REP,Gary F. Mixan,1180
 Sarpy,Precinct 17,4,Co Comm,REP,Gary F. Mixan,1154
 Sarpy,Precinct 19,4,Co Comm,REP,Gary F. Mixan,1727
@@ -14106,7 +14085,7 @@ Sarpy,Precinct 38,4,Co Comm,REP,Gary F. Mixan,1173
 Sarpy,Precinct 40,4,Co Comm,REP,Gary F. Mixan,706
 Sarpy,Precinct 41,4,Co Comm,REP,Gary F. Mixan,1467
 Sarpy,Precinct 42,4,Co Comm,REP,Gary F. Mixan,1212
-Sarpy,,4,Co Comm,,WRITE-IN,282
+Sarpy,Countywide,4,Co Comm,,WRITE-IN,282
 Sarpy,Precinct 16,4,Co Comm,,WRITE-IN,40
 Sarpy,Precinct 17,4,Co Comm,,WRITE-IN,24
 Sarpy,Precinct 19,4,Co Comm,,WRITE-IN,43
@@ -14117,7 +14096,7 @@ Sarpy,Precinct 38,4,Co Comm,,WRITE-IN,22
 Sarpy,Precinct 40,4,Co Comm,,WRITE-IN,18
 Sarpy,Precinct 41,4,Co Comm,,WRITE-IN,26
 Sarpy,Precinct 42,4,Co Comm,,WRITE-IN,27
-Sarpy,,NA,Sarpy County Consolidation,,Yes,61648
+Sarpy,Countywide,NA,Sarpy County Consolidation,,Yes,61648
 Sarpy,Precinct 1,,Sarpy County Consolidation,,Yes,749
 Sarpy,Precinct 2,,Sarpy County Consolidation,,Yes,764
 Sarpy,Precinct 3,,Sarpy County Consolidation,,Yes,1148
@@ -14170,7 +14149,7 @@ Sarpy,Precinct 59,,Sarpy County Consolidation,,Yes,956
 Sarpy,Precinct 60,,Sarpy County Consolidation,,Yes,867
 Sarpy,Precinct 61,,Sarpy County Consolidation,,Yes,2160
 Sarpy,Precinct 62,,Sarpy County Consolidation,,Yes,1079
-Sarpy,,NA,Sarpy County Consolidation,,No,10608
+Sarpy,Countywide,NA,Sarpy County Consolidation,,No,10608
 Sarpy,Precinct 1,,Sarpy County Consolidation,,No,166
 Sarpy,Precinct 2,,Sarpy County Consolidation,,No,131
 Sarpy,Precinct 3,,Sarpy County Consolidation,,No,220
@@ -14223,7 +14202,7 @@ Sarpy,Precinct 59,,Sarpy County Consolidation,,No,165
 Sarpy,Precinct 60,,Sarpy County Consolidation,,No,162
 Sarpy,Precinct 61,,Sarpy County Consolidation,,No,248
 Sarpy,Precinct 62,,Sarpy County Consolidation,,No,234
-Sarpy,,3,Mem of Leg,,Tommy Garrett,7476
+Sarpy,Countywide,3,Mem of Leg,,Tommy Garrett,7476
 Sarpy,Precinct 16,3,Mem of Leg,,Tommy Garrett,592
 Sarpy,Precinct 17,3,Mem of Leg,,Tommy Garrett,580
 Sarpy,Precinct 18,3,Mem of Leg,,Tommy Garrett,470
@@ -14235,7 +14214,7 @@ Sarpy,Precinct 23,3,Mem of Leg,,Tommy Garrett,892
 Sarpy,Precinct 24,3,Mem of Leg,,Tommy Garrett,512
 Sarpy,Precinct 25,3,Mem of Leg,,Tommy Garrett,487
 Sarpy,Precinct 26,3,Mem of Leg,,Tommy Garrett,683
-Sarpy,,3,Mem of Leg,,Carol Blood,7959
+Sarpy,Countywide,3,Mem of Leg,,Carol Blood,7959
 Sarpy,Precinct 16,3,Mem of Leg,,Carol Blood,805
 Sarpy,Precinct 17,3,Mem of Leg,,Carol Blood,767
 Sarpy,Precinct 18,3,Mem of Leg,,Carol Blood,620
@@ -14247,7 +14226,7 @@ Sarpy,Precinct 23,3,Mem of Leg,,Carol Blood,883
 Sarpy,Precinct 24,3,Mem of Leg,,Carol Blood,413
 Sarpy,Precinct 25,3,Mem of Leg,,Carol Blood,489
 Sarpy,Precinct 26,3,Mem of Leg,,Carol Blood,581
-Sarpy,,3,Mem of Leg,,WRITE-IN,53
+Sarpy,Countywide,3,Mem of Leg,,WRITE-IN,53
 Sarpy,Precinct 16,3,Mem of Leg,,WRITE-IN,4
 Sarpy,Precinct 17,3,Mem of Leg,,WRITE-IN,9
 Sarpy,Precinct 18,3,Mem of Leg,,WRITE-IN,1
@@ -14259,7 +14238,7 @@ Sarpy,Precinct 23,3,Mem of Leg,,WRITE-IN,6
 Sarpy,Precinct 24,3,Mem of Leg,,WRITE-IN,4
 Sarpy,Precinct 25,3,Mem of Leg,,WRITE-IN,6
 Sarpy,Precinct 26,3,Mem of Leg,,WRITE-IN,5
-Sarpy,,45,Mem of Leg,,Sue Crawford,8774
+Sarpy,Countywide,45,Mem of Leg,,Sue Crawford,8774
 Sarpy,Precinct 1,45,Mem of Leg,,Sue Crawford,584
 Sarpy,Precinct 2,45,Mem of Leg,,Sue Crawford,502
 Sarpy,Precinct 3,45,Mem of Leg,,Sue Crawford,846
@@ -14273,7 +14252,7 @@ Sarpy,Precinct 10,45,Mem of Leg,,Sue Crawford,452
 Sarpy,Precinct 11,45,Mem of Leg,,Sue Crawford,813
 Sarpy,Precinct 12,45,Mem of Leg,,Sue Crawford,698
 Sarpy,Precinct 13,45,Mem of Leg,,Sue Crawford,860
-Sarpy,,45,Mem of Leg,,Michael J. Cook,6734
+Sarpy,Countywide,45,Mem of Leg,,Michael J. Cook,6734
 Sarpy,Precinct 1,45,Mem of Leg,,Michael J. Cook,329
 Sarpy,Precinct 2,45,Mem of Leg,,Michael J. Cook,425
 Sarpy,Precinct 3,45,Mem of Leg,,Michael J. Cook,536
@@ -14287,7 +14266,7 @@ Sarpy,Precinct 10,45,Mem of Leg,,Michael J. Cook,369
 Sarpy,Precinct 11,45,Mem of Leg,,Michael J. Cook,825
 Sarpy,Precinct 12,45,Mem of Leg,,Michael J. Cook,724
 Sarpy,Precinct 13,45,Mem of Leg,,Michael J. Cook,718
-Sarpy,,45,Mem of Leg,,WRITE-IN,49
+Sarpy,Countywide,45,Mem of Leg,,WRITE-IN,49
 Sarpy,Precinct 1,45,Mem of Leg,,WRITE-IN,7
 Sarpy,Precinct 2,45,Mem of Leg,,WRITE-IN,2
 Sarpy,Precinct 3,45,Mem of Leg,,WRITE-IN,4
@@ -14301,7 +14280,7 @@ Sarpy,Precinct 10,45,Mem of Leg,,WRITE-IN,4
 Sarpy,Precinct 11,45,Mem of Leg,,WRITE-IN,7
 Sarpy,Precinct 12,45,Mem of Leg,,WRITE-IN,2
 Sarpy,Precinct 13,45,Mem of Leg,,WRITE-IN,1
-Sarpy,,49,Mem of Leg,,John Murante,15137
+Sarpy,Countywide,49,Mem of Leg,,John Murante,15137
 Sarpy,Precinct 51,49,Mem of Leg,,John Murante,1709
 Sarpy,Precinct 52,49,Mem of Leg,,John Murante,1616
 Sarpy,Precinct 53,49,Mem of Leg,,John Murante,1343
@@ -14314,7 +14293,7 @@ Sarpy,Precinct 59,49,Mem of Leg,,John Murante,923
 Sarpy,Precinct 60,49,Mem of Leg,,John Murante,872
 Sarpy,Precinct 61,49,Mem of Leg,,John Murante,1956
 Sarpy,Precinct 62,49,Mem of Leg,,John Murante,1080
-Sarpy,,49,Mem of Leg,,WRITE-IN,296
+Sarpy,Countywide,49,Mem of Leg,,WRITE-IN,296
 Sarpy,Precinct 51,49,Mem of Leg,,WRITE-IN,32
 Sarpy,Precinct 52,49,Mem of Leg,,WRITE-IN,31
 Sarpy,Precinct 53,49,Mem of Leg,,WRITE-IN,29
@@ -14327,7 +14306,7 @@ Sarpy,Precinct 59,49,Mem of Leg,,WRITE-IN,14
 Sarpy,Precinct 60,49,Mem of Leg,,WRITE-IN,16
 Sarpy,Precinct 61,49,Mem of Leg,,WRITE-IN,38
 Sarpy,Precinct 62,49,Mem of Leg,,WRITE-IN,12
-Sarpy,,2,State BOE Member,,Lisa Fricke,31384
+Sarpy,Countywide,2,State BOE Member,,Lisa Fricke,31384
 Sarpy,Precinct 2,2,State BOE Member,,Lisa Fricke,180
 Sarpy,Precinct 5,2,State BOE Member,,Lisa Fricke,582
 Sarpy,Precinct 6,2,State BOE Member,,Lisa Fricke,764
@@ -14369,7 +14348,7 @@ Sarpy,Precinct 59,2,State BOE Member,,Lisa Fricke,605
 Sarpy,Precinct 60,2,State BOE Member,,Lisa Fricke,619
 Sarpy,Precinct 61,2,State BOE Member,,Lisa Fricke,1297
 Sarpy,Precinct 62,2,State BOE Member,,Lisa Fricke,770
-Sarpy,,2,State BOE Member,,Glen A. Flint,17111
+Sarpy,Countywide,2,State BOE Member,,Glen A. Flint,17111
 Sarpy,Precinct 2,2,State BOE Member,,Glen A. Flint,80
 Sarpy,Precinct 5,2,State BOE Member,,Glen A. Flint,327
 Sarpy,Precinct 6,2,State BOE Member,,Glen A. Flint,343
@@ -14411,7 +14390,7 @@ Sarpy,Precinct 59,2,State BOE Member,,Glen A. Flint,365
 Sarpy,Precinct 60,2,State BOE Member,,Glen A. Flint,313
 Sarpy,Precinct 61,2,State BOE Member,,Glen A. Flint,755
 Sarpy,Precinct 62,2,State BOE Member,,Glen A. Flint,405
-Sarpy,,2,State BOE Member,,WRITE-IN,261
+Sarpy,Countywide,2,State BOE Member,,WRITE-IN,261
 Sarpy,Precinct 2,2,State BOE Member,,WRITE-IN,2
 Sarpy,Precinct 5,2,State BOE Member,,WRITE-IN,7
 Sarpy,Precinct 6,2,State BOE Member,,WRITE-IN,5
@@ -14453,7 +14432,7 @@ Sarpy,Precinct 59,2,State BOE Member,,WRITE-IN,5
 Sarpy,Precinct 60,2,State BOE Member,,WRITE-IN,4
 Sarpy,Precinct 61,2,State BOE Member,,WRITE-IN,10
 Sarpy,Precinct 62,2,State BOE Member,,WRITE-IN,8
-Sarpy,,4,State BOE Member,,John Witzel,14134
+Sarpy,Countywide,4,State BOE Member,,John Witzel,14134
 Sarpy,Precinct 1,4,State BOE Member,,John Witzel,738
 Sarpy,Precinct 2,4,State BOE Member,,John Witzel,485
 Sarpy,Precinct 3,4,State BOE Member,,John Witzel,1113
@@ -14469,7 +14448,7 @@ Sarpy,Precinct 34,4,State BOE Member,,John Witzel,1212
 Sarpy,Precinct 35,4,State BOE Member,,John Witzel,1012
 Sarpy,Precinct 37,4,State BOE Member,,John Witzel,1732
 Sarpy,Precinct 38,4,State BOE Member,,John Witzel,1108
-Sarpy,,4,State BOE Member,,WRITE-IN,265
+Sarpy,Countywide,4,State BOE Member,,WRITE-IN,265
 Sarpy,Precinct 1,4,State BOE Member,,WRITE-IN,24
 Sarpy,Precinct 2,4,State BOE Member,,WRITE-IN,9
 Sarpy,Precinct 3,4,State BOE Member,,WRITE-IN,15
@@ -14485,7 +14464,7 @@ Sarpy,Precinct 34,4,State BOE Member,,WRITE-IN,16
 Sarpy,Precinct 35,4,State BOE Member,,WRITE-IN,15
 Sarpy,Precinct 37,4,State BOE Member,,WRITE-IN,22
 Sarpy,Precinct 38,4,State BOE Member,,WRITE-IN,14
-Sarpy,,NA,Retain Michael G. Heavican,,Yes,47256
+Sarpy,Countywide,NA,Retain Michael G. Heavican,,Yes,47256
 Sarpy,Precinct 1,,Retain Michael G. Heavican,,Yes,591
 Sarpy,Precinct 2,,Retain Michael G. Heavican,,Yes,592
 Sarpy,Precinct 3,,Retain Michael G. Heavican,,Yes,892
@@ -14538,7 +14517,7 @@ Sarpy,Precinct 59,,Retain Michael G. Heavican,,Yes,725
 Sarpy,Precinct 60,,Retain Michael G. Heavican,,Yes,659
 Sarpy,Precinct 61,,Retain Michael G. Heavican,,Yes,1556
 Sarpy,Precinct 62,,Retain Michael G. Heavican,,Yes,844
-Sarpy,,NA,Retain Michael G. Heavican,,No,19104
+Sarpy,Countywide,NA,Retain Michael G. Heavican,,No,19104
 Sarpy,Precinct 1,,Retain Michael G. Heavican,,No,268
 Sarpy,Precinct 2,,Retain Michael G. Heavican,,No,249
 Sarpy,Precinct 3,,Retain Michael G. Heavican,,No,378
@@ -14591,7 +14570,7 @@ Sarpy,Precinct 59,,Retain Michael G. Heavican,,No,298
 Sarpy,Precinct 60,,Retain Michael G. Heavican,,No,296
 Sarpy,Precinct 61,,Retain Michael G. Heavican,,No,612
 Sarpy,Precinct 62,,Retain Michael G. Heavican,,No,346
-Sarpy,,NA,Retain William B. Cassel,,Yes,10586
+Sarpy,Countywide,NA,Retain William B. Cassel,,Yes,10586
 Sarpy,Precinct 46,,Retain William B. Cassel,,Yes,550
 Sarpy,Precinct 47,,Retain William B. Cassel,,Yes,427
 Sarpy,Precinct 51,,Retain William B. Cassel,,Yes,1326
@@ -14604,7 +14583,7 @@ Sarpy,Precinct 59,,Retain William B. Cassel,,Yes,678
 Sarpy,Precinct 60,,Retain William B. Cassel,,Yes,656
 Sarpy,Precinct 61,,Retain William B. Cassel,,Yes,1483
 Sarpy,Precinct 62,,Retain William B. Cassel,,Yes,274
-Sarpy,,NA,Retain William B. Cassel,,No,4505
+Sarpy,Countywide,NA,Retain William B. Cassel,,No,4505
 Sarpy,Precinct 46,,Retain William B. Cassel,,No,258
 Sarpy,Precinct 47,,Retain William B. Cassel,,No,228
 Sarpy,Precinct 51,,Retain William B. Cassel,,No,510
@@ -14617,7 +14596,7 @@ Sarpy,Precinct 59,,Retain William B. Cassel,,No,314
 Sarpy,Precinct 60,,Retain William B. Cassel,,No,277
 Sarpy,Precinct 61,,Retain William B. Cassel,,No,637
 Sarpy,Precinct 62,,Retain William B. Cassel,,No,144
-Sarpy,,NA,Retain Francie Riedmann Weis,,Yes,10671
+Sarpy,Countywide,NA,Retain Francie Riedmann Weis,,Yes,10671
 Sarpy,Precinct 46,,Retain Francie Riedmann Weis,,Yes,534
 Sarpy,Precinct 47,,Retain Francie Riedmann Weis,,Yes,437
 Sarpy,Precinct 51,,Retain Francie Riedmann Weis,,Yes,1324
@@ -14630,7 +14609,7 @@ Sarpy,Precinct 59,,Retain Francie Riedmann Weis,,Yes,690
 Sarpy,Precinct 60,,Retain Francie Riedmann Weis,,Yes,668
 Sarpy,Precinct 61,,Retain Francie Riedmann Weis,,Yes,1517
 Sarpy,Precinct 62,,Retain Francie Riedmann Weis,,Yes,283
-Sarpy,,NA,Retain Francie Riedmann Weis,,No,4381
+Sarpy,Countywide,NA,Retain Francie Riedmann Weis,,No,4381
 Sarpy,Precinct 46,,Retain Francie Riedmann Weis,,No,272
 Sarpy,Precinct 47,,Retain Francie Riedmann Weis,,No,212
 Sarpy,Precinct 51,,Retain Francie Riedmann Weis,,No,506
@@ -14643,7 +14622,7 @@ Sarpy,Precinct 59,,Retain Francie Riedmann Weis,,No,301
 Sarpy,Precinct 60,,Retain Francie Riedmann Weis,,No,266
 Sarpy,Precinct 61,,Retain Francie Riedmann Weis,,No,608
 Sarpy,Precinct 62,,Retain Francie Riedmann Weis,,No,136
-Sarpy,,NA,Retain Daniel R. Fridrich,,Yes,46750
+Sarpy,Countywide,NA,Retain Daniel R. Fridrich,,Yes,46750
 Sarpy,Precinct 1,,Retain Daniel R. Fridrich,,Yes,600
 Sarpy,Precinct 2,,Retain Daniel R. Fridrich,,Yes,584
 Sarpy,Precinct 3,,Retain Daniel R. Fridrich,,Yes,907
@@ -14696,7 +14675,7 @@ Sarpy,Precinct 59,,Retain Daniel R. Fridrich,,Yes,671
 Sarpy,Precinct 60,,Retain Daniel R. Fridrich,,Yes,651
 Sarpy,Precinct 61,,Retain Daniel R. Fridrich,,Yes,1472
 Sarpy,Precinct 62,,Retain Daniel R. Fridrich,,Yes,877
-Sarpy,,NA,Retain Daniel R. Fridrich,,No,17814
+Sarpy,Countywide,NA,Retain Daniel R. Fridrich,,No,17814
 Sarpy,Precinct 1,,Retain Daniel R. Fridrich,,No,250
 Sarpy,Precinct 2,,Retain Daniel R. Fridrich,,No,236
 Sarpy,Precinct 3,,Retain Daniel R. Fridrich,,No,345
@@ -14749,7 +14728,7 @@ Sarpy,Precinct 59,,Retain Daniel R. Fridrich,,No,304
 Sarpy,Precinct 60,,Retain Daniel R. Fridrich,,No,265
 Sarpy,Precinct 61,,Retain Daniel R. Fridrich,,No,599
 Sarpy,Precinct 62,,Retain Daniel R. Fridrich,,No,292
-Sarpy,,NA,Retain John R. Hoffert,,Yes,46378
+Sarpy,Countywide,NA,Retain John R. Hoffert,,Yes,46378
 Sarpy,Precinct 1,,Retain John R. Hoffert,,Yes,582
 Sarpy,Precinct 2,,Retain John R. Hoffert,,Yes,599
 Sarpy,Precinct 3,,Retain John R. Hoffert,,Yes,899
@@ -14802,7 +14781,7 @@ Sarpy,Precinct 59,,Retain John R. Hoffert,,Yes,670
 Sarpy,Precinct 60,,Retain John R. Hoffert,,Yes,646
 Sarpy,Precinct 61,,Retain John R. Hoffert,,Yes,1456
 Sarpy,Precinct 62,,Retain John R. Hoffert,,Yes,862
-Sarpy,,NA,Retain John R. Hoffert,,No,17986
+Sarpy,Countywide,NA,Retain John R. Hoffert,,No,17986
 Sarpy,Precinct 1,,Retain John R. Hoffert,,No,268
 Sarpy,Precinct 2,,Retain John R. Hoffert,,No,228
 Sarpy,Precinct 3,,Retain John R. Hoffert,,No,351
@@ -14855,7 +14834,7 @@ Sarpy,Precinct 59,,Retain John R. Hoffert,,No,297
 Sarpy,Precinct 60,,Retain John R. Hoffert,,No,261
 Sarpy,Precinct 61,,Retain John R. Hoffert,,No,612
 Sarpy,Precinct 62,,Retain John R. Hoffert,,No,308
-Sarpy,,NA,Retain James R. Coe,,Yes,45383
+Sarpy,Countywide,NA,Retain James R. Coe,,Yes,45383
 Sarpy,Precinct 1,,Retain James R. Coe,,Yes,583
 Sarpy,Precinct 2,,Retain James R. Coe,,Yes,563
 Sarpy,Precinct 3,,Retain James R. Coe,,Yes,885
@@ -14908,7 +14887,7 @@ Sarpy,Precinct 59,,Retain James R. Coe,,Yes,660
 Sarpy,Precinct 60,,Retain James R. Coe,,Yes,629
 Sarpy,Precinct 61,,Retain James R. Coe,,Yes,1438
 Sarpy,Precinct 62,,Retain James R. Coe,,Yes,847
-Sarpy,,NA,Retain James R. Coe,,No,18706
+Sarpy,Countywide,NA,Retain James R. Coe,,No,18706
 Sarpy,Precinct 1,,Retain James R. Coe,,No,259
 Sarpy,Precinct 2,,Retain James R. Coe,,No,246
 Sarpy,Precinct 3,,Retain James R. Coe,,No,360
@@ -14961,7 +14940,7 @@ Sarpy,Precinct 59,,Retain James R. Coe,,No,304
 Sarpy,Precinct 60,,Retain James R. Coe,,No,277
 Sarpy,Precinct 61,,Retain James R. Coe,,No,624
 Sarpy,Precinct 62,,Retain James R. Coe,,No,314
-Sarpy,,NA,Retain Robert C. Wester,,Yes,45392
+Sarpy,Countywide,NA,Retain Robert C. Wester,,Yes,45392
 Sarpy,Precinct 1,,Retain Robert C. Wester,,Yes,557
 Sarpy,Precinct 2,,Retain Robert C. Wester,,Yes,575
 Sarpy,Precinct 3,,Retain Robert C. Wester,,Yes,879
@@ -15014,7 +14993,7 @@ Sarpy,Precinct 59,,Retain Robert C. Wester,,Yes,655
 Sarpy,Precinct 60,,Retain Robert C. Wester,,Yes,610
 Sarpy,Precinct 61,,Retain Robert C. Wester,,Yes,1416
 Sarpy,Precinct 62,,Retain Robert C. Wester,,Yes,841
-Sarpy,,NA,Retain Robert C. Wester,,No,19043
+Sarpy,Countywide,NA,Retain Robert C. Wester,,No,19043
 Sarpy,Precinct 1,,Retain Robert C. Wester,,No,287
 Sarpy,Precinct 2,,Retain Robert C. Wester,,No,245
 Sarpy,Precinct 3,,Retain Robert C. Wester,,No,364
@@ -15067,17 +15046,17 @@ Sarpy,Precinct 59,,Retain Robert C. Wester,,No,303
 Sarpy,Precinct 60,,Retain Robert C. Wester,,No,302
 Sarpy,Precinct 61,,Retain Robert C. Wester,,No,646
 Sarpy,Precinct 62,,Retain Robert C. Wester,,No,329
-Sarpy,,1,Govs Bd Mem Metro CC,,Linda McDermitt,5173
+Sarpy,Countywide,1,Govs Bd Mem Metro CC,,Linda McDermitt,5173
 Sarpy,Precinct 51,1,Govs Bd Mem Metro CC,,Linda McDermitt,1712
 Sarpy,Precinct 52,1,Govs Bd Mem Metro CC,,Linda McDermitt,1614
 Sarpy,Precinct 53,1,Govs Bd Mem Metro CC,,Linda McDermitt,1383
 Sarpy,Precinct 54,1,Govs Bd Mem Metro CC,,Linda McDermitt,464
-Sarpy,,1,Govs Bd Mem Metro CC,,WRITE-IN,73
+Sarpy,Countywide,1,Govs Bd Mem Metro CC,,WRITE-IN,73
 Sarpy,Precinct 51,1,Govs Bd Mem Metro CC,,WRITE-IN,26
 Sarpy,Precinct 52,1,Govs Bd Mem Metro CC,,WRITE-IN,18
 Sarpy,Precinct 53,1,Govs Bd Mem Metro CC,,WRITE-IN,23
 Sarpy,Precinct 54,1,Govs Bd Mem Metro CC,,WRITE-IN,6
-Sarpy,,5,Govs Bd Mem Metro CC,,Michelle Nekuda,34181
+Sarpy,Countywide,5,Govs Bd Mem Metro CC,,Michelle Nekuda,34181
 Sarpy,Precinct 1,5,Govs Bd Mem Metro CC,,Michelle Nekuda,477
 Sarpy,Precinct 2,5,Govs Bd Mem Metro CC,,Michelle Nekuda,435
 Sarpy,Precinct 3,5,Govs Bd Mem Metro CC,,Michelle Nekuda,748
@@ -15127,7 +15106,7 @@ Sarpy,Precinct 59,5,Govs Bd Mem Metro CC,,Michelle Nekuda,504
 Sarpy,Precinct 60,5,Govs Bd Mem Metro CC,,Michelle Nekuda,509
 Sarpy,Precinct 61,5,Govs Bd Mem Metro CC,,Michelle Nekuda,1109
 Sarpy,Precinct 62,5,Govs Bd Mem Metro CC,,Michelle Nekuda,701
-Sarpy,,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,20665
+Sarpy,Countywide,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,20665
 Sarpy,Precinct 1,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,323
 Sarpy,Precinct 2,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,346
 Sarpy,Precinct 3,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,414
@@ -15177,7 +15156,7 @@ Sarpy,Precinct 59,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,381
 Sarpy,Precinct 60,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,331
 Sarpy,Precinct 61,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,776
 Sarpy,Precinct 62,5,Govs Bd Mem Metro CC,,Bernard F. Barrett,404
-Sarpy,,5,Govs Bd Mem Metro CC,,WRITE-IN,419
+Sarpy,Countywide,5,Govs Bd Mem Metro CC,,WRITE-IN,419
 Sarpy,Precinct 1,5,Govs Bd Mem Metro CC,,WRITE-IN,14
 Sarpy,Precinct 2,5,Govs Bd Mem Metro CC,,WRITE-IN,5
 Sarpy,Precinct 3,5,Govs Bd Mem Metro CC,,WRITE-IN,10
@@ -15227,7 +15206,7 @@ Sarpy,Precinct 59,5,Govs Bd Mem Metro CC,,WRITE-IN,6
 Sarpy,Precinct 60,5,Govs Bd Mem Metro CC,,WRITE-IN,3
 Sarpy,Precinct 61,5,Govs Bd Mem Metro CC,,WRITE-IN,11
 Sarpy,Precinct 62,5,Govs Bd Mem Metro CC,,WRITE-IN,10
-Sarpy,,4,Douglas/Sarpy LCCC,,Allen Hager,7164
+Sarpy,Countywide,4,Douglas/Sarpy LCCC,,Allen Hager,7164
 Sarpy,Precinct 51,4,Douglas/Sarpy LCCC,,Allen Hager,1073
 Sarpy,Precinct 52,4,Douglas/Sarpy LCCC,,Allen Hager,446
 Sarpy,Precinct 53,4,Douglas/Sarpy LCCC,,Allen Hager,1331
@@ -15235,7 +15214,7 @@ Sarpy,Precinct 54,4,Douglas/Sarpy LCCC,,Allen Hager,1278
 Sarpy,Precinct 55,4,Douglas/Sarpy LCCC,,Allen Hager,1184
 Sarpy,Precinct 56,4,Douglas/Sarpy LCCC,,Allen Hager,958
 Sarpy,Precinct 57,4,Douglas/Sarpy LCCC,,Allen Hager,894
-Sarpy,,4,Douglas/Sarpy LCCC,,WRITE-IN,145
+Sarpy,Countywide,4,Douglas/Sarpy LCCC,,WRITE-IN,145
 Sarpy,Precinct 51,4,Douglas/Sarpy LCCC,,WRITE-IN,24
 Sarpy,Precinct 52,4,Douglas/Sarpy LCCC,,WRITE-IN,14
 Sarpy,Precinct 53,4,Douglas/Sarpy LCCC,,WRITE-IN,20
@@ -15243,7 +15222,7 @@ Sarpy,Precinct 54,4,Douglas/Sarpy LCCC,,WRITE-IN,27
 Sarpy,Precinct 55,4,Douglas/Sarpy LCCC,,WRITE-IN,19
 Sarpy,Precinct 56,4,Douglas/Sarpy LCCC,,WRITE-IN,20
 Sarpy,Precinct 57,4,Douglas/Sarpy LCCC,,WRITE-IN,21
-Sarpy,,6,Douglas/Sarpy LCCC,,Mike Avery,13049
+Sarpy,Countywide,6,Douglas/Sarpy LCCC,,Mike Avery,13049
 Sarpy,Precinct 11,6,Douglas/Sarpy LCCC,,Mike Avery,40
 Sarpy,Precinct 12,6,Douglas/Sarpy LCCC,,Mike Avery,181
 Sarpy,Precinct 19,6,Douglas/Sarpy LCCC,,Mike Avery,432
@@ -15276,7 +15255,7 @@ Sarpy,Precinct 59,6,Douglas/Sarpy LCCC,,Mike Avery,523
 Sarpy,Precinct 60,6,Douglas/Sarpy LCCC,,Mike Avery,461
 Sarpy,Precinct 61,6,Douglas/Sarpy LCCC,,Mike Avery,935
 Sarpy,Precinct 62,6,Douglas/Sarpy LCCC,,Mike Avery,423
-Sarpy,,6,Douglas/Sarpy LCCC,,Sherri Shackelford,7036
+Sarpy,Countywide,6,Douglas/Sarpy LCCC,,Sherri Shackelford,7036
 Sarpy,Precinct 11,6,Douglas/Sarpy LCCC,,Sherri Shackelford,24
 Sarpy,Precinct 12,6,Douglas/Sarpy LCCC,,Sherri Shackelford,135
 Sarpy,Precinct 19,6,Douglas/Sarpy LCCC,,Sherri Shackelford,231
@@ -15309,7 +15288,7 @@ Sarpy,Precinct 59,6,Douglas/Sarpy LCCC,,Sherri Shackelford,146
 Sarpy,Precinct 60,6,Douglas/Sarpy LCCC,,Sherri Shackelford,174
 Sarpy,Precinct 61,6,Douglas/Sarpy LCCC,,Sherri Shackelford,406
 Sarpy,Precinct 62,6,Douglas/Sarpy LCCC,,Sherri Shackelford,240
-Sarpy,,6,Douglas/Sarpy LCCC,,Jill Woodward,11402
+Sarpy,Countywide,6,Douglas/Sarpy LCCC,,Jill Woodward,11402
 Sarpy,Precinct 11,6,Douglas/Sarpy LCCC,,Jill Woodward,44
 Sarpy,Precinct 12,6,Douglas/Sarpy LCCC,,Jill Woodward,190
 Sarpy,Precinct 19,6,Douglas/Sarpy LCCC,,Jill Woodward,372
@@ -15342,7 +15321,7 @@ Sarpy,Precinct 59,6,Douglas/Sarpy LCCC,,Jill Woodward,319
 Sarpy,Precinct 60,6,Douglas/Sarpy LCCC,,Jill Woodward,271
 Sarpy,Precinct 61,6,Douglas/Sarpy LCCC,,Jill Woodward,664
 Sarpy,Precinct 62,6,Douglas/Sarpy LCCC,,Jill Woodward,432
-Sarpy,,6,Douglas/Sarpy LCCC,,WRITE-IN,234
+Sarpy,Countywide,6,Douglas/Sarpy LCCC,,WRITE-IN,234
 Sarpy,Precinct 11,6,Douglas/Sarpy LCCC,,WRITE-IN,0
 Sarpy,Precinct 12,6,Douglas/Sarpy LCCC,,WRITE-IN,5
 Sarpy,Precinct 19,6,Douglas/Sarpy LCCC,,WRITE-IN,6
@@ -15375,22 +15354,22 @@ Sarpy,Precinct 59,6,Douglas/Sarpy LCCC,,WRITE-IN,6
 Sarpy,Precinct 60,6,Douglas/Sarpy LCCC,,WRITE-IN,6
 Sarpy,Precinct 61,6,Douglas/Sarpy LCCC,,WRITE-IN,13
 Sarpy,Precinct 62,6,Douglas/Sarpy LCCC,,WRITE-IN,7
-Sarpy,,9,Dir Papio NRD,,Patrick Bonnett,2575
+Sarpy,Countywide,9,Dir Papio NRD,,Patrick Bonnett,2575
 Sarpy,Precinct 51,9,Dir Papio NRD,,Patrick Bonnett,782
 Sarpy,Precinct 52,9,Dir Papio NRD,,Patrick Bonnett,687
 Sarpy,Precinct 54,9,Dir Papio NRD,,Patrick Bonnett,608
 Sarpy,Precinct 56,9,Dir Papio NRD,,Patrick Bonnett,498
-Sarpy,,9,Dir Papio NRD,,Mark Gruenewald,2848
+Sarpy,Countywide,9,Dir Papio NRD,,Mark Gruenewald,2848
 Sarpy,Precinct 51,9,Dir Papio NRD,,Mark Gruenewald,806
 Sarpy,Precinct 52,9,Dir Papio NRD,,Mark Gruenewald,848
 Sarpy,Precinct 54,9,Dir Papio NRD,,Mark Gruenewald,686
 Sarpy,Precinct 56,9,Dir Papio NRD,,Mark Gruenewald,508
-Sarpy,,9,Dir Papio NRD,,WRITE-IN,78
+Sarpy,Countywide,9,Dir Papio NRD,,WRITE-IN,78
 Sarpy,Precinct 51,9,Dir Papio NRD,,WRITE-IN,29
 Sarpy,Precinct 52,9,Dir Papio NRD,,WRITE-IN,18
 Sarpy,Precinct 54,9,Dir Papio NRD,,WRITE-IN,17
 Sarpy,Precinct 56,9,Dir Papio NRD,,WRITE-IN,14
-Sarpy,,11,Dir Papio NRD,,Ron Woodle,10846
+Sarpy,Countywide,11,Dir Papio NRD,,Ron Woodle,10846
 Sarpy,Precinct 1,11,Dir Papio NRD,,Ron Woodle,315
 Sarpy,Precinct 2,11,Dir Papio NRD,,Ron Woodle,420
 Sarpy,Precinct 3,11,Dir Papio NRD,,Ron Woodle,516
@@ -15413,7 +15392,7 @@ Sarpy,Precinct 23,11,Dir Papio NRD,,Ron Woodle,676
 Sarpy,Precinct 24,11,Dir Papio NRD,,Ron Woodle,325
 Sarpy,Precinct 25,11,Dir Papio NRD,,Ron Woodle,393
 Sarpy,Precinct 26,11,Dir Papio NRD,,Ron Woodle,416
-Sarpy,,11,Dir Papio NRD,,John B. Wiese,11970
+Sarpy,Countywide,11,Dir Papio NRD,,John B. Wiese,11970
 Sarpy,Precinct 1,11,Dir Papio NRD,,John B. Wiese,461
 Sarpy,Precinct 2,11,Dir Papio NRD,,John B. Wiese,363
 Sarpy,Precinct 3,11,Dir Papio NRD,,John B. Wiese,610
@@ -15436,7 +15415,7 @@ Sarpy,Precinct 23,11,Dir Papio NRD,,John B. Wiese,777
 Sarpy,Precinct 24,11,Dir Papio NRD,,John B. Wiese,423
 Sarpy,Precinct 25,11,Dir Papio NRD,,John B. Wiese,429
 Sarpy,Precinct 26,11,Dir Papio NRD,,John B. Wiese,612
-Sarpy,,11,Dir Papio NRD,,WRITE-IN,195
+Sarpy,Countywide,11,Dir Papio NRD,,WRITE-IN,195
 Sarpy,Precinct 1,11,Dir Papio NRD,,WRITE-IN,14
 Sarpy,Precinct 2,11,Dir Papio NRD,,WRITE-IN,5
 Sarpy,Precinct 3,11,Dir Papio NRD,,WRITE-IN,14
@@ -15459,7 +15438,7 @@ Sarpy,Precinct 23,11,Dir Papio NRD,,WRITE-IN,7
 Sarpy,Precinct 24,11,Dir Papio NRD,,WRITE-IN,7
 Sarpy,Precinct 25,11,Dir Papio NRD,,WRITE-IN,9
 Sarpy,Precinct 26,11,Dir Papio NRD,,WRITE-IN,12
-Sarpy,,4,Dir OPPD,,Fred J. Ulrich,11059
+Sarpy,Countywide,4,Dir OPPD,,Fred J. Ulrich,11059
 Sarpy,Precinct 11,4,Dir OPPD,,Fred J. Ulrich,658
 Sarpy,Precinct 12,4,Dir OPPD,,Fred J. Ulrich,467
 Sarpy,Precinct 24,4,Dir OPPD,,Fred J. Ulrich,369
@@ -15480,7 +15459,7 @@ Sarpy,Precinct 59,4,Dir OPPD,,Fred J. Ulrich,434
 Sarpy,Precinct 60,4,Dir OPPD,,Fred J. Ulrich,381
 Sarpy,Precinct 61,4,Dir OPPD,,Fred J. Ulrich,920
 Sarpy,Precinct 62,4,Dir OPPD,,Fred J. Ulrich,505
-Sarpy,,4,Dir OPPD,,Rick Yoder,13383
+Sarpy,Countywide,4,Dir OPPD,,Rick Yoder,13383
 Sarpy,Precinct 11,4,Dir OPPD,,Rick Yoder,766
 Sarpy,Precinct 12,4,Dir OPPD,,Rick Yoder,776
 Sarpy,Precinct 24,4,Dir OPPD,,Rick Yoder,390
@@ -15501,7 +15480,7 @@ Sarpy,Precinct 59,4,Dir OPPD,,Rick Yoder,517
 Sarpy,Precinct 60,4,Dir OPPD,,Rick Yoder,503
 Sarpy,Precinct 61,4,Dir OPPD,,Rick Yoder,1042
 Sarpy,Precinct 62,4,Dir OPPD,,Rick Yoder,627
-Sarpy,,4,Dir OPPD,,WRITE-IN,176
+Sarpy,Countywide,4,Dir OPPD,,WRITE-IN,176
 Sarpy,Precinct 11,4,Dir OPPD,,WRITE-IN,6
 Sarpy,Precinct 12,4,Dir OPPD,,WRITE-IN,12
 Sarpy,Precinct 24,4,Dir OPPD,,WRITE-IN,7
@@ -15522,7 +15501,7 @@ Sarpy,Precinct 59,4,Dir OPPD,,WRITE-IN,4
 Sarpy,Precinct 60,4,Dir OPPD,,WRITE-IN,5
 Sarpy,Precinct 61,4,Dir OPPD,,WRITE-IN,13
 Sarpy,Precinct 62,4,Dir OPPD,,WRITE-IN,8
-Sarpy,,NA,Dir MUD At-Lg,,Jack Frost,18275
+Sarpy,Countywide,NA,Dir MUD At-Lg,,Jack Frost,18275
 Sarpy,Precinct 1,,Dir MUD At-Lg,,Jack Frost,344
 Sarpy,Precinct 2,,Dir MUD At-Lg,,Jack Frost,369
 Sarpy,Precinct 3,,Dir MUD At-Lg,,Jack Frost,578
@@ -15564,7 +15543,7 @@ Sarpy,Precinct 56,,Dir MUD At-Lg,,Jack Frost,514
 Sarpy,Precinct 57,,Dir MUD At-Lg,,Jack Frost,509
 Sarpy,Precinct 61,,Dir MUD At-Lg,,Jack Frost,67
 Sarpy,Precinct 62,,Dir MUD At-Lg,,Jack Frost,96
-Sarpy,,NA,Dir MUD At-Lg,,Krystal Gabel,17496
+Sarpy,Countywide,NA,Dir MUD At-Lg,,Krystal Gabel,17496
 Sarpy,Precinct 1,,Dir MUD At-Lg,,Krystal Gabel,347
 Sarpy,Precinct 2,,Dir MUD At-Lg,,Krystal Gabel,348
 Sarpy,Precinct 3,,Dir MUD At-Lg,,Krystal Gabel,543
@@ -15606,7 +15585,7 @@ Sarpy,Precinct 56,,Dir MUD At-Lg,,Krystal Gabel,469
 Sarpy,Precinct 57,,Dir MUD At-Lg,,Krystal Gabel,443
 Sarpy,Precinct 61,,Dir MUD At-Lg,,Krystal Gabel,85
 Sarpy,Precinct 62,,Dir MUD At-Lg,,Krystal Gabel,88
-Sarpy,,NA,Dir MUD At-Lg,,Mike McGowan,16493
+Sarpy,Countywide,NA,Dir MUD At-Lg,,Mike McGowan,16493
 Sarpy,Precinct 1,,Dir MUD At-Lg,,Mike McGowan,269
 Sarpy,Precinct 2,,Dir MUD At-Lg,,Mike McGowan,326
 Sarpy,Precinct 3,,Dir MUD At-Lg,,Mike McGowan,479
@@ -15648,7 +15627,7 @@ Sarpy,Precinct 56,,Dir MUD At-Lg,,Mike McGowan,447
 Sarpy,Precinct 57,,Dir MUD At-Lg,,Mike McGowan,401
 Sarpy,Precinct 61,,Dir MUD At-Lg,,Mike McGowan,75
 Sarpy,Precinct 62,,Dir MUD At-Lg,,Mike McGowan,66
-Sarpy,,NA,Dir MUD At-Lg,,Tom Wurtz,15781
+Sarpy,Countywide,NA,Dir MUD At-Lg,,Tom Wurtz,15781
 Sarpy,Precinct 1,,Dir MUD At-Lg,,Tom Wurtz,347
 Sarpy,Precinct 2,,Dir MUD At-Lg,,Tom Wurtz,322
 Sarpy,Precinct 3,,Dir MUD At-Lg,,Tom Wurtz,422
@@ -15690,7 +15669,7 @@ Sarpy,Precinct 56,,Dir MUD At-Lg,,Tom Wurtz,421
 Sarpy,Precinct 57,,Dir MUD At-Lg,,Tom Wurtz,359
 Sarpy,Precinct 61,,Dir MUD At-Lg,,Tom Wurtz,65
 Sarpy,Precinct 62,,Dir MUD At-Lg,,Tom Wurtz,79
-Sarpy,,NA,Dir MUD At-Lg,,WRITE-IN,414
+Sarpy,Countywide,NA,Dir MUD At-Lg,,WRITE-IN,414
 Sarpy,Precinct 1,,Dir MUD At-Lg,,WRITE-IN,18
 Sarpy,Precinct 2,,Dir MUD At-Lg,,WRITE-IN,7
 Sarpy,Precinct 3,,Dir MUD At-Lg,,WRITE-IN,14
@@ -15732,11 +15711,11 @@ Sarpy,Precinct 56,,Dir MUD At-Lg,,WRITE-IN,15
 Sarpy,Precinct 57,,Dir MUD At-Lg,,WRITE-IN,12
 Sarpy,Precinct 61,,Dir MUD At-Lg,,WRITE-IN,2
 Sarpy,Precinct 62,,Dir MUD At-Lg,,WRITE-IN,1
-Sarpy,,4,ESU No. 2,,George J. Robertson,0
+Sarpy,Countywide,4,ESU No. 2,,George J. Robertson,0
 Sarpy,Precinct 46,4,ESU No. 2,,George J. Robertson,0
-Sarpy,,4,ESU No. 2,,WRITE-IN,0
+Sarpy,Countywide,4,ESU No. 2,,WRITE-IN,0
 Sarpy,Precinct 46,4,ESU No. 2,,WRITE-IN,0
-Sarpy,,4,ESU No. 3,,Mary Scarborough,9582
+Sarpy,Countywide,4,ESU No. 3,,Mary Scarborough,9582
 Sarpy,Precinct 19,4,ESU No. 3,,Mary Scarborough,15
 Sarpy,Precinct 31,4,ESU No. 3,,Mary Scarborough,1744
 Sarpy,Precinct 32,4,ESU No. 3,,Mary Scarborough,872
@@ -15746,7 +15725,7 @@ Sarpy,Precinct 35,4,ESU No. 3,,Mary Scarborough,994
 Sarpy,Precinct 36,4,ESU No. 3,,Mary Scarborough,1011
 Sarpy,Precinct 37,4,ESU No. 3,,Mary Scarborough,1648
 Sarpy,Precinct 38,4,ESU No. 3,,Mary Scarborough,1066
-Sarpy,,4,ESU No. 3,,WRITE-IN,123
+Sarpy,Countywide,4,ESU No. 3,,WRITE-IN,123
 Sarpy,Precinct 19,4,ESU No. 3,,WRITE-IN,0
 Sarpy,Precinct 31,4,ESU No. 3,,WRITE-IN,23
 Sarpy,Precinct 32,4,ESU No. 3,,WRITE-IN,15
@@ -15756,7 +15735,7 @@ Sarpy,Precinct 35,4,ESU No. 3,,WRITE-IN,11
 Sarpy,Precinct 36,4,ESU No. 3,,WRITE-IN,11
 Sarpy,Precinct 37,4,ESU No. 3,,WRITE-IN,17
 Sarpy,Precinct 38,4,ESU No. 3,,WRITE-IN,10
-Sarpy,,6,ESU No. 3,,Alan Moore,8984
+Sarpy,Countywide,6,ESU No. 3,,Alan Moore,8984
 Sarpy,Precinct 19,6,ESU No. 3,,Alan Moore,984
 Sarpy,Precinct 21,6,ESU No. 3,,Alan Moore,1398
 Sarpy,Precinct 39,6,ESU No. 3,,Alan Moore,1112
@@ -15766,7 +15745,7 @@ Sarpy,Precinct 42,6,ESU No. 3,,Alan Moore,1110
 Sarpy,Precinct 56,6,ESU No. 3,,Alan Moore,956
 Sarpy,Precinct 57,6,ESU No. 3,,Alan Moore,458
 Sarpy,Precinct 62,6,ESU No. 3,,Alan Moore,648
-Sarpy,,6,ESU No. 3,,WRITE-IN,122
+Sarpy,Countywide,6,ESU No. 3,,WRITE-IN,122
 Sarpy,Precinct 19,6,ESU No. 3,,WRITE-IN,14
 Sarpy,Precinct 21,6,ESU No. 3,,WRITE-IN,16
 Sarpy,Precinct 39,6,ESU No. 3,,WRITE-IN,13
@@ -15776,7 +15755,7 @@ Sarpy,Precinct 42,6,ESU No. 3,,WRITE-IN,18
 Sarpy,Precinct 56,6,ESU No. 3,,WRITE-IN,10
 Sarpy,Precinct 57,6,ESU No. 3,,WRITE-IN,9
 Sarpy,Precinct 62,6,ESU No. 3,,WRITE-IN,5
-Sarpy,,8,ESU No. 3,,Ron Pearson,14601
+Sarpy,Countywide,8,ESU No. 3,,Ron Pearson,14601
 Sarpy,Precinct 2,8,ESU No. 3,,Ron Pearson,710
 Sarpy,Precinct 3,8,ESU No. 3,,Ron Pearson,1078
 Sarpy,Precinct 4,8,ESU No. 3,,Ron Pearson,908
@@ -15794,7 +15773,7 @@ Sarpy,Precinct 22,8,ESU No. 3,,Ron Pearson,1041
 Sarpy,Precinct 24,8,ESU No. 3,,Ron Pearson,704
 Sarpy,Precinct 25,8,ESU No. 3,,Ron Pearson,775
 Sarpy,Precinct 26,8,ESU No. 3,,Ron Pearson,999
-Sarpy,,8,ESU No. 3,,WRITE-IN,252
+Sarpy,Countywide,8,ESU No. 3,,WRITE-IN,252
 Sarpy,Precinct 2,8,ESU No. 3,,WRITE-IN,15
 Sarpy,Precinct 3,8,ESU No. 3,,WRITE-IN,21
 Sarpy,Precinct 4,8,ESU No. 3,,WRITE-IN,21
@@ -15812,21 +15791,21 @@ Sarpy,Precinct 22,8,ESU No. 3,,WRITE-IN,20
 Sarpy,Precinct 24,8,ESU No. 3,,WRITE-IN,10
 Sarpy,Precinct 25,8,ESU No. 3,,WRITE-IN,19
 Sarpy,Precinct 26,8,ESU No. 3,,WRITE-IN,19
-Sarpy,,1,Ashland-Greenwood Sch,,Suzanne Sapp,0
+Sarpy,Countywide,1,Ashland-Greenwood Sch,,Suzanne Sapp,0
 Sarpy,Precinct 46,1,Ashland-Greenwood Sch,,Suzanne Sapp,0
-Sarpy,,1,Ashland-Greenwood Sch,,David Nygren,0
+Sarpy,Countywide,1,Ashland-Greenwood Sch,,David Nygren,0
 Sarpy,Precinct 46,1,Ashland-Greenwood Sch,,David Nygren,0
-Sarpy,,1,Ashland-Greenwood Sch,,Kevin Garner,0
+Sarpy,Countywide,1,Ashland-Greenwood Sch,,Kevin Garner,0
 Sarpy,Precinct 46,1,Ashland-Greenwood Sch,,Kevin Garner,0
-Sarpy,,1,Ashland-Greenwood Sch,,Jerry Wall,0
+Sarpy,Countywide,1,Ashland-Greenwood Sch,,Jerry Wall,0
 Sarpy,Precinct 46,1,Ashland-Greenwood Sch,,Jerry Wall,0
-Sarpy,,1,Ashland-Greenwood Sch,,Eric Beranek,0
+Sarpy,Countywide,1,Ashland-Greenwood Sch,,Eric Beranek,0
 Sarpy,Precinct 46,1,Ashland-Greenwood Sch,,Eric Beranek,0
-Sarpy,,1,Ashland-Greenwood Sch,,Angela Greise,0
+Sarpy,Countywide,1,Ashland-Greenwood Sch,,Angela Greise,0
 Sarpy,Precinct 46,1,Ashland-Greenwood Sch,,Angela Greise,0
-Sarpy,,1,Ashland-Greenwood Sch,,WRITE-IN,0
+Sarpy,Countywide,1,Ashland-Greenwood Sch,,WRITE-IN,0
 Sarpy,Precinct 46,1,Ashland-Greenwood Sch,,WRITE-IN,0
-Sarpy,,NA,BPS Bd Member,,John L. Carozza,5483
+Sarpy,Countywide,NA,BPS Bd Member,,John L. Carozza,5483
 Sarpy,Precinct 2,,BPS Bd Member,,John L. Carozza,254
 Sarpy,Precinct 3,,BPS Bd Member,,John L. Carozza,372
 Sarpy,Precinct 4,,BPS Bd Member,,John L. Carozza,291
@@ -15845,7 +15824,7 @@ Sarpy,Precinct 22,,BPS Bd Member,,John L. Carozza,135
 Sarpy,Precinct 24,,BPS Bd Member,,John L. Carozza,270
 Sarpy,Precinct 25,,BPS Bd Member,,John L. Carozza,298
 Sarpy,Precinct 26,,BPS Bd Member,,John L. Carozza,437
-Sarpy,,NA,BPS Bd Member,,Doug Cook,9153
+Sarpy,Countywide,NA,BPS Bd Member,,Doug Cook,9153
 Sarpy,Precinct 2,,BPS Bd Member,,Doug Cook,505
 Sarpy,Precinct 3,,BPS Bd Member,,Doug Cook,664
 Sarpy,Precinct 4,,BPS Bd Member,,Doug Cook,617
@@ -15864,7 +15843,7 @@ Sarpy,Precinct 22,,BPS Bd Member,,Doug Cook,259
 Sarpy,Precinct 24,,BPS Bd Member,,Doug Cook,432
 Sarpy,Precinct 25,,BPS Bd Member,,Doug Cook,483
 Sarpy,Precinct 26,,BPS Bd Member,,Doug Cook,636
-Sarpy,,NA,BPS Bd Member,,Sarah F. Centineo,7427
+Sarpy,Countywide,NA,BPS Bd Member,,Sarah F. Centineo,7427
 Sarpy,Precinct 2,,BPS Bd Member,,Sarah F. Centineo,314
 Sarpy,Precinct 3,,BPS Bd Member,,Sarah F. Centineo,572
 Sarpy,Precinct 4,,BPS Bd Member,,Sarah F. Centineo,534
@@ -15883,7 +15862,7 @@ Sarpy,Precinct 22,,BPS Bd Member,,Sarah F. Centineo,245
 Sarpy,Precinct 24,,BPS Bd Member,,Sarah F. Centineo,382
 Sarpy,Precinct 25,,BPS Bd Member,,Sarah F. Centineo,377
 Sarpy,Precinct 26,,BPS Bd Member,,Sarah F. Centineo,494
-Sarpy,,NA,BPS Bd Member,,Phil Davidson,6772
+Sarpy,Countywide,NA,BPS Bd Member,,Phil Davidson,6772
 Sarpy,Precinct 2,,BPS Bd Member,,Phil Davidson,353
 Sarpy,Precinct 3,,BPS Bd Member,,Phil Davidson,483
 Sarpy,Precinct 4,,BPS Bd Member,,Phil Davidson,422
@@ -15902,7 +15881,7 @@ Sarpy,Precinct 22,,BPS Bd Member,,Phil Davidson,221
 Sarpy,Precinct 24,,BPS Bd Member,,Phil Davidson,382
 Sarpy,Precinct 25,,BPS Bd Member,,Phil Davidson,328
 Sarpy,Precinct 26,,BPS Bd Member,,Phil Davidson,490
-Sarpy,,NA,BPS Bd Member,,Casey S. Putney,4044
+Sarpy,Countywide,NA,BPS Bd Member,,Casey S. Putney,4044
 Sarpy,Precinct 2,,BPS Bd Member,,Casey S. Putney,161
 Sarpy,Precinct 3,,BPS Bd Member,,Casey S. Putney,305
 Sarpy,Precinct 4,,BPS Bd Member,,Casey S. Putney,216
@@ -15921,7 +15900,7 @@ Sarpy,Precinct 22,,BPS Bd Member,,Casey S. Putney,136
 Sarpy,Precinct 24,,BPS Bd Member,,Casey S. Putney,187
 Sarpy,Precinct 25,,BPS Bd Member,,Casey S. Putney,259
 Sarpy,Precinct 26,,BPS Bd Member,,Casey S. Putney,314
-Sarpy,,NA,BPS Bd Member,,Scott Eby,9264
+Sarpy,Countywide,NA,BPS Bd Member,,Scott Eby,9264
 Sarpy,Precinct 2,,BPS Bd Member,,Scott Eby,547
 Sarpy,Precinct 3,,BPS Bd Member,,Scott Eby,652
 Sarpy,Precinct 4,,BPS Bd Member,,Scott Eby,654
@@ -15940,7 +15919,7 @@ Sarpy,Precinct 22,,BPS Bd Member,,Scott Eby,244
 Sarpy,Precinct 24,,BPS Bd Member,,Scott Eby,427
 Sarpy,Precinct 25,,BPS Bd Member,,Scott Eby,420
 Sarpy,Precinct 26,,BPS Bd Member,,Scott Eby,556
-Sarpy,,NA,BPS Bd Member,,WRITE-IN,237
+Sarpy,Countywide,NA,BPS Bd Member,,WRITE-IN,237
 Sarpy,Precinct 2,,BPS Bd Member,,WRITE-IN,13
 Sarpy,Precinct 3,,BPS Bd Member,,WRITE-IN,17
 Sarpy,Precinct 4,,BPS Bd Member,,WRITE-IN,18
@@ -15959,7 +15938,7 @@ Sarpy,Precinct 22,,BPS Bd Member,,WRITE-IN,8
 Sarpy,Precinct 24,,BPS Bd Member,,WRITE-IN,14
 Sarpy,Precinct 25,,BPS Bd Member,,WRITE-IN,14
 Sarpy,Precinct 26,,BPS Bd Member,,WRITE-IN,16
-Sarpy,,37,Gretna School,,Brinton J. Strohmyer,2777
+Sarpy,Countywide,37,Gretna School,,Brinton J. Strohmyer,2777
 Sarpy,Precinct 46,37,Gretna School,,Brinton J. Strohmyer,138
 Sarpy,Precinct 51,37,Gretna School,,Brinton J. Strohmyer,266
 Sarpy,Precinct 52,37,Gretna School,,Brinton J. Strohmyer,510
@@ -15968,7 +15947,7 @@ Sarpy,Precinct 58,37,Gretna School,,Brinton J. Strohmyer,312
 Sarpy,Precinct 59,37,Gretna School,,Brinton J. Strohmyer,351
 Sarpy,Precinct 60,37,Gretna School,,Brinton J. Strohmyer,337
 Sarpy,Precinct 61,37,Gretna School,,Brinton J. Strohmyer,798
-Sarpy,,37,Gretna School,,Dawn M. Stock,4875
+Sarpy,Countywide,37,Gretna School,,Dawn M. Stock,4875
 Sarpy,Precinct 46,37,Gretna School,,Dawn M. Stock,213
 Sarpy,Precinct 51,37,Gretna School,,Dawn M. Stock,400
 Sarpy,Precinct 52,37,Gretna School,,Dawn M. Stock,918
@@ -15977,7 +15956,7 @@ Sarpy,Precinct 58,37,Gretna School,,Dawn M. Stock,579
 Sarpy,Precinct 59,37,Gretna School,,Dawn M. Stock,650
 Sarpy,Precinct 60,37,Gretna School,,Dawn M. Stock,586
 Sarpy,Precinct 61,37,Gretna School,,Dawn M. Stock,1405
-Sarpy,,37,Gretna School,,Rick Hollendieck,4675
+Sarpy,Countywide,37,Gretna School,,Rick Hollendieck,4675
 Sarpy,Precinct 46,37,Gretna School,,Rick Hollendieck,242
 Sarpy,Precinct 51,37,Gretna School,,Rick Hollendieck,390
 Sarpy,Precinct 52,37,Gretna School,,Rick Hollendieck,726
@@ -15986,7 +15965,7 @@ Sarpy,Precinct 58,37,Gretna School,,Rick Hollendieck,602
 Sarpy,Precinct 59,37,Gretna School,,Rick Hollendieck,649
 Sarpy,Precinct 60,37,Gretna School,,Rick Hollendieck,611
 Sarpy,Precinct 61,37,Gretna School,,Rick Hollendieck,1329
-Sarpy,,37,Gretna School,,Kyle Janssen,5553
+Sarpy,Countywide,37,Gretna School,,Kyle Janssen,5553
 Sarpy,Precinct 46,37,Gretna School,,Kyle Janssen,309
 Sarpy,Precinct 51,37,Gretna School,,Kyle Janssen,469
 Sarpy,Precinct 52,37,Gretna School,,Kyle Janssen,780
@@ -15995,7 +15974,7 @@ Sarpy,Precinct 58,37,Gretna School,,Kyle Janssen,752
 Sarpy,Precinct 59,37,Gretna School,,Kyle Janssen,843
 Sarpy,Precinct 60,37,Gretna School,,Kyle Janssen,749
 Sarpy,Precinct 61,37,Gretna School,,Kyle Janssen,1531
-Sarpy,,37,Gretna School,,WRITE-IN,127
+Sarpy,Countywide,37,Gretna School,,WRITE-IN,127
 Sarpy,Precinct 46,37,Gretna School,,WRITE-IN,7
 Sarpy,Precinct 51,37,Gretna School,,WRITE-IN,5
 Sarpy,Precinct 52,37,Gretna School,,WRITE-IN,22
@@ -16004,17 +15983,17 @@ Sarpy,Precinct 58,37,Gretna School,,WRITE-IN,22
 Sarpy,Precinct 59,37,Gretna School,,WRITE-IN,31
 Sarpy,Precinct 60,37,Gretna School,,WRITE-IN,13
 Sarpy,Precinct 61,37,Gretna School,,WRITE-IN,23
-Sarpy,,32,Louisville School Bd,,Margaret M. Minchow,5
+Sarpy,Countywide,32,Louisville School Bd,,Margaret M. Minchow,5
 Sarpy,Precinct 46,32,Louisville School Bd,,Margaret M. Minchow,5
-Sarpy,,32,Louisville School Bd,,Ashley Christiansen,6
+Sarpy,Countywide,32,Louisville School Bd,,Ashley Christiansen,6
 Sarpy,Precinct 46,32,Louisville School Bd,,Ashley Christiansen,6
-Sarpy,,32,Louisville School Bd,,Jonathan Simon,2
+Sarpy,Countywide,32,Louisville School Bd,,Jonathan Simon,2
 Sarpy,Precinct 46,32,Louisville School Bd,,Jonathan Simon,2
-Sarpy,,32,Louisville School Bd,,John Winkler,5
+Sarpy,Countywide,32,Louisville School Bd,,John Winkler,5
 Sarpy,Precinct 46,32,Louisville School Bd,,John Winkler,5
-Sarpy,,32,Louisville School Bd,,WRITE-IN,0
+Sarpy,Countywide,32,Louisville School Bd,,WRITE-IN,0
 Sarpy,Precinct 46,32,Louisville School Bd,,WRITE-IN,0
-Sarpy,,17,MPS Bd,,Terry Dale,2560
+Sarpy,Countywide,17,MPS Bd,,Terry Dale,2560
 Sarpy,Precinct 51,17,MPS Bd,,Terry Dale,345
 Sarpy,Precinct 52,17,MPS Bd,,Terry Dale,130
 Sarpy,Precinct 53,17,MPS Bd,,Terry Dale,457
@@ -16022,7 +16001,7 @@ Sarpy,Precinct 54,17,MPS Bd,,Terry Dale,447
 Sarpy,Precinct 55,17,MPS Bd,,Terry Dale,453
 Sarpy,Precinct 56,17,MPS Bd,,Terry Dale,367
 Sarpy,Precinct 57,17,MPS Bd,,Terry Dale,361
-Sarpy,,17,MPS Bd,,Mike Pate,4242
+Sarpy,Countywide,17,MPS Bd,,Mike Pate,4242
 Sarpy,Precinct 51,17,MPS Bd,,Mike Pate,654
 Sarpy,Precinct 52,17,MPS Bd,,Mike Pate,230
 Sarpy,Precinct 53,17,MPS Bd,,Mike Pate,766
@@ -16030,7 +16009,7 @@ Sarpy,Precinct 54,17,MPS Bd,,Mike Pate,777
 Sarpy,Precinct 55,17,MPS Bd,,Mike Pate,641
 Sarpy,Precinct 56,17,MPS Bd,,Mike Pate,620
 Sarpy,Precinct 57,17,MPS Bd,,Mike Pate,554
-Sarpy,,17,MPS Bd,,Linda Poole,5885
+Sarpy,Countywide,17,MPS Bd,,Linda Poole,5885
 Sarpy,Precinct 51,17,MPS Bd,,Linda Poole,904
 Sarpy,Precinct 52,17,MPS Bd,,Linda Poole,361
 Sarpy,Precinct 53,17,MPS Bd,,Linda Poole,1045
@@ -16038,7 +16017,7 @@ Sarpy,Precinct 54,17,MPS Bd,,Linda Poole,1073
 Sarpy,Precinct 55,17,MPS Bd,,Linda Poole,946
 Sarpy,Precinct 56,17,MPS Bd,,Linda Poole,852
 Sarpy,Precinct 57,17,MPS Bd,,Linda Poole,704
-Sarpy,,17,MPS Bd,,Amanda McGill Johnson,4221
+Sarpy,Countywide,17,MPS Bd,,Amanda McGill Johnson,4221
 Sarpy,Precinct 51,17,MPS Bd,,Amanda McGill Johnson,598
 Sarpy,Precinct 52,17,MPS Bd,,Amanda McGill Johnson,245
 Sarpy,Precinct 53,17,MPS Bd,,Amanda McGill Johnson,785
@@ -16046,7 +16025,7 @@ Sarpy,Precinct 54,17,MPS Bd,,Amanda McGill Johnson,781
 Sarpy,Precinct 55,17,MPS Bd,,Amanda McGill Johnson,683
 Sarpy,Precinct 56,17,MPS Bd,,Amanda McGill Johnson,577
 Sarpy,Precinct 57,17,MPS Bd,,Amanda McGill Johnson,552
-Sarpy,,17,MPS Bd,,Amber Dee Parker,3348
+Sarpy,Countywide,17,MPS Bd,,Amber Dee Parker,3348
 Sarpy,Precinct 51,17,MPS Bd,,Amber Dee Parker,485
 Sarpy,Precinct 52,17,MPS Bd,,Amber Dee Parker,203
 Sarpy,Precinct 53,17,MPS Bd,,Amber Dee Parker,590
@@ -16054,7 +16033,7 @@ Sarpy,Precinct 54,17,MPS Bd,,Amber Dee Parker,570
 Sarpy,Precinct 55,17,MPS Bd,,Amber Dee Parker,577
 Sarpy,Precinct 56,17,MPS Bd,,Amber Dee Parker,507
 Sarpy,Precinct 57,17,MPS Bd,,Amber Dee Parker,416
-Sarpy,,17,MPS Bd,,WRITE-IN,127
+Sarpy,Countywide,17,MPS Bd,,WRITE-IN,127
 Sarpy,Precinct 51,17,MPS Bd,,WRITE-IN,22
 Sarpy,Precinct 52,17,MPS Bd,,WRITE-IN,9
 Sarpy,Precinct 53,17,MPS Bd,,WRITE-IN,18
@@ -16062,7 +16041,7 @@ Sarpy,Precinct 54,17,MPS Bd,,WRITE-IN,21
 Sarpy,Precinct 55,17,MPS Bd,,WRITE-IN,16
 Sarpy,Precinct 56,17,MPS Bd,,WRITE-IN,15
 Sarpy,Precinct 57,17,MPS Bd,,WRITE-IN,26
-Sarpy,,27,PLS,,Jeremy Kinsey,14595
+Sarpy,Countywide,27,PLS,,Jeremy Kinsey,14595
 Sarpy,Precinct 19,27,PLS,,Jeremy Kinsey,720
 Sarpy,Precinct 21,27,PLS,,Jeremy Kinsey,709
 Sarpy,Precinct 22,27,PLS,,Jeremy Kinsey,360
@@ -16083,7 +16062,7 @@ Sarpy,Precinct 48,27,PLS,,Jeremy Kinsey,397
 Sarpy,Precinct 49,27,PLS,,Jeremy Kinsey,985
 Sarpy,Precinct 57,27,PLS,,Jeremy Kinsey,0
 Sarpy,Precinct 62,27,PLS,,Jeremy Kinsey,442
-Sarpy,,27,PLS,,Valerie L. Fisher,16263
+Sarpy,Countywide,27,PLS,,Valerie L. Fisher,16263
 Sarpy,Precinct 19,27,PLS,,Valerie L. Fisher,825
 Sarpy,Precinct 21,27,PLS,,Valerie L. Fisher,812
 Sarpy,Precinct 22,27,PLS,,Valerie L. Fisher,505
@@ -16104,7 +16083,7 @@ Sarpy,Precinct 48,27,PLS,,Valerie L. Fisher,404
 Sarpy,Precinct 49,27,PLS,,Valerie L. Fisher,1027
 Sarpy,Precinct 57,27,PLS,,Valerie L. Fisher,0
 Sarpy,Precinct 62,27,PLS,,Valerie L. Fisher,508
-Sarpy,,27,PLS,,Bret Brasfield,10716
+Sarpy,Countywide,27,PLS,,Bret Brasfield,10716
 Sarpy,Precinct 19,27,PLS,,Bret Brasfield,566
 Sarpy,Precinct 21,27,PLS,,Bret Brasfield,517
 Sarpy,Precinct 22,27,PLS,,Bret Brasfield,296
@@ -16125,7 +16104,7 @@ Sarpy,Precinct 48,27,PLS,,Bret Brasfield,281
 Sarpy,Precinct 49,27,PLS,,Bret Brasfield,681
 Sarpy,Precinct 57,27,PLS,,Bret Brasfield,0
 Sarpy,Precinct 62,27,PLS,,Bret Brasfield,374
-Sarpy,,27,PLS,,Charles Zurcher,11930
+Sarpy,Countywide,27,PLS,,Charles Zurcher,11930
 Sarpy,Precinct 19,27,PLS,,Charles Zurcher,618
 Sarpy,Precinct 21,27,PLS,,Charles Zurcher,554
 Sarpy,Precinct 22,27,PLS,,Charles Zurcher,311
@@ -16146,7 +16125,7 @@ Sarpy,Precinct 48,27,PLS,,Charles Zurcher,264
 Sarpy,Precinct 49,27,PLS,,Charles Zurcher,629
 Sarpy,Precinct 57,27,PLS,,Charles Zurcher,0
 Sarpy,Precinct 62,27,PLS,,Charles Zurcher,333
-Sarpy,,27,PLS,,WRITE-IN,372
+Sarpy,Countywide,27,PLS,,WRITE-IN,372
 Sarpy,Precinct 19,27,PLS,,WRITE-IN,17
 Sarpy,Precinct 21,27,PLS,,WRITE-IN,26
 Sarpy,Precinct 22,27,PLS,,WRITE-IN,12
@@ -16167,7 +16146,7 @@ Sarpy,Precinct 48,27,PLS,,WRITE-IN,11
 Sarpy,Precinct 49,27,PLS,,WRITE-IN,36
 Sarpy,Precinct 57,27,PLS,,WRITE-IN,0
 Sarpy,Precinct 62,27,PLS,,WRITE-IN,11
-Sarpy,,NA,Springfield Platteview Bd Member,,Brenda J. Sherman,1902
+Sarpy,Countywide,NA,Springfield Platteview Bd Member,,Brenda J. Sherman,1902
 Sarpy,Precinct 11,,Springfield Platteview Bd Member,,Brenda J. Sherman,59
 Sarpy,Precinct 12,,Springfield Platteview Bd Member,,Brenda J. Sherman,306
 Sarpy,Precinct 21,,Springfield Platteview Bd Member,,Brenda J. Sherman,19
@@ -16179,7 +16158,7 @@ Sarpy,Precinct 48,,Springfield Platteview Bd Member,,Brenda J. Sherman,445
 Sarpy,Precinct 49,,Springfield Platteview Bd Member,,Brenda J. Sherman,6
 Sarpy,Precinct 55,,Springfield Platteview Bd Member,,Brenda J. Sherman,100
 Sarpy,Precinct 62,,Springfield Platteview Bd Member,,Brenda J. Sherman,276
-Sarpy,,NA,Springfield Platteview Bd Member,,Robert Icenogle,1762
+Sarpy,Countywide,NA,Springfield Platteview Bd Member,,Robert Icenogle,1762
 Sarpy,Precinct 11,,Springfield Platteview Bd Member,,Robert Icenogle,56
 Sarpy,Precinct 12,,Springfield Platteview Bd Member,,Robert Icenogle,211
 Sarpy,Precinct 21,,Springfield Platteview Bd Member,,Robert Icenogle,12
@@ -16191,7 +16170,7 @@ Sarpy,Precinct 48,,Springfield Platteview Bd Member,,Robert Icenogle,482
 Sarpy,Precinct 49,,Springfield Platteview Bd Member,,Robert Icenogle,1
 Sarpy,Precinct 55,,Springfield Platteview Bd Member,,Robert Icenogle,57
 Sarpy,Precinct 62,,Springfield Platteview Bd Member,,Robert Icenogle,218
-Sarpy,,NA,Springfield Platteview Bd Member,,Kyle R. Fisher,1754
+Sarpy,Countywide,NA,Springfield Platteview Bd Member,,Kyle R. Fisher,1754
 Sarpy,Precinct 11,,Springfield Platteview Bd Member,,Kyle R. Fisher,48
 Sarpy,Precinct 12,,Springfield Platteview Bd Member,,Kyle R. Fisher,229
 Sarpy,Precinct 21,,Springfield Platteview Bd Member,,Kyle R. Fisher,18
@@ -16203,7 +16182,7 @@ Sarpy,Precinct 48,,Springfield Platteview Bd Member,,Kyle R. Fisher,494
 Sarpy,Precinct 49,,Springfield Platteview Bd Member,,Kyle R. Fisher,5
 Sarpy,Precinct 55,,Springfield Platteview Bd Member,,Kyle R. Fisher,78
 Sarpy,Precinct 62,,Springfield Platteview Bd Member,,Kyle R. Fisher,191
-Sarpy,,NA,Springfield Platteview Bd Member,,Lisa Roseland,1873
+Sarpy,Countywide,NA,Springfield Platteview Bd Member,,Lisa Roseland,1873
 Sarpy,Precinct 11,,Springfield Platteview Bd Member,,Lisa Roseland,51
 Sarpy,Precinct 12,,Springfield Platteview Bd Member,,Lisa Roseland,286
 Sarpy,Precinct 21,,Springfield Platteview Bd Member,,Lisa Roseland,24
@@ -16215,7 +16194,7 @@ Sarpy,Precinct 48,,Springfield Platteview Bd Member,,Lisa Roseland,445
 Sarpy,Precinct 49,,Springfield Platteview Bd Member,,Lisa Roseland,4
 Sarpy,Precinct 55,,Springfield Platteview Bd Member,,Lisa Roseland,71
 Sarpy,Precinct 62,,Springfield Platteview Bd Member,,Lisa Roseland,235
-Sarpy,,NA,Springfield Platteview Bd Member,,Kraig Kingston,1720
+Sarpy,Countywide,NA,Springfield Platteview Bd Member,,Kraig Kingston,1720
 Sarpy,Precinct 11,,Springfield Platteview Bd Member,,Kraig Kingston,42
 Sarpy,Precinct 12,,Springfield Platteview Bd Member,,Kraig Kingston,165
 Sarpy,Precinct 21,,Springfield Platteview Bd Member,,Kraig Kingston,14
@@ -16227,7 +16206,7 @@ Sarpy,Precinct 48,,Springfield Platteview Bd Member,,Kraig Kingston,484
 Sarpy,Precinct 49,,Springfield Platteview Bd Member,,Kraig Kingston,2
 Sarpy,Precinct 55,,Springfield Platteview Bd Member,,Kraig Kingston,60
 Sarpy,Precinct 62,,Springfield Platteview Bd Member,,Kraig Kingston,188
-Sarpy,,NA,Springfield Platteview Bd Member,,WRITE-IN,46
+Sarpy,Countywide,NA,Springfield Platteview Bd Member,,WRITE-IN,46
 Sarpy,Precinct 11,,Springfield Platteview Bd Member,,WRITE-IN,0
 Sarpy,Precinct 12,,Springfield Platteview Bd Member,,WRITE-IN,11
 Sarpy,Precinct 21,,Springfield Platteview Bd Member,,WRITE-IN,1
@@ -16239,13 +16218,13 @@ Sarpy,Precinct 48,,Springfield Platteview Bd Member,,WRITE-IN,7
 Sarpy,Precinct 49,,Springfield Platteview Bd Member,,WRITE-IN,0
 Sarpy,Precinct 55,,Springfield Platteview Bd Member,,WRITE-IN,4
 Sarpy,Precinct 62,,Springfield Platteview Bd Member,,WRITE-IN,3
-Sarpy,,NA,Gretna Mayor,,Jim Timmerman,1886
+Sarpy,Countywide,NA,Gretna Mayor,,Jim Timmerman,1886
 Sarpy,Precinct 59,,Gretna Mayor,,Jim Timmerman,969
 Sarpy,Precinct 60,,Gretna Mayor,,Jim Timmerman,917
-Sarpy,,NA,Gretna Mayor,,WRITE-IN,103
+Sarpy,Countywide,NA,Gretna Mayor,,WRITE-IN,103
 Sarpy,Precinct 59,,Gretna Mayor,,WRITE-IN,55
 Sarpy,Precinct 60,,Gretna Mayor,,WRITE-IN,48
-Sarpy,,NA,La Vista Mayor,,Zach Boiko,1184
+Sarpy,Countywide,NA,La Vista Mayor,,Zach Boiko,1184
 Sarpy,Precinct 31,,La Vista Mayor,,Zach Boiko,212
 Sarpy,Precinct 32,,La Vista Mayor,,Zach Boiko,158
 Sarpy,Precinct 33,,La Vista Mayor,,Zach Boiko,269
@@ -16253,7 +16232,7 @@ Sarpy,Precinct 34,,La Vista Mayor,,Zach Boiko,275
 Sarpy,Precinct 35,,La Vista Mayor,,Zach Boiko,203
 Sarpy,Precinct 57,,La Vista Mayor,,Zach Boiko,0
 Sarpy,Precinct 62,,La Vista Mayor,,Zach Boiko,67
-Sarpy,,NA,La Vista Mayor,,Douglas Kindig,5512
+Sarpy,Countywide,NA,La Vista Mayor,,Douglas Kindig,5512
 Sarpy,Precinct 31,,La Vista Mayor,,Douglas Kindig,1037
 Sarpy,Precinct 32,,La Vista Mayor,,Douglas Kindig,962
 Sarpy,Precinct 33,,La Vista Mayor,,Douglas Kindig,1031
@@ -16261,7 +16240,7 @@ Sarpy,Precinct 34,,La Vista Mayor,,Douglas Kindig,1219
 Sarpy,Precinct 35,,La Vista Mayor,,Douglas Kindig,1118
 Sarpy,Precinct 57,,La Vista Mayor,,Douglas Kindig,0
 Sarpy,Precinct 62,,La Vista Mayor,,Douglas Kindig,145
-Sarpy,,NA,La Vista Mayor,,WRITE-IN,36
+Sarpy,Countywide,NA,La Vista Mayor,,WRITE-IN,36
 Sarpy,Precinct 31,,La Vista Mayor,,WRITE-IN,8
 Sarpy,Precinct 32,,La Vista Mayor,,WRITE-IN,3
 Sarpy,Precinct 33,,La Vista Mayor,,WRITE-IN,7
@@ -16269,22 +16248,22 @@ Sarpy,Precinct 34,,La Vista Mayor,,WRITE-IN,6
 Sarpy,Precinct 35,,La Vista Mayor,,WRITE-IN,12
 Sarpy,Precinct 57,,La Vista Mayor,,WRITE-IN,0
 Sarpy,Precinct 62,,La Vista Mayor,,WRITE-IN,0
-Sarpy,,1,Bellevue Council,,Thomas Burns,2365
+Sarpy,Countywide,1,Bellevue Council,,Thomas Burns,2365
 Sarpy,Precinct 2,1,Bellevue Council,,Thomas Burns,505
 Sarpy,Precinct 7,1,Bellevue Council,,Thomas Burns,713
 Sarpy,Precinct 9,1,Bellevue Council,,Thomas Burns,619
 Sarpy,Precinct 10,1,Bellevue Council,,Thomas Burns,528
-Sarpy,,1,Bellevue Council,,Steven A. Carmichael,1469
+Sarpy,Countywide,1,Bellevue Council,,Steven A. Carmichael,1469
 Sarpy,Precinct 2,1,Bellevue Council,,Steven A. Carmichael,405
 Sarpy,Precinct 7,1,Bellevue Council,,Steven A. Carmichael,377
 Sarpy,Precinct 9,1,Bellevue Council,,Steven A. Carmichael,401
 Sarpy,Precinct 10,1,Bellevue Council,,Steven A. Carmichael,286
-Sarpy,,1,Bellevue Council,,WRITE-IN,18
+Sarpy,Countywide,1,Bellevue Council,,WRITE-IN,18
 Sarpy,Precinct 2,1,Bellevue Council,,WRITE-IN,3
 Sarpy,Precinct 7,1,Bellevue Council,,WRITE-IN,5
 Sarpy,Precinct 9,1,Bellevue Council,,WRITE-IN,6
 Sarpy,Precinct 10,1,Bellevue Council,,WRITE-IN,4
-Sarpy,,3,Bellevue Council,,Paul Cook,3499
+Sarpy,Countywide,3,Bellevue Council,,Paul Cook,3499
 Sarpy,Precinct 8,3,Bellevue Council,,Paul Cook,273
 Sarpy,Precinct 11,3,Bellevue Council,,Paul Cook,667
 Sarpy,Precinct 19,3,Bellevue Council,,Paul Cook,279
@@ -16293,7 +16272,7 @@ Sarpy,Precinct 22,3,Bellevue Council,,Paul Cook,331
 Sarpy,Precinct 24,3,Bellevue Council,,Paul Cook,331
 Sarpy,Precinct 25,3,Bellevue Council,,Paul Cook,540
 Sarpy,Precinct 26,3,Bellevue Council,,Paul Cook,510
-Sarpy,,3,Bellevue Council,,WRITE-IN,56
+Sarpy,Countywide,3,Bellevue Council,,WRITE-IN,56
 Sarpy,Precinct 8,3,Bellevue Council,,WRITE-IN,3
 Sarpy,Precinct 11,3,Bellevue Council,,WRITE-IN,8
 Sarpy,Precinct 19,3,Bellevue Council,,WRITE-IN,3
@@ -16302,22 +16281,22 @@ Sarpy,Precinct 22,3,Bellevue Council,,WRITE-IN,1
 Sarpy,Precinct 24,3,Bellevue Council,,WRITE-IN,6
 Sarpy,Precinct 25,3,Bellevue Council,,WRITE-IN,8
 Sarpy,Precinct 26,3,Bellevue Council,,WRITE-IN,9
-Sarpy,,5,Bellevue Council,,Don Preister,1913
+Sarpy,Countywide,5,Bellevue Council,,Don Preister,1913
 Sarpy,Precinct 16,5,Bellevue Council,,Don Preister,647
 Sarpy,Precinct 17,5,Bellevue Council,,Don Preister,636
 Sarpy,Precinct 18,5,Bellevue Council,,Don Preister,510
 Sarpy,Precinct 19,5,Bellevue Council,,Don Preister,120
-Sarpy,,5,Bellevue Council,,Andy Mahoney,1831
+Sarpy,Countywide,5,Bellevue Council,,Andy Mahoney,1831
 Sarpy,Precinct 16,5,Bellevue Council,,Andy Mahoney,630
 Sarpy,Precinct 17,5,Bellevue Council,,Andy Mahoney,619
 Sarpy,Precinct 18,5,Bellevue Council,,Andy Mahoney,456
 Sarpy,Precinct 19,5,Bellevue Council,,Andy Mahoney,126
-Sarpy,,5,Bellevue Council,,WRITE-IN,27
+Sarpy,Countywide,5,Bellevue Council,,WRITE-IN,27
 Sarpy,Precinct 16,5,Bellevue Council,,WRITE-IN,9
 Sarpy,Precinct 17,5,Bellevue Council,,WRITE-IN,9
 Sarpy,Precinct 18,5,Bellevue Council,,WRITE-IN,7
 Sarpy,Precinct 19,5,Bellevue Council,,WRITE-IN,2
-Sarpy,,NA,Bellevue Council At-Lg,,Rob Klug,8655
+Sarpy,Countywide,NA,Bellevue Council At-Lg,,Rob Klug,8655
 Sarpy,Precinct 1,,Bellevue Council At-Lg,,Rob Klug,291
 Sarpy,Precinct 2,,Bellevue Council At-Lg,,Rob Klug,394
 Sarpy,Precinct 3,,Bellevue Council At-Lg,,Rob Klug,489
@@ -16340,7 +16319,7 @@ Sarpy,Precinct 22,,Bellevue Council At-Lg,,Rob Klug,489
 Sarpy,Precinct 24,,Bellevue Council At-Lg,,Rob Klug,173
 Sarpy,Precinct 25,,Bellevue Council At-Lg,,Rob Klug,305
 Sarpy,Precinct 26,,Bellevue Council At-Lg,,Rob Klug,264
-Sarpy,,NA,Bellevue Council At-Lg,,Pat Shannon,10024
+Sarpy,Countywide,NA,Bellevue Council At-Lg,,Pat Shannon,10024
 Sarpy,Precinct 1,,Bellevue Council At-Lg,,Pat Shannon,442
 Sarpy,Precinct 2,,Bellevue Council At-Lg,,Pat Shannon,452
 Sarpy,Precinct 3,,Bellevue Council At-Lg,,Pat Shannon,500
@@ -16363,7 +16342,7 @@ Sarpy,Precinct 22,,Bellevue Council At-Lg,,Pat Shannon,608
 Sarpy,Precinct 24,,Bellevue Council At-Lg,,Pat Shannon,178
 Sarpy,Precinct 25,,Bellevue Council At-Lg,,Pat Shannon,290
 Sarpy,Precinct 26,,Bellevue Council At-Lg,,Pat Shannon,281
-Sarpy,,NA,Bellevue Council At-Lg,,WRITE-IN,167
+Sarpy,Countywide,NA,Bellevue Council At-Lg,,WRITE-IN,167
 Sarpy,Precinct 1,,Bellevue Council At-Lg,,WRITE-IN,12
 Sarpy,Precinct 2,,Bellevue Council At-Lg,,WRITE-IN,4
 Sarpy,Precinct 3,,Bellevue Council At-Lg,,WRITE-IN,7
@@ -16386,103 +16365,103 @@ Sarpy,Precinct 22,,Bellevue Council At-Lg,,WRITE-IN,6
 Sarpy,Precinct 24,,Bellevue Council At-Lg,,WRITE-IN,2
 Sarpy,Precinct 25,,Bellevue Council At-Lg,,WRITE-IN,8
 Sarpy,Precinct 26,,Bellevue Council At-Lg,,WRITE-IN,5
-Sarpy,,1,Gretna Council,,Logan R. Herring,575
+Sarpy,Countywide,1,Gretna Council,,Logan R. Herring,575
 Sarpy,Precinct 60,1,Gretna Council,,Logan R. Herring,575
-Sarpy,,1,Gretna Council,,Kip Edmonds,401
+Sarpy,Countywide,1,Gretna Council,,Kip Edmonds,401
 Sarpy,Precinct 60,1,Gretna Council,,Kip Edmonds,401
-Sarpy,,1,Gretna Council,,WRITE-IN,16
+Sarpy,Countywide,1,Gretna Council,,WRITE-IN,16
 Sarpy,Precinct 60,1,Gretna Council,,WRITE-IN,16
-Sarpy,,2,Gretna Council,,Angie Lauritsen,924
+Sarpy,Countywide,2,Gretna Council,,Angie Lauritsen,924
 Sarpy,Precinct 59,2,Gretna Council,,Angie Lauritsen,924
-Sarpy,,2,Gretna Council,,WRITE-IN,31
+Sarpy,Countywide,2,Gretna Council,,WRITE-IN,31
 Sarpy,Precinct 59,2,Gretna Council,,WRITE-IN,31
-Sarpy,,1,La Vista Council,,Mike Crawford,1219
+Sarpy,Countywide,1,La Vista Council,,Mike Crawford,1219
 Sarpy,Precinct 34,1,La Vista Council,,Mike Crawford,311
 Sarpy,Precinct 35,1,La Vista Council,,Mike Crawford,908
-Sarpy,,1,La Vista Council,,WRITE-IN,18
+Sarpy,Countywide,1,La Vista Council,,WRITE-IN,18
 Sarpy,Precinct 34,1,La Vista Council,,WRITE-IN,5
 Sarpy,Precinct 35,1,La Vista Council,,WRITE-IN,13
-Sarpy,,2,La Vista Council,,Ronald Sheehan,1322
+Sarpy,Countywide,2,La Vista Council,,Ronald Sheehan,1322
 Sarpy,Precinct 32,2,La Vista Council,,Ronald Sheehan,396
 Sarpy,Precinct 34,2,La Vista Council,,Ronald Sheehan,926
-Sarpy,,2,La Vista Council,,WRITE-IN,21
+Sarpy,Countywide,2,La Vista Council,,WRITE-IN,21
 Sarpy,Precinct 32,2,La Vista Council,,WRITE-IN,5
 Sarpy,Precinct 34,2,La Vista Council,,WRITE-IN,16
-Sarpy,,3,La Vista Council,,Deb Hale,1267
+Sarpy,Countywide,3,La Vista Council,,Deb Hale,1267
 Sarpy,Precinct 32,3,La Vista Council,,Deb Hale,515
 Sarpy,Precinct 33,3,La Vista Council,,Deb Hale,623
 Sarpy,Precinct 35,3,La Vista Council,,Deb Hale,129
-Sarpy,,3,La Vista Council,,WRITE-IN,21
+Sarpy,Countywide,3,La Vista Council,,WRITE-IN,21
 Sarpy,Precinct 32,3,La Vista Council,,WRITE-IN,6
 Sarpy,Precinct 33,3,La Vista Council,,WRITE-IN,10
 Sarpy,Precinct 35,3,La Vista Council,,WRITE-IN,5
-Sarpy,,4,La Vista Council,,Jim Frederick,1632
+Sarpy,Countywide,4,La Vista Council,,Jim Frederick,1632
 Sarpy,Precinct 31,4,La Vista Council,,Jim Frederick,976
 Sarpy,Precinct 33,4,La Vista Council,,Jim Frederick,469
 Sarpy,Precinct 57,4,La Vista Council,,Jim Frederick,0
 Sarpy,Precinct 62,4,La Vista Council,,Jim Frederick,187
-Sarpy,,4,La Vista Council,,WRITE-IN,23
+Sarpy,Countywide,4,La Vista Council,,WRITE-IN,23
 Sarpy,Precinct 31,4,La Vista Council,,WRITE-IN,17
 Sarpy,Precinct 33,4,La Vista Council,,WRITE-IN,6
 Sarpy,Precinct 57,4,La Vista Council,,WRITE-IN,0
 Sarpy,Precinct 62,4,La Vista Council,,WRITE-IN,0
-Sarpy,,1,Papillion Council,,James Glover,2146
+Sarpy,Countywide,1,Papillion Council,,James Glover,2146
 Sarpy,Precinct 37,1,Papillion Council,,James Glover,667
 Sarpy,Precinct 38,1,Papillion Council,,James Glover,1174
 Sarpy,Precinct 40,1,Papillion Council,,James Glover,305
-Sarpy,,1,Papillion Council,,WRITE-IN,37
+Sarpy,Countywide,1,Papillion Council,,WRITE-IN,37
 Sarpy,Precinct 37,1,Papillion Council,,WRITE-IN,13
 Sarpy,Precinct 38,1,Papillion Council,,WRITE-IN,17
 Sarpy,Precinct 40,1,Papillion Council,,WRITE-IN,7
-Sarpy,,2,Papillion Council,,Jason L. Gaines,1146
+Sarpy,Countywide,2,Papillion Council,,Jason L. Gaines,1146
 Sarpy,Precinct 40,2,Papillion Council,,Jason L. Gaines,281
 Sarpy,Precinct 42,2,Papillion Council,,Jason L. Gaines,865
-Sarpy,,2,Papillion Council,,Christopher McMeekin,648
+Sarpy,Countywide,2,Papillion Council,,Christopher McMeekin,648
 Sarpy,Precinct 40,2,Papillion Council,,Christopher McMeekin,151
 Sarpy,Precinct 42,2,Papillion Council,,Christopher McMeekin,497
-Sarpy,,2,Papillion Council,,WRITE-IN,14
+Sarpy,Countywide,2,Papillion Council,,WRITE-IN,14
 Sarpy,Precinct 40,2,Papillion Council,,WRITE-IN,6
 Sarpy,Precinct 42,2,Papillion Council,,WRITE-IN,8
-Sarpy,,3,Papillion Council,,Lu Ann Kluch,1830
+Sarpy,Countywide,3,Papillion Council,,Lu Ann Kluch,1830
 Sarpy,Precinct 23,3,Papillion Council,,Lu Ann Kluch,489
 Sarpy,Precinct 39,3,Papillion Council,,Lu Ann Kluch,984
 Sarpy,Precinct 48,3,Papillion Council,,Lu Ann Kluch,2
 Sarpy,Precinct 49,3,Papillion Council,,Lu Ann Kluch,267
 Sarpy,Precinct 62,3,Papillion Council,,Lu Ann Kluch,88
-Sarpy,,3,Papillion Council,,WRITE-IN,33
+Sarpy,Countywide,3,Papillion Council,,WRITE-IN,33
 Sarpy,Precinct 23,3,Papillion Council,,WRITE-IN,3
 Sarpy,Precinct 39,3,Papillion Council,,WRITE-IN,23
 Sarpy,Precinct 48,3,Papillion Council,,WRITE-IN,0
 Sarpy,Precinct 49,3,Papillion Council,,WRITE-IN,3
 Sarpy,Precinct 62,3,Papillion Council,,WRITE-IN,4
-Sarpy,,4,Papillion Council,,Alexander Samuel A. George,454
+Sarpy,Countywide,4,Papillion Council,,Alexander Samuel A. George,454
 Sarpy,Precinct 36,4,Papillion Council,,Alexander Samuel A. George,208
 Sarpy,Precinct 37,4,Papillion Council,,Alexander Samuel A. George,72
 Sarpy,Precinct 39,4,Papillion Council,,Alexander Samuel A. George,66
 Sarpy,Precinct 40,4,Papillion Council,,Alexander Samuel A. George,108
-Sarpy,,4,Papillion Council,,Bob Stubbe,1798
+Sarpy,Countywide,4,Papillion Council,,Bob Stubbe,1798
 Sarpy,Precinct 36,4,Papillion Council,,Bob Stubbe,958
 Sarpy,Precinct 37,4,Papillion Council,,Bob Stubbe,240
 Sarpy,Precinct 39,4,Papillion Council,,Bob Stubbe,217
 Sarpy,Precinct 40,4,Papillion Council,,Bob Stubbe,383
-Sarpy,,4,Papillion Council,,WRITE-IN,16
+Sarpy,Countywide,4,Papillion Council,,WRITE-IN,16
 Sarpy,Precinct 36,4,Papillion Council,,WRITE-IN,8
 Sarpy,Precinct 37,4,Papillion Council,,WRITE-IN,0
 Sarpy,Precinct 39,4,Papillion Council,,WRITE-IN,5
 Sarpy,Precinct 40,4,Papillion Council,,WRITE-IN,3
-Sarpy,,NA,Springfield Council,,Roy T. Swenson,513
+Sarpy,Countywide,NA,Springfield Council,,Roy T. Swenson,513
 Sarpy,Precinct 47,,Springfield Council,,Roy T. Swenson,513
-Sarpy,,NA,Springfield Council,,Dan Craney,581
+Sarpy,Countywide,NA,Springfield Council,,Dan Craney,581
 Sarpy,Precinct 47,,Springfield Council,,Dan Craney,581
-Sarpy,,NA,Springfield Council,,WRITE-IN,31
+Sarpy,Countywide,NA,Springfield Council,,WRITE-IN,31
 Sarpy,Precinct 47,,Springfield Council,,WRITE-IN,31
-Sarpy,,NA,City of Gretna Proposal,,Yes,1112
+Sarpy,Countywide,NA,City of Gretna Proposal,,Yes,1112
 Sarpy,Precinct 59,,City of Gretna Proposal,,Yes,583
 Sarpy,Precinct 60,,City of Gretna Proposal,,Yes,529
-Sarpy,,NA,City of Gretna Proposal,,No,1263
+Sarpy,Countywide,NA,City of Gretna Proposal,,No,1263
 Sarpy,Precinct 59,,City of Gretna Proposal,,No,657
 Sarpy,Precinct 60,,City of Gretna Proposal,,No,606
-Sarpy,,NA,Referendum No. 426,,Retain,28707
+Sarpy,Countywide,NA,Referendum No. 426,,Retain,28707
 Sarpy,Precinct 1,,Referendum No. 426,,Retain,390
 Sarpy,Precinct 2,,Referendum No. 426,,Retain,353
 Sarpy,Precinct 3,,Referendum No. 426,,Retain,543
@@ -16535,7 +16514,7 @@ Sarpy,Precinct 59,,Referendum No. 426,,Retain,412
 Sarpy,Precinct 60,,Referendum No. 426,,Retain,418
 Sarpy,Precinct 61,,Referendum No. 426,,Retain,903
 Sarpy,Precinct 62,,Referendum No. 426,,Retain,517
-Sarpy,,NA,Referendum No. 426,,Repeal,49492
+Sarpy,Countywide,NA,Referendum No. 426,,Repeal,49492
 Sarpy,Precinct 1,,Referendum No. 426,,Repeal,580
 Sarpy,Precinct 2,,Referendum No. 426,,Repeal,605
 Sarpy,Precinct 3,,Referendum No. 426,,Repeal,921
@@ -17422,7 +17401,7 @@ Thomas,Thomas,,Retain Chief Justice of the Supreme Court Michael Heavican,NON,No
 Thomas,Thomas,6,Retain Supreme Court Judge John F. Wright,NON,Yes,191
 Thomas,Thomas,6,Retain Supreme Court Judge John F. Wright,NON,No,77
 Thomas,Thomas,6,Retain Appeals Court Judge Frankie J. Moore,NON,Yes,195
-Thomas,Thomas,6,Retain Appeals Court Judge Frankie J. Moore,NON,Yes,76
+Thomas,Thomas,6,Retain Appeals Court Judge Frankie J. Moore,NON,No,76
 Thomas,Thomas,,Retain Nebraska Workers' Compensation Court Judge Daniel R. Fridrich,NON,Yes,191
 Thomas,Thomas,,Retain Nebraska Workers' Compensation Court Judge Daniel R. Fridrich,NON,No,77
 Thomas,Thomas,,Retain Nebraska Workers' Compensation Court Judge James R. Coe,NON,Yes,178
@@ -17452,13 +17431,13 @@ Thomas,Thomas,4,ESU No. 16 Board,NON,Scattering,5
 Thomas,Thomas,,Airport Authority,NON,Herb Hall,339
 Thomas,Thomas,,Airport Authority,NON,Scattering,55
 Thomas,Thomas,,Thedford Public School Board,NON,Bridget Licking,251
-,,,Thedford Public School Board,NON,Bridget Licking,300
+Thomas,Countywide,,Thedford Public School Board,NON,Bridget Licking,300
 Thomas,Thomas,,Thedford Public School Board,NON,Jay Jones,171
-,,,Thedford Public School Board,NON,Jay Jones,205
+Thomas,Countywide,,Thedford Public School Board,NON,Jay Jones,205
 Thomas,Thomas,,Thedford Public School Board,NON,Jim Mills,173
-,,,Thedford Public School Board,NON,Jim Mills,193
+Thomas,Countywide,,Thedford Public School Board,NON,Jim Mills,193
 Thomas,Thomas,,Thedford Public School Board,NON,Matt D. Blackford,187
-,,,Thedford Public School Board,NON,Matt D. Blackford,225
+Thomas,Countywide,,Thedford Public School Board,NON,Matt D. Blackford,225
 Thomas,Thomas,,Thedford Public School Board,NON,Scattering,6
 Thomas,Thomas,,Mullen Public School Board,NON,Barbara Svoboda,21
 Thomas,Thomas,,Mullen Public School Board,NON,Denise Vinton,31
@@ -17472,13 +17451,13 @@ Thomas,Thomas,,Sandhills Public School Board,NON,Scattering,9
 Thomas,Thomas,,Village of Thedford,NON,Jerry Linn,101
 Thomas,Thomas,,Village of Thedford,NON,Daniel Wadas,95
 Thomas,Thomas,,Village of Thedford,NON,Scattering,1
-,,,Thedford Public School Board,NON,Scattering,7
+Thomas,Countywide,,Thedford Public School Board,NON,Scattering,7
 Thomas,Thomas,,Village of Halsey,NON,Kris Ganoung,24
-,,,Village of Halsey,NON,Kris Ganoung,27
+Thomas,Countywide,,Village of Halsey,NON,Kris Ganoung,27
 Thomas,Thomas,,Village of Halsey,NON,Cole Seeley,28
-,,,Village of Halsey,NON,Cole Seeley,31
+Thomas,Countywide,,Village of Halsey,NON,Cole Seeley,31
 Thomas,Thomas,,Village of Halsey,NON,Linda Cowdin,27
-,,,Village of Halsey,NON,Linda Cowdin,30
+Thomas,Countywide,,Village of Halsey,NON,Linda Cowdin,30
 Thomas,Thomas,,Village of Halsey,NON,Scattering,1
 Thomas,Thomas,,Referendum 426,NON,Retain,74
 Thomas,Thomas,,Referendum 426,NON,Repeal,306

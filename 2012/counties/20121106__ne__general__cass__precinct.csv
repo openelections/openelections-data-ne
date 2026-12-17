@@ -30,7 +30,6 @@ Cass,3rd Ward - 1st Precinct,President,1,LIB,Gary Johnson and James P. Gray,10
 Cass,3rd Ward - 2nd Precinct,President,1,LIB,Gary Johnson and James P. Gray,2
 Cass,4th Ward - 1st Precinct,President,1,LIB,Gary Johnson and James P. Gray,5
 Cass,4th Ward - 2nd Precinct,President,1,LIB,Gary Johnson and James P. Gray,4
-Cass,EV/AB,President,1,LIB,Gary Johnson and James P. Gray,0
 Cass,New/Former Resident,President,1,LIB,Gary Johnson and James P. Gray,0
 Cass,Provisional,President,1,LIB,Gary Johnson and James P. Gray,0
 Cass,Countywide,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -64,7 +63,6 @@ Cass,3rd Ward - 1st Precinct,President,1,DEM,"Barack Obama and Joseph R. Biden, 
 Cass,3rd Ward - 2nd Precinct,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",123
 Cass,4th Ward - 1st Precinct,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",116
 Cass,4th Ward - 2nd Precinct,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",153
-Cass,EV/AB,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cass,New/Former Resident,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cass,Provisional,President,1,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cass,Countywide,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -98,7 +96,6 @@ Cass,3rd Ward - 1st Precinct,President,1,ZZZ,Randall A. Terry and Marjorie Smith
 Cass,3rd Ward - 2nd Precinct,President,1,ZZZ,Randall A. Terry and Marjorie Smith,2
 Cass,4th Ward - 1st Precinct,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cass,4th Ward - 2nd Precinct,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
-Cass,EV/AB,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cass,New/Former Resident,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cass,Provisional,President,1,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cass,Countywide,President,1,REP,Mitt Romney and Paul Ryan,0
@@ -132,7 +129,6 @@ Cass,3rd Ward - 1st Precinct,President,1,REP,Mitt Romney and Paul Ryan,195
 Cass,3rd Ward - 2nd Precinct,President,1,REP,Mitt Romney and Paul Ryan,144
 Cass,4th Ward - 1st Precinct,President,1,REP,Mitt Romney and Paul Ryan,133
 Cass,4th Ward - 2nd Precinct,President,1,REP,Mitt Romney and Paul Ryan,185
-Cass,EV/AB,President,1,REP,Mitt Romney and Paul Ryan,0
 Cass,New/Former Resident,President,1,REP,Mitt Romney and Paul Ryan,0
 Cass,Provisional,President,1,REP,Mitt Romney and Paul Ryan,0
 Cass,Countywide,Senator,1,REP,Deb Fischer,0
@@ -166,7 +162,6 @@ Cass,3rd Ward - 1st Precinct,Senator,1,REP,Deb Fischer,184
 Cass,3rd Ward - 2nd Precinct,Senator,1,REP,Deb Fischer,134
 Cass,4th Ward - 1st Precinct,Senator,1,REP,Deb Fischer,135
 Cass,4th Ward - 2nd Precinct,Senator,1,REP,Deb Fischer,158
-Cass,EV/AB,Senator,1,REP,Deb Fischer,0
 Cass,New/Former Resident,Senator,1,REP,Deb Fischer,0
 Cass,Provisional,Senator,1,REP,Deb Fischer,0
 Cass,Countywide,Senator,1,DEM,Bob Kerrey,0
@@ -200,7 +195,6 @@ Cass,3rd Ward - 1st Precinct,Senator,1,DEM,Bob Kerrey,145
 Cass,3rd Ward - 2nd Precinct,Senator,1,DEM,Bob Kerrey,134
 Cass,4th Ward - 1st Precinct,Senator,1,DEM,Bob Kerrey,120
 Cass,4th Ward - 2nd Precinct,Senator,1,DEM,Bob Kerrey,178
-Cass,EV/AB,Senator,1,DEM,Bob Kerrey,0
 Cass,New/Former Resident,Senator,1,DEM,Bob Kerrey,0
 Cass,Provisional,Senator,1,DEM,Bob Kerrey,0
 Cass,Countywide,Representative,1,REP,Jeff Fortenberry,0
@@ -234,7 +228,6 @@ Cass,3rd Ward - 1st Precinct,Representative,1,REP,Jeff Fortenberry,231
 Cass,3rd Ward - 2nd Precinct,Representative,1,REP,Jeff Fortenberry,168
 Cass,4th Ward - 1st Precinct,Representative,1,REP,Jeff Fortenberry,165
 Cass,4th Ward - 2nd Precinct,Representative,1,REP,Jeff Fortenberry,206
-Cass,EV/AB,Representative,1,REP,Jeff Fortenberry,0
 Cass,New/Former Resident,Representative,1,REP,Jeff Fortenberry,0
 Cass,Provisional,Representative,1,REP,Jeff Fortenberry,0
 Cass,Countywide,Representative,1,DEM,Korey L. Reiman,0
@@ -268,7 +261,6 @@ Cass,3rd Ward - 1st Precinct,Representative,1,DEM,Korey L. Reiman,90
 Cass,3rd Ward - 2nd Precinct,Representative,1,DEM,Korey L. Reiman,83
 Cass,4th Ward - 1st Precinct,Representative,1,DEM,Korey L. Reiman,79
 Cass,4th Ward - 2nd Precinct,Representative,1,DEM,Korey L. Reiman,121
-Cass,EV/AB,Representative,1,DEM,Korey L. Reiman,0
 Cass,New/Former Resident,Representative,1,DEM,Korey L. Reiman,0
 Cass,Provisional,Representative,1,DEM,Korey L. Reiman,0
 Cass,Countywide,Legislature,LD0002,NON,Bill Kintner,0
@@ -302,7 +294,6 @@ Cass,3rd Ward - 1st Precinct,Legislature,LD0002,NON,Bill Kintner,111
 Cass,3rd Ward - 2nd Precinct,Legislature,LD0002,NON,Bill Kintner,96
 Cass,4th Ward - 1st Precinct,Legislature,LD0002,NON,Bill Kintner,66
 Cass,4th Ward - 2nd Precinct,Legislature,LD0002,NON,Bill Kintner,122
-Cass,EV/AB,Legislature,LD0002,NON,Bill Kintner,0
 Cass,New/Former Resident,Legislature,LD0002,NON,Bill Kintner,0
 Cass,Provisional,Legislature,LD0002,NON,Bill Kintner,0
 Cass,Countywide,Legislature,LD0002,NON,R. Paul Lambert,0
@@ -336,6 +327,5 @@ Cass,3rd Ward - 1st Precinct,Legislature,LD0002,NON,R. Paul Lambert,201
 Cass,3rd Ward - 2nd Precinct,Legislature,LD0002,NON,R. Paul Lambert,153
 Cass,4th Ward - 1st Precinct,Legislature,LD0002,NON,R. Paul Lambert,168
 Cass,4th Ward - 2nd Precinct,Legislature,LD0002,NON,R. Paul Lambert,201
-Cass,EV/AB,Legislature,LD0002,NON,R. Paul Lambert,0
 Cass,New/Former Resident,Legislature,LD0002,NON,R. Paul Lambert,0
 Cass,Provisional,Legislature,LD0002,NON,R. Paul Lambert,0

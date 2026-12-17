@@ -15,7 +15,6 @@ Phelps,Ward 2,President,3,LIB,Gary Johnson and James P. Gray,10
 Phelps,Ward 3,President,3,LIB,Gary Johnson and James P. Gray,13
 Phelps,Ward 4,President,3,LIB,Gary Johnson and James P. Gray,9
 Phelps,Dawson PPD,President,3,LIB,Gary Johnson and James P. Gray,0
-Phelps,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Phelps,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Phelps,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Phelps,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -34,7 +33,6 @@ Phelps,Ward 2,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",121
 Phelps,Ward 3,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",105
 Phelps,Ward 4,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",113
 Phelps,Dawson PPD,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Phelps,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Phelps,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Phelps,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Phelps,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -53,7 +51,6 @@ Phelps,Ward 2,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Phelps,Ward 3,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Phelps,Ward 4,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Phelps,Dawson PPD,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Phelps,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Phelps,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Phelps,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Phelps,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -72,7 +69,6 @@ Phelps,Ward 2,President,3,REP,Mitt Romney and Paul Ryan,363
 Phelps,Ward 3,President,3,REP,Mitt Romney and Paul Ryan,418
 Phelps,Ward 4,President,3,REP,Mitt Romney and Paul Ryan,455
 Phelps,Dawson PPD,President,3,REP,Mitt Romney and Paul Ryan,0
-Phelps,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Phelps,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Phelps,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Phelps,Countywide,Senator,3,REP,Deb Fischer,0
@@ -91,7 +87,6 @@ Phelps,Ward 2,Senator,3,REP,Deb Fischer,351
 Phelps,Ward 3,Senator,3,REP,Deb Fischer,415
 Phelps,Ward 4,Senator,3,REP,Deb Fischer,451
 Phelps,Dawson PPD,Senator,3,REP,Deb Fischer,0
-Phelps,EV/AB,Senator,3,REP,Deb Fischer,0
 Phelps,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Phelps,Provisional,Senator,3,REP,Deb Fischer,0
 Phelps,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -110,7 +105,6 @@ Phelps,Ward 2,Senator,3,DEM,Bob Kerrey,148
 Phelps,Ward 3,Senator,3,DEM,Bob Kerrey,121
 Phelps,Ward 4,Senator,3,DEM,Bob Kerrey,121
 Phelps,Dawson PPD,Senator,3,DEM,Bob Kerrey,0
-Phelps,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Phelps,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Phelps,Provisional,Senator,3,DEM,Bob Kerrey,0
 Phelps,Countywide,Representative,3,REP,Adrian Smith,0
@@ -129,7 +123,6 @@ Phelps,Ward 2,Representative,3,REP,Adrian Smith,388
 Phelps,Ward 3,Representative,3,REP,Adrian Smith,434
 Phelps,Ward 4,Representative,3,REP,Adrian Smith,467
 Phelps,Dawson PPD,Representative,3,REP,Adrian Smith,0
-Phelps,EV/AB,Representative,3,REP,Adrian Smith,0
 Phelps,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Phelps,Provisional,Representative,3,REP,Adrian Smith,0
 Phelps,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -148,6 +141,5 @@ Phelps,Ward 2,Representative,3,DEM,Mark Sullivan,99
 Phelps,Ward 3,Representative,3,DEM,Mark Sullivan,99
 Phelps,Ward 4,Representative,3,DEM,Mark Sullivan,104
 Phelps,Dawson PPD,Representative,3,DEM,Mark Sullivan,0
-Phelps,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Phelps,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Phelps,Provisional,Representative,3,DEM,Mark Sullivan,0

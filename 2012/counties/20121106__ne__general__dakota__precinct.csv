@@ -14,7 +14,6 @@ Dakota,10 - Emerson,President,3,LIB,Gary Johnson and James P. Gray,5
 Dakota,11 - Hubbard,President,3,LIB,Gary Johnson and James P. Gray,4
 Dakota,12 - Omadi,President,3,LIB,Gary Johnson and James P. Gray,10
 Dakota,13 - St. Johns,President,3,LIB,Gary Johnson and James P. Gray,8
-Dakota,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Dakota,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Dakota,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Dakota,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -32,7 +31,6 @@ Dakota,10 - Emerson,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",53
 Dakota,11 - Hubbard,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",97
 Dakota,12 - Omadi,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",149
 Dakota,13 - St. Johns,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",130
-Dakota,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dakota,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",7
 Dakota,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Dakota,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -50,7 +48,6 @@ Dakota,10 - Emerson,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dakota,11 - Hubbard,President,3,ZZZ,Randall A. Terry and Marjorie Smith,3
 Dakota,12 - Omadi,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dakota,13 - St. Johns,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
-Dakota,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dakota,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dakota,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Dakota,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -68,7 +65,6 @@ Dakota,10 - Emerson,President,3,REP,Mitt Romney and Paul Ryan,120
 Dakota,11 - Hubbard,President,3,REP,Mitt Romney and Paul Ryan,100
 Dakota,12 - Omadi,President,3,REP,Mitt Romney and Paul Ryan,262
 Dakota,13 - St. Johns,President,3,REP,Mitt Romney and Paul Ryan,212
-Dakota,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Dakota,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Dakota,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Dakota,Countywide,Senator,3,REP,Deb Fischer,0
@@ -86,7 +82,6 @@ Dakota,10 - Emerson,Senator,3,REP,Deb Fischer,107
 Dakota,11 - Hubbard,Senator,3,REP,Deb Fischer,88
 Dakota,12 - Omadi,Senator,3,REP,Deb Fischer,239
 Dakota,13 - St. Johns,Senator,3,REP,Deb Fischer,171
-Dakota,EV/AB,Senator,3,REP,Deb Fischer,0
 Dakota,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Dakota,Provisional,Senator,3,REP,Deb Fischer,0
 Dakota,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -104,7 +99,6 @@ Dakota,10 - Emerson,Senator,3,DEM,Bob Kerrey,66
 Dakota,11 - Hubbard,Senator,3,DEM,Bob Kerrey,116
 Dakota,12 - Omadi,Senator,3,DEM,Bob Kerrey,181
 Dakota,13 - St. Johns,Senator,3,DEM,Bob Kerrey,180
-Dakota,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Dakota,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Dakota,Provisional,Senator,3,DEM,Bob Kerrey,0
 Dakota,Countywide,Representative,3,REP,Adrian Smith,0
@@ -122,7 +116,6 @@ Dakota,10 - Emerson,Representative,3,REP,Adrian Smith,101
 Dakota,11 - Hubbard,Representative,3,REP,Adrian Smith,79
 Dakota,12 - Omadi,Representative,3,REP,Adrian Smith,232
 Dakota,13 - St. Johns,Representative,3,REP,Adrian Smith,174
-Dakota,EV/AB,Representative,3,REP,Adrian Smith,0
 Dakota,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Dakota,Provisional,Representative,3,REP,Adrian Smith,0
 Dakota,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -140,7 +133,6 @@ Dakota,10 - Emerson,Representative,3,DEM,Mark Sullivan,54
 Dakota,11 - Hubbard,Representative,3,DEM,Mark Sullivan,102
 Dakota,12 - Omadi,Representative,3,DEM,Mark Sullivan,122
 Dakota,13 - St. Johns,Representative,3,DEM,Mark Sullivan,150
-Dakota,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Dakota,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Dakota,Provisional,Representative,3,DEM,Mark Sullivan,0
 Dakota,Countywide,Legislature,LD0017,NON,Dave Bloomfield,0
@@ -158,7 +150,6 @@ Dakota,10 - Emerson,Legislature,LD0017,NON,Dave Bloomfield,116
 Dakota,11 - Hubbard,Legislature,LD0017,NON,Dave Bloomfield,116
 Dakota,12 - Omadi,Legislature,LD0017,NON,Dave Bloomfield,225
 Dakota,13 - St. Johns,Legislature,LD0017,NON,Dave Bloomfield,218
-Dakota,EV/AB,Legislature,LD0017,NON,Dave Bloomfield,0
 Dakota,New/Former Resident,Legislature,LD0017,NON,Dave Bloomfield,0
 Dakota,Provisional,Legislature,LD0017,NON,Dave Bloomfield,0
 Dakota,Countywide,Legislature,LD0017,NON,Van Phillips,0
@@ -176,6 +167,5 @@ Dakota,10 - Emerson,Legislature,LD0017,NON,Van Phillips,47
 Dakota,11 - Hubbard,Legislature,LD0017,NON,Van Phillips,72
 Dakota,12 - Omadi,Legislature,LD0017,NON,Van Phillips,132
 Dakota,13 - St. Johns,Legislature,LD0017,NON,Van Phillips,105
-Dakota,EV/AB,Legislature,LD0017,NON,Van Phillips,0
 Dakota,New/Former Resident,Legislature,LD0017,NON,Van Phillips,0
 Dakota,Provisional,Legislature,LD0017,NON,Van Phillips,0

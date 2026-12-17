@@ -14,7 +14,6 @@ Cedar,Precinct 10 (17-18),U.S. Senate,3,DEM,Dave Domina,32
 Cedar,Precinct 11 (19),U.S. Senate,3,DEM,Dave Domina,115
 Cedar,Precinct 12 (20),U.S. Senate,3,DEM,Dave Domina,38
 Cedar,Precinct 13 (21),U.S. Senate,3,DEM,Dave Domina,83
-Cedar,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Cedar,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Cedar,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Cedar,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
@@ -31,7 +30,6 @@ Cedar,Precinct 10 (17-18),U.S. Senate,3,,Jim Jenkins,0
 Cedar,Precinct 11 (19),U.S. Senate,3,,Jim Jenkins,8
 Cedar,Precinct 12 (20),U.S. Senate,3,,Jim Jenkins,1
 Cedar,Precinct 13 (21),U.S. Senate,3,,Jim Jenkins,2
-Cedar,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Cedar,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Cedar,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Cedar,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,168
@@ -48,7 +46,6 @@ Cedar,Precinct 10 (17-18),U.S. Senate,3,REP,Ben Sasse,64
 Cedar,Precinct 11 (19),U.S. Senate,3,REP,Ben Sasse,245
 Cedar,Precinct 12 (20),U.S. Senate,3,REP,Ben Sasse,57
 Cedar,Precinct 13 (21),U.S. Senate,3,REP,Ben Sasse,296
-Cedar,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Cedar,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Cedar,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Cedar,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,3
@@ -65,7 +62,6 @@ Cedar,Precinct 10 (17-18),U.S. Senate,3,,Todd F. Watson,0
 Cedar,Precinct 11 (19),U.S. Senate,3,,Todd F. Watson,5
 Cedar,Precinct 12 (20),U.S. Senate,3,,Todd F. Watson,5
 Cedar,Precinct 13 (21),U.S. Senate,3,,Todd F. Watson,4
-Cedar,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Cedar,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Cedar,Countywide,U.S. House,3,REP,Adrian Smith,0
 Cedar,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,222
@@ -82,7 +78,6 @@ Cedar,Precinct 10 (17-18),U.S. House,3,REP,Adrian Smith,77
 Cedar,Precinct 11 (19),U.S. House,3,REP,Adrian Smith,292
 Cedar,Precinct 12 (20),U.S. House,3,REP,Adrian Smith,72
 Cedar,Precinct 13 (21),U.S. House,3,REP,Adrian Smith,334
-Cedar,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Cedar,Provisional,U.S. House,3,REP,Adrian Smith,0
 Cedar,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Cedar,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,60
@@ -99,7 +94,6 @@ Cedar,Precinct 10 (17-18),U.S. House,3,DEM,Mark Sullivan,14
 Cedar,Precinct 11 (19),U.S. House,3,DEM,Mark Sullivan,66
 Cedar,Precinct 12 (20),U.S. House,3,DEM,Mark Sullivan,20
 Cedar,Precinct 13 (21),U.S. House,3,DEM,Mark Sullivan,48
-Cedar,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Cedar,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Cedar,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Cedar,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,101
@@ -116,7 +110,6 @@ Cedar,Precinct 10 (17-18),Governor,3,DEM,Chuck Hassebrook and Jane Raybould,28
 Cedar,Precinct 11 (19),Governor,3,DEM,Chuck Hassebrook and Jane Raybould,128
 Cedar,Precinct 12 (20),Governor,3,DEM,Chuck Hassebrook and Jane Raybould,30
 Cedar,Precinct 13 (21),Governor,3,DEM,Chuck Hassebrook and Jane Raybould,74
-Cedar,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Cedar,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Cedar,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Cedar,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,177
@@ -133,7 +126,6 @@ Cedar,Precinct 10 (17-18),Governor,3,REP,Pete Ricketts and Mike Foley,59
 Cedar,Precinct 11 (19),Governor,3,REP,Pete Ricketts and Mike Foley,231
 Cedar,Precinct 12 (20),Governor,3,REP,Pete Ricketts and Mike Foley,64
 Cedar,Precinct 13 (21),Governor,3,REP,Pete Ricketts and Mike Foley,297
-Cedar,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Cedar,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Cedar,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cedar,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,6
@@ -150,7 +142,6 @@ Cedar,Precinct 10 (17-18),Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman
 Cedar,Precinct 11 (19),Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,9
 Cedar,Precinct 12 (20),Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Cedar,Precinct 13 (21),Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,10
-Cedar,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cedar,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cedar,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Cedar,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,50
@@ -167,7 +158,6 @@ Cedar,Precinct 10 (17-18),Secretary of State,3,LIB,Ben Backus,18
 Cedar,Precinct 11 (19),Secretary of State,3,LIB,Ben Backus,63
 Cedar,Precinct 12 (20),Secretary of State,3,LIB,Ben Backus,17
 Cedar,Precinct 13 (21),Secretary of State,3,LIB,Ben Backus,54
-Cedar,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Cedar,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Cedar,Countywide,Secretary of State,3,REP,John A. Gale,0
 Cedar,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,199
@@ -184,7 +174,6 @@ Cedar,Precinct 10 (17-18),Secretary of State,3,REP,John A. Gale,65
 Cedar,Precinct 11 (19),Secretary of State,3,REP,John A. Gale,266
 Cedar,Precinct 12 (20),Secretary of State,3,REP,John A. Gale,70
 Cedar,Precinct 13 (21),Secretary of State,3,REP,John A. Gale,300
-Cedar,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Cedar,Provisional,Secretary of State,3,REP,John A. Gale,0
 Cedar,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Cedar,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,8
@@ -201,7 +190,6 @@ Cedar,Precinct 10 (17-18),State Treasurer,3,LIB,Michael Knebel,7
 Cedar,Precinct 11 (19),State Treasurer,3,LIB,Michael Knebel,15
 Cedar,Precinct 12 (20),State Treasurer,3,LIB,Michael Knebel,5
 Cedar,Precinct 13 (21),State Treasurer,3,LIB,Michael Knebel,16
-Cedar,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Cedar,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Cedar,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Cedar,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,54
@@ -218,7 +206,6 @@ Cedar,Precinct 10 (17-18),State Treasurer,3,DEM,Michael J. O'Hara,12
 Cedar,Precinct 11 (19),State Treasurer,3,DEM,Michael J. O'Hara,44
 Cedar,Precinct 12 (20),State Treasurer,3,DEM,Michael J. O'Hara,16
 Cedar,Precinct 13 (21),State Treasurer,3,DEM,Michael J. O'Hara,31
-Cedar,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Cedar,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Cedar,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Cedar,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,204
@@ -235,7 +222,6 @@ Cedar,Precinct 10 (17-18),State Treasurer,3,REP,Don Stenberg,71
 Cedar,Precinct 11 (19),State Treasurer,3,REP,Don Stenberg,289
 Cedar,Precinct 12 (20),State Treasurer,3,REP,Don Stenberg,74
 Cedar,Precinct 13 (21),State Treasurer,3,REP,Don Stenberg,333
-Cedar,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Cedar,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Cedar,Countywide,Attorney General,3,REP,Doug Peterson,0
 Cedar,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,191
@@ -252,7 +238,6 @@ Cedar,Precinct 10 (17-18),Attorney General,3,REP,Doug Peterson,62
 Cedar,Precinct 11 (19),Attorney General,3,REP,Doug Peterson,268
 Cedar,Precinct 12 (20),Attorney General,3,REP,Doug Peterson,61
 Cedar,Precinct 13 (21),Attorney General,3,REP,Doug Peterson,320
-Cedar,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Cedar,Provisional,Attorney General,3,REP,Doug Peterson,0
 Cedar,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Cedar,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,68
@@ -269,7 +254,6 @@ Cedar,Precinct 10 (17-18),Attorney General,3,DEM,Janet Stewart,24
 Cedar,Precinct 11 (19),Attorney General,3,DEM,Janet Stewart,61
 Cedar,Precinct 12 (20),Attorney General,3,DEM,Janet Stewart,29
 Cedar,Precinct 13 (21),Attorney General,3,DEM,Janet Stewart,53
-Cedar,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Cedar,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Cedar,Countywide,Auditor,3,REP,Charlie Janssen,0
 Cedar,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,168
@@ -286,7 +270,6 @@ Cedar,Precinct 10 (17-18),Auditor,3,REP,Charlie Janssen,58
 Cedar,Precinct 11 (19),Auditor,3,REP,Charlie Janssen,219
 Cedar,Precinct 12 (20),Auditor,3,REP,Charlie Janssen,63
 Cedar,Precinct 13 (21),Auditor,3,REP,Charlie Janssen,294
-Cedar,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Cedar,Provisional,Auditor,3,REP,Charlie Janssen,0
 Cedar,Countywide,Auditor,3,DEM,Amanda McGill,0
 Cedar,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,83
@@ -303,7 +286,6 @@ Cedar,Precinct 10 (17-18),Auditor,3,DEM,Amanda McGill,21
 Cedar,Precinct 11 (19),Auditor,3,DEM,Amanda McGill,85
 Cedar,Precinct 12 (20),Auditor,3,DEM,Amanda McGill,23
 Cedar,Precinct 13 (21),Auditor,3,DEM,Amanda McGill,67
-Cedar,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Cedar,Provisional,Auditor,3,DEM,Amanda McGill,0
 Cedar,Countywide,Legislature,LD0040,NON,Keith F. Kube,0
 Cedar,Absentee/Early Vote,Legislature,LD0040,NON,Keith F. Kube,109
@@ -320,7 +302,6 @@ Cedar,Precinct 10 (17-18),Legislature,LD0040,NON,Keith F. Kube,36
 Cedar,Precinct 11 (19),Legislature,LD0040,NON,Keith F. Kube,94
 Cedar,Precinct 12 (20),Legislature,LD0040,NON,Keith F. Kube,31
 Cedar,Precinct 13 (21),Legislature,LD0040,NON,Keith F. Kube,85
-Cedar,Absentee/Early Vote,Legislature,LD0040,NON,Keith F. Kube,0
 Cedar,Provisional,Legislature,LD0040,NON,Keith F. Kube,0
 Cedar,Countywide,Legislature,LD0040,NON,Tyson Rope Larson,0
 Cedar,Absentee/Early Vote,Legislature,LD0040,NON,Tyson Rope Larson,165
@@ -337,5 +318,4 @@ Cedar,Precinct 10 (17-18),Legislature,LD0040,NON,Tyson Rope Larson,54
 Cedar,Precinct 11 (19),Legislature,LD0040,NON,Tyson Rope Larson,248
 Cedar,Precinct 12 (20),Legislature,LD0040,NON,Tyson Rope Larson,62
 Cedar,Precinct 13 (21),Legislature,LD0040,NON,Tyson Rope Larson,279
-Cedar,Absentee/Early Vote,Legislature,LD0040,NON,Tyson Rope Larson,0
 Cedar,Provisional,Legislature,LD0040,NON,Tyson Rope Larson,0

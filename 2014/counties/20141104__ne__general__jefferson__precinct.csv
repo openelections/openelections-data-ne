@@ -11,7 +11,6 @@ Jefferson,Ward I,U.S. Senate,3,DEM,Dave Domina,65
 Jefferson,Ward II,U.S. Senate,3,DEM,Dave Domina,43
 Jefferson,Ward III,U.S. Senate,3,DEM,Dave Domina,67
 Jefferson,Ward IV,U.S. Senate,3,DEM,Dave Domina,76
-Jefferson,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Jefferson,Provisional,U.S. Senate,3,DEM,Dave Domina,4
 Jefferson,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Jefferson,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,6
@@ -25,7 +24,6 @@ Jefferson,Ward I,U.S. Senate,3,,Jim Jenkins,8
 Jefferson,Ward II,U.S. Senate,3,,Jim Jenkins,3
 Jefferson,Ward III,U.S. Senate,3,,Jim Jenkins,9
 Jefferson,Ward IV,U.S. Senate,3,,Jim Jenkins,3
-Jefferson,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Jefferson,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Jefferson,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Jefferson,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,202
@@ -39,7 +37,6 @@ Jefferson,Ward I,U.S. Senate,3,REP,Ben Sasse,138
 Jefferson,Ward II,U.S. Senate,3,REP,Ben Sasse,100
 Jefferson,Ward III,U.S. Senate,3,REP,Ben Sasse,191
 Jefferson,Ward IV,U.S. Senate,3,REP,Ben Sasse,185
-Jefferson,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Jefferson,Provisional,U.S. Senate,3,REP,Ben Sasse,9
 Jefferson,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Jefferson,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,3
@@ -53,7 +50,6 @@ Jefferson,Ward I,U.S. Senate,3,,Todd F. Watson,6
 Jefferson,Ward II,U.S. Senate,3,,Todd F. Watson,0
 Jefferson,Ward III,U.S. Senate,3,,Todd F. Watson,3
 Jefferson,Ward IV,U.S. Senate,3,,Todd F. Watson,3
-Jefferson,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Jefferson,Provisional,U.S. Senate,3,,Todd F. Watson,1
 Jefferson,Countywide,U.S. House,3,REP,Adrian Smith,0
 Jefferson,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,200
@@ -67,7 +63,6 @@ Jefferson,Ward I,U.S. House,3,REP,Adrian Smith,144
 Jefferson,Ward II,U.S. House,3,REP,Adrian Smith,100
 Jefferson,Ward III,U.S. House,3,REP,Adrian Smith,200
 Jefferson,Ward IV,U.S. House,3,REP,Adrian Smith,189
-Jefferson,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Jefferson,Provisional,U.S. House,3,REP,Adrian Smith,5
 Jefferson,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Jefferson,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,116
@@ -81,7 +76,6 @@ Jefferson,Ward I,U.S. House,3,DEM,Mark Sullivan,64
 Jefferson,Ward II,U.S. House,3,DEM,Mark Sullivan,47
 Jefferson,Ward III,U.S. House,3,DEM,Mark Sullivan,69
 Jefferson,Ward IV,U.S. House,3,DEM,Mark Sullivan,71
-Jefferson,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Jefferson,Provisional,U.S. House,3,DEM,Mark Sullivan,8
 Jefferson,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Jefferson,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,144
@@ -95,7 +89,6 @@ Jefferson,Ward I,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,100
 Jefferson,Ward II,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,70
 Jefferson,Ward III,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,97
 Jefferson,Ward IV,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,99
-Jefferson,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Jefferson,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,7
 Jefferson,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Jefferson,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,164
@@ -109,7 +102,6 @@ Jefferson,Ward I,Governor,3,REP,Pete Ricketts and Mike Foley,103
 Jefferson,Ward II,Governor,3,REP,Pete Ricketts and Mike Foley,71
 Jefferson,Ward III,Governor,3,REP,Pete Ricketts and Mike Foley,156
 Jefferson,Ward IV,Governor,3,REP,Pete Ricketts and Mike Foley,150
-Jefferson,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Jefferson,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,6
 Jefferson,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Jefferson,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,10
@@ -123,7 +115,6 @@ Jefferson,Ward I,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 Jefferson,Ward II,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,6
 Jefferson,Ward III,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,15
 Jefferson,Ward IV,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,12
-Jefferson,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Jefferson,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Jefferson,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Jefferson,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,87
@@ -137,7 +128,6 @@ Jefferson,Ward I,Secretary of State,3,LIB,Ben Backus,52
 Jefferson,Ward II,Secretary of State,3,LIB,Ben Backus,46
 Jefferson,Ward III,Secretary of State,3,LIB,Ben Backus,58
 Jefferson,Ward IV,Secretary of State,3,LIB,Ben Backus,45
-Jefferson,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Jefferson,Provisional,Secretary of State,3,LIB,Ben Backus,5
 Jefferson,Countywide,Secretary of State,3,REP,John A. Gale,0
 Jefferson,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,208
@@ -151,7 +141,6 @@ Jefferson,Ward I,Secretary of State,3,REP,John A. Gale,143
 Jefferson,Ward II,Secretary of State,3,REP,John A. Gale,88
 Jefferson,Ward III,Secretary of State,3,REP,John A. Gale,194
 Jefferson,Ward IV,Secretary of State,3,REP,John A. Gale,200
-Jefferson,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Jefferson,Provisional,Secretary of State,3,REP,John A. Gale,7
 Jefferson,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Jefferson,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,11
@@ -165,7 +154,6 @@ Jefferson,Ward I,State Treasurer,3,LIB,Michael Knebel,19
 Jefferson,Ward II,State Treasurer,3,LIB,Michael Knebel,6
 Jefferson,Ward III,State Treasurer,3,LIB,Michael Knebel,18
 Jefferson,Ward IV,State Treasurer,3,LIB,Michael Knebel,15
-Jefferson,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Jefferson,Provisional,State Treasurer,3,LIB,Michael Knebel,1
 Jefferson,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Jefferson,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,94
@@ -179,7 +167,6 @@ Jefferson,Ward I,State Treasurer,3,DEM,Michael J. O'Hara,51
 Jefferson,Ward II,State Treasurer,3,DEM,Michael J. O'Hara,34
 Jefferson,Ward III,State Treasurer,3,DEM,Michael J. O'Hara,50
 Jefferson,Ward IV,State Treasurer,3,DEM,Michael J. O'Hara,51
-Jefferson,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Jefferson,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,3
 Jefferson,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Jefferson,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,212
@@ -193,7 +180,6 @@ Jefferson,Ward I,State Treasurer,3,REP,Don Stenberg,139
 Jefferson,Ward II,State Treasurer,3,REP,Don Stenberg,104
 Jefferson,Ward III,State Treasurer,3,REP,Don Stenberg,196
 Jefferson,Ward IV,State Treasurer,3,REP,Don Stenberg,191
-Jefferson,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Jefferson,Provisional,State Treasurer,3,REP,Don Stenberg,8
 Jefferson,Countywide,Attorney General,3,REP,Doug Peterson,0
 Jefferson,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,173
@@ -207,7 +193,6 @@ Jefferson,Ward I,Attorney General,3,REP,Doug Peterson,146
 Jefferson,Ward II,Attorney General,3,REP,Doug Peterson,103
 Jefferson,Ward III,Attorney General,3,REP,Doug Peterson,182
 Jefferson,Ward IV,Attorney General,3,REP,Doug Peterson,175
-Jefferson,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Jefferson,Provisional,Attorney General,3,REP,Doug Peterson,6
 Jefferson,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Jefferson,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,129
@@ -221,7 +206,6 @@ Jefferson,Ward I,Attorney General,3,DEM,Janet Stewart,64
 Jefferson,Ward II,Attorney General,3,DEM,Janet Stewart,40
 Jefferson,Ward III,Attorney General,3,DEM,Janet Stewart,73
 Jefferson,Ward IV,Attorney General,3,DEM,Janet Stewart,77
-Jefferson,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Jefferson,Provisional,Attorney General,3,DEM,Janet Stewart,6
 Jefferson,Countywide,Auditor,3,REP,Charlie Janssen,0
 Jefferson,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,154
@@ -235,7 +219,6 @@ Jefferson,Ward I,Auditor,3,REP,Charlie Janssen,112
 Jefferson,Ward II,Auditor,3,REP,Charlie Janssen,77
 Jefferson,Ward III,Auditor,3,REP,Charlie Janssen,157
 Jefferson,Ward IV,Auditor,3,REP,Charlie Janssen,129
-Jefferson,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Jefferson,Provisional,Auditor,3,REP,Charlie Janssen,7
 Jefferson,Countywide,Auditor,3,DEM,Amanda McGill,0
 Jefferson,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,140
@@ -249,7 +232,6 @@ Jefferson,Ward I,Auditor,3,DEM,Amanda McGill,90
 Jefferson,Ward II,Auditor,3,DEM,Amanda McGill,56
 Jefferson,Ward III,Auditor,3,DEM,Amanda McGill,91
 Jefferson,Ward IV,Auditor,3,DEM,Amanda McGill,104
-Jefferson,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Jefferson,Provisional,Auditor,3,DEM,Amanda McGill,6
 Jefferson,Countywide,Legislature,LD0032,NON,Laura Ebke,0
 Jefferson,Absentee/Early Vote,Legislature,LD0032,NON,Laura Ebke,195
@@ -263,7 +245,6 @@ Jefferson,Ward I,Legislature,LD0032,NON,Laura Ebke,127
 Jefferson,Ward II,Legislature,LD0032,NON,Laura Ebke,90
 Jefferson,Ward III,Legislature,LD0032,NON,Laura Ebke,171
 Jefferson,Ward IV,Legislature,LD0032,NON,Laura Ebke,175
-Jefferson,Absentee/Early Vote,Legislature,LD0032,NON,Laura Ebke,0
 Jefferson,Provisional,Legislature,LD0032,NON,Laura Ebke,9
 Jefferson,Countywide,Legislature,LD0032,NON,Phil Hardenburger,0
 Jefferson,Absentee/Early Vote,Legislature,LD0032,NON,Phil Hardenburger,113
@@ -277,5 +258,4 @@ Jefferson,Ward I,Legislature,LD0032,NON,Phil Hardenburger,81
 Jefferson,Ward II,Legislature,LD0032,NON,Phil Hardenburger,58
 Jefferson,Ward III,Legislature,LD0032,NON,Phil Hardenburger,94
 Jefferson,Ward IV,Legislature,LD0032,NON,Phil Hardenburger,79
-Jefferson,Absentee/Early Vote,Legislature,LD0032,NON,Phil Hardenburger,0
 Jefferson,Provisional,Legislature,LD0032,NON,Phil Hardenburger,4

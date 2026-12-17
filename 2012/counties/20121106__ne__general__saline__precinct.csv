@@ -13,8 +13,6 @@ Saline,Wilber 2,President,3,LIB,Gary Johnson and James P. Gray,6
 Saline,Olive,President,3,LIB,Gary Johnson and James P. Gray,1
 Saline,South Fork,President,3,LIB,Gary Johnson and James P. Gray,4
 Saline,DeWitt,President,3,LIB,Gary Johnson and James P. Gray,4
-Saline,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
-Saline,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Saline,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Saline,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Saline,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -31,8 +29,6 @@ Saline,Wilber 2,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",133
 Saline,Olive,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",65
 Saline,South Fork,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",97
 Saline,DeWitt,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",152
-Saline,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Saline,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Saline,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Saline,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Saline,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -49,8 +45,6 @@ Saline,Wilber 2,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saline,Olive,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Saline,South Fork,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saline,DeWitt,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
-Saline,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Saline,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saline,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saline,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Saline,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -67,8 +61,6 @@ Saline,Wilber 2,President,3,REP,Mitt Romney and Paul Ryan,190
 Saline,Olive,President,3,REP,Mitt Romney and Paul Ryan,84
 Saline,South Fork,President,3,REP,Mitt Romney and Paul Ryan,104
 Saline,DeWitt,President,3,REP,Mitt Romney and Paul Ryan,181
-Saline,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
-Saline,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Saline,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Saline,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Saline,Countywide,Senator,3,REP,Deb Fischer,0
@@ -85,8 +77,6 @@ Saline,Wilber 2,Senator,3,REP,Deb Fischer,173
 Saline,Olive,Senator,3,REP,Deb Fischer,86
 Saline,South Fork,Senator,3,REP,Deb Fischer,110
 Saline,DeWitt,Senator,3,REP,Deb Fischer,156
-Saline,EV/AB,Senator,3,REP,Deb Fischer,0
-Saline,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Saline,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Saline,Provisional,Senator,3,REP,Deb Fischer,0
 Saline,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -103,8 +93,6 @@ Saline,Wilber 2,Senator,3,DEM,Bob Kerrey,151
 Saline,Olive,Senator,3,DEM,Bob Kerrey,65
 Saline,South Fork,Senator,3,DEM,Bob Kerrey,97
 Saline,DeWitt,Senator,3,DEM,Bob Kerrey,185
-Saline,EV/AB,Senator,3,DEM,Bob Kerrey,0
-Saline,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Saline,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Saline,Provisional,Senator,3,DEM,Bob Kerrey,0
 Saline,Countywide,Representative,3,REP,Adrian Smith,0
@@ -121,8 +109,6 @@ Saline,Wilber 2,Representative,3,REP,Adrian Smith,196
 Saline,Olive,Representative,3,REP,Adrian Smith,98
 Saline,South Fork,Representative,3,REP,Adrian Smith,127
 Saline,DeWitt,Representative,3,REP,Adrian Smith,204
-Saline,EV/AB,Representative,3,REP,Adrian Smith,0
-Saline,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Saline,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Saline,Provisional,Representative,3,REP,Adrian Smith,0
 Saline,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -139,7 +125,5 @@ Saline,Wilber 2,Representative,3,DEM,Mark Sullivan,117
 Saline,Olive,Representative,3,DEM,Mark Sullivan,47
 Saline,South Fork,Representative,3,DEM,Mark Sullivan,67
 Saline,DeWitt,Representative,3,DEM,Mark Sullivan,125
-Saline,EV/AB,Representative,3,DEM,Mark Sullivan,0
-Saline,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Saline,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Saline,Provisional,Representative,3,DEM,Mark Sullivan,0

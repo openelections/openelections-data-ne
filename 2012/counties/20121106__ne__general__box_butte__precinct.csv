@@ -1,6 +1,5 @@
 county,precinct,office,district,party,candidate,votes
 Box Butte,Countywide,President,3,LIB,Gary Johnson and James P. Gray,0
-Box Butte,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Box Butte,Precinct 1,President,3,LIB,Gary Johnson and James P. Gray,7
 Box Butte,Precinct 2,President,3,LIB,Gary Johnson and James P. Gray,8
 Box Butte,Precinct 3,President,3,LIB,Gary Johnson and James P. Gray,9
@@ -14,7 +13,6 @@ Box Butte,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,18
 Box Butte,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Box Butte,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Box Butte,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Box Butte,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Box Butte,Precinct 1,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",128
 Box Butte,Precinct 2,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",140
 Box Butte,Precinct 3,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",147
@@ -28,7 +26,6 @@ Box Butte,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",608
 Box Butte,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Box Butte,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Box Butte,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Box Butte,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Box Butte,Precinct 1,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Box Butte,Precinct 2,President,3,ZZZ,Randall A. Terry and Marjorie Smith,6
 Box Butte,Precinct 3,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
@@ -42,7 +39,6 @@ Box Butte,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,6
 Box Butte,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Box Butte,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Box Butte,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
-Box Butte,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Box Butte,Precinct 1,President,3,REP,Mitt Romney and Paul Ryan,192
 Box Butte,Precinct 2,President,3,REP,Mitt Romney and Paul Ryan,217
 Box Butte,Precinct 3,President,3,REP,Mitt Romney and Paul Ryan,177
@@ -56,7 +52,6 @@ Box Butte,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,742
 Box Butte,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,3
 Box Butte,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Box Butte,Countywide,Senator,3,REP,Deb Fischer,0
-Box Butte,EV/AB,Senator,3,REP,Deb Fischer,0
 Box Butte,Precinct 1,Senator,3,REP,Deb Fischer,198
 Box Butte,Precinct 2,Senator,3,REP,Deb Fischer,223
 Box Butte,Precinct 3,Senator,3,REP,Deb Fischer,161
@@ -70,7 +65,6 @@ Box Butte,EV/AB,Senator,3,REP,Deb Fischer,736
 Box Butte,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Box Butte,Provisional,Senator,3,REP,Deb Fischer,0
 Box Butte,Countywide,Senator,3,DEM,Bob Kerrey,0
-Box Butte,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Box Butte,Precinct 1,Senator,3,DEM,Bob Kerrey,136
 Box Butte,Precinct 2,Senator,3,DEM,Bob Kerrey,148
 Box Butte,Precinct 3,Senator,3,DEM,Bob Kerrey,177
@@ -84,7 +78,6 @@ Box Butte,EV/AB,Senator,3,DEM,Bob Kerrey,645
 Box Butte,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Box Butte,Provisional,Senator,3,DEM,Bob Kerrey,0
 Box Butte,Countywide,Representative,3,REP,Adrian Smith,0
-Box Butte,EV/AB,Representative,3,REP,Adrian Smith,0
 Box Butte,Precinct 1,Representative,3,REP,Adrian Smith,230
 Box Butte,Precinct 2,Representative,3,REP,Adrian Smith,277
 Box Butte,Precinct 3,Representative,3,REP,Adrian Smith,211
@@ -98,7 +91,6 @@ Box Butte,EV/AB,Representative,3,REP,Adrian Smith,841
 Box Butte,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Box Butte,Provisional,Representative,3,REP,Adrian Smith,0
 Box Butte,Countywide,Representative,3,DEM,Mark Sullivan,0
-Box Butte,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Box Butte,Precinct 1,Representative,3,DEM,Mark Sullivan,96
 Box Butte,Precinct 2,Representative,3,DEM,Mark Sullivan,96
 Box Butte,Precinct 3,Representative,3,DEM,Mark Sullivan,125
@@ -112,7 +104,6 @@ Box Butte,EV/AB,Representative,3,DEM,Mark Sullivan,520
 Box Butte,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Box Butte,Provisional,Representative,3,DEM,Mark Sullivan,0
 Box Butte,Countywide,Legislature,LD0043,NON,Al Davis,0
-Box Butte,EV/AB,Legislature,LD0043,NON,Al Davis,0
 Box Butte,Precinct 1,Legislature,LD0043,NON,Al Davis,240
 Box Butte,Precinct 2,Legislature,LD0043,NON,Al Davis,254
 Box Butte,Precinct 3,Legislature,LD0043,NON,Al Davis,244
@@ -126,7 +117,6 @@ Box Butte,EV/AB,Legislature,LD0043,NON,Al Davis,728
 Box Butte,New/Former Resident,Legislature,LD0043,NON,Al Davis,0
 Box Butte,Provisional,Legislature,LD0043,NON,Al Davis,0
 Box Butte,Countywide,Legislature,LD0043,NON,John W. Ravenscroft,0
-Box Butte,EV/AB,Legislature,LD0043,NON,John W. Ravenscroft,0
 Box Butte,Precinct 1,Legislature,LD0043,NON,John W. Ravenscroft,77
 Box Butte,Precinct 2,Legislature,LD0043,NON,John W. Ravenscroft,103
 Box Butte,Precinct 3,Legislature,LD0043,NON,John W. Ravenscroft,79
@@ -140,7 +130,6 @@ Box Butte,EV/AB,Legislature,LD0043,NON,John W. Ravenscroft,333
 Box Butte,New/Former Resident,Legislature,LD0043,NON,John W. Ravenscroft,0
 Box Butte,Provisional,Legislature,LD0043,NON,John W. Ravenscroft,0
 Box Butte,Countywide,Legislature,LD0047,NON,Ken Schilz,0
-Box Butte,EV/AB,Legislature,LD0047,NON,Ken Schilz,0
 Box Butte,Precinct 1,Legislature,LD0047,NON,Ken Schilz,0
 Box Butte,Precinct 2,Legislature,LD0047,NON,Ken Schilz,0
 Box Butte,Precinct 3,Legislature,LD0047,NON,Ken Schilz,0

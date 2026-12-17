@@ -25,7 +25,6 @@ Lincoln,Osgood,U.S. Senate,3,DEM,Dave Domina,106
 Lincoln,Sellers,U.S. Senate,3,DEM,Dave Domina,47
 Lincoln,Sutherland,U.S. Senate,3,DEM,Dave Domina,89
 Lincoln,Wallace,U.S. Senate,3,DEM,Dave Domina,24
-Lincoln,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Lincoln,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Lincoln,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Lincoln,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,79
@@ -53,7 +52,6 @@ Lincoln,Osgood,U.S. Senate,3,,Jim Jenkins,14
 Lincoln,Sellers,U.S. Senate,3,,Jim Jenkins,8
 Lincoln,Sutherland,U.S. Senate,3,,Jim Jenkins,24
 Lincoln,Wallace,U.S. Senate,3,,Jim Jenkins,7
-Lincoln,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Lincoln,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Lincoln,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Lincoln,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,1417
@@ -81,7 +79,6 @@ Lincoln,Osgood,U.S. Senate,3,REP,Ben Sasse,466
 Lincoln,Sellers,U.S. Senate,3,REP,Ben Sasse,235
 Lincoln,Sutherland,U.S. Senate,3,REP,Ben Sasse,422
 Lincoln,Wallace,U.S. Senate,3,REP,Ben Sasse,197
-Lincoln,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Lincoln,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Lincoln,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Lincoln,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,29
@@ -109,7 +106,6 @@ Lincoln,Osgood,U.S. Senate,3,,Todd F. Watson,4
 Lincoln,Sellers,U.S. Senate,3,,Todd F. Watson,2
 Lincoln,Sutherland,U.S. Senate,3,,Todd F. Watson,4
 Lincoln,Wallace,U.S. Senate,3,,Todd F. Watson,0
-Lincoln,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Lincoln,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Lincoln,Countywide,U.S. House,3,REP,Adrian Smith,0
 Lincoln,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,1475
@@ -137,7 +133,6 @@ Lincoln,Osgood,U.S. House,3,REP,Adrian Smith,483
 Lincoln,Sellers,U.S. House,3,REP,Adrian Smith,239
 Lincoln,Sutherland,U.S. House,3,REP,Adrian Smith,443
 Lincoln,Wallace,U.S. House,3,REP,Adrian Smith,194
-Lincoln,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Lincoln,Provisional,U.S. House,3,REP,Adrian Smith,0
 Lincoln,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Lincoln,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,712
@@ -165,7 +160,6 @@ Lincoln,Osgood,U.S. House,3,DEM,Mark Sullivan,104
 Lincoln,Sellers,U.S. House,3,DEM,Mark Sullivan,52
 Lincoln,Sutherland,U.S. House,3,DEM,Mark Sullivan,96
 Lincoln,Wallace,U.S. House,3,DEM,Mark Sullivan,36
-Lincoln,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Lincoln,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Lincoln,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Lincoln,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,848
@@ -193,7 +187,6 @@ Lincoln,Osgood,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,139
 Lincoln,Sellers,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,63
 Lincoln,Sutherland,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,155
 Lincoln,Wallace,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,54
-Lincoln,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Lincoln,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Lincoln,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Lincoln,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,1275
@@ -221,7 +214,6 @@ Lincoln,Osgood,Governor,3,REP,Pete Ricketts and Mike Foley,431
 Lincoln,Sellers,Governor,3,REP,Pete Ricketts and Mike Foley,222
 Lincoln,Sutherland,Governor,3,REP,Pete Ricketts and Mike Foley,360
 Lincoln,Wallace,Governor,3,REP,Pete Ricketts and Mike Foley,175
-Lincoln,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Lincoln,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Lincoln,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Lincoln,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,69
@@ -249,7 +241,6 @@ Lincoln,Osgood,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,17
 Lincoln,Sellers,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,4
 Lincoln,Sutherland,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,23
 Lincoln,Wallace,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,4
-Lincoln,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Lincoln,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Lincoln,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Lincoln,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,426
@@ -277,7 +268,6 @@ Lincoln,Osgood,Secretary of State,3,LIB,Ben Backus,75
 Lincoln,Sellers,Secretary of State,3,LIB,Ben Backus,33
 Lincoln,Sutherland,Secretary of State,3,LIB,Ben Backus,72
 Lincoln,Wallace,Secretary of State,3,LIB,Ben Backus,23
-Lincoln,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Lincoln,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Lincoln,Countywide,Secretary of State,3,REP,John A. Gale,0
 Lincoln,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,1681
@@ -305,7 +295,6 @@ Lincoln,Osgood,Secretary of State,3,REP,John A. Gale,496
 Lincoln,Sellers,Secretary of State,3,REP,John A. Gale,253
 Lincoln,Sutherland,Secretary of State,3,REP,John A. Gale,439
 Lincoln,Wallace,Secretary of State,3,REP,John A. Gale,194
-Lincoln,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Lincoln,Provisional,Secretary of State,3,REP,John A. Gale,0
 Lincoln,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Lincoln,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,111
@@ -333,7 +322,6 @@ Lincoln,Osgood,State Treasurer,3,LIB,Michael Knebel,17
 Lincoln,Sellers,State Treasurer,3,LIB,Michael Knebel,12
 Lincoln,Sutherland,State Treasurer,3,LIB,Michael Knebel,20
 Lincoln,Wallace,State Treasurer,3,LIB,Michael Knebel,6
-Lincoln,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Lincoln,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Lincoln,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Lincoln,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,566
@@ -361,7 +349,6 @@ Lincoln,Osgood,State Treasurer,3,DEM,Michael J. O'Hara,81
 Lincoln,Sellers,State Treasurer,3,DEM,Michael J. O'Hara,37
 Lincoln,Sutherland,State Treasurer,3,DEM,Michael J. O'Hara,76
 Lincoln,Wallace,State Treasurer,3,DEM,Michael J. O'Hara,27
-Lincoln,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Lincoln,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Lincoln,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Lincoln,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,1465
@@ -389,7 +376,6 @@ Lincoln,Osgood,State Treasurer,3,REP,Don Stenberg,474
 Lincoln,Sellers,State Treasurer,3,REP,Don Stenberg,238
 Lincoln,Sutherland,State Treasurer,3,REP,Don Stenberg,435
 Lincoln,Wallace,State Treasurer,3,REP,Don Stenberg,192
-Lincoln,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Lincoln,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Lincoln,Countywide,Attorney General,3,REP,Doug Peterson,0
 Lincoln,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,1419
@@ -417,7 +403,6 @@ Lincoln,Osgood,Attorney General,3,REP,Doug Peterson,458
 Lincoln,Sellers,Attorney General,3,REP,Doug Peterson,236
 Lincoln,Sutherland,Attorney General,3,REP,Doug Peterson,422
 Lincoln,Wallace,Attorney General,3,REP,Doug Peterson,187
-Lincoln,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Lincoln,Provisional,Attorney General,3,REP,Doug Peterson,0
 Lincoln,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Lincoln,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,707
@@ -445,7 +430,6 @@ Lincoln,Osgood,Attorney General,3,DEM,Janet Stewart,113
 Lincoln,Sellers,Attorney General,3,DEM,Janet Stewart,50
 Lincoln,Sutherland,Attorney General,3,DEM,Janet Stewart,98
 Lincoln,Wallace,Attorney General,3,DEM,Janet Stewart,30
-Lincoln,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Lincoln,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Lincoln,Countywide,Auditor,3,REP,Charlie Janssen,0
 Lincoln,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,1250
@@ -473,7 +457,6 @@ Lincoln,Osgood,Auditor,3,REP,Charlie Janssen,414
 Lincoln,Sellers,Auditor,3,REP,Charlie Janssen,206
 Lincoln,Sutherland,Auditor,3,REP,Charlie Janssen,353
 Lincoln,Wallace,Auditor,3,REP,Charlie Janssen,158
-Lincoln,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Lincoln,Provisional,Auditor,3,REP,Charlie Janssen,0
 Lincoln,Countywide,Auditor,3,DEM,Amanda McGill,0
 Lincoln,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,784
@@ -501,7 +484,6 @@ Lincoln,Osgood,Auditor,3,DEM,Amanda McGill,132
 Lincoln,Sellers,Auditor,3,DEM,Amanda McGill,62
 Lincoln,Sutherland,Auditor,3,DEM,Amanda McGill,128
 Lincoln,Wallace,Auditor,3,DEM,Amanda McGill,39
-Lincoln,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Lincoln,Provisional,Auditor,3,DEM,Amanda McGill,0
 Lincoln,Countywide,Legislature,LD0042,NON,Michael Groene,0
 Lincoln,Absentee/Early Vote,Legislature,LD0042,NON,Michael Groene,1054
@@ -529,7 +511,6 @@ Lincoln,Osgood,Legislature,LD0042,NON,Michael Groene,296
 Lincoln,Sellers,Legislature,LD0042,NON,Michael Groene,132
 Lincoln,Sutherland,Legislature,LD0042,NON,Michael Groene,165
 Lincoln,Wallace,Legislature,LD0042,NON,Michael Groene,92
-Lincoln,Absentee/Early Vote,Legislature,LD0042,NON,Michael Groene,0
 Lincoln,Provisional,Legislature,LD0042,NON,Michael Groene,0
 Lincoln,Countywide,Legislature,LD0042,NON,Roric R. Paulman,0
 Lincoln,Absentee/Early Vote,Legislature,LD0042,NON,Roric R. Paulman,1023
@@ -557,5 +538,4 @@ Lincoln,Osgood,Legislature,LD0042,NON,Roric R. Paulman,275
 Lincoln,Sellers,Legislature,LD0042,NON,Roric R. Paulman,146
 Lincoln,Sutherland,Legislature,LD0042,NON,Roric R. Paulman,370
 Lincoln,Wallace,Legislature,LD0042,NON,Roric R. Paulman,139
-Lincoln,Absentee/Early Vote,Legislature,LD0042,NON,Roric R. Paulman,0
 Lincoln,Provisional,Legislature,LD0042,NON,Roric R. Paulman,0

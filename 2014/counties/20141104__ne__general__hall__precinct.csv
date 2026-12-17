@@ -28,7 +28,6 @@ Hall,Twenty-four,U.S. Senate,3,DEM,Dave Domina,62
 Hall,Twenty-five,U.S. Senate,3,DEM,Dave Domina,61
 Hall,Twenty-six,U.S. Senate,3,DEM,Dave Domina,61
 Hall,Twenty-eight,U.S. Senate,3,DEM,Dave Domina,0
-Hall,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Hall,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Hall,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Hall,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,75
@@ -59,7 +58,6 @@ Hall,Twenty-four,U.S. Senate,3,,Jim Jenkins,10
 Hall,Twenty-five,U.S. Senate,3,,Jim Jenkins,9
 Hall,Twenty-six,U.S. Senate,3,,Jim Jenkins,11
 Hall,Twenty-eight,U.S. Senate,3,,Jim Jenkins,0
-Hall,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Hall,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Hall,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Hall,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,1487
@@ -90,7 +88,6 @@ Hall,Twenty-four,U.S. Senate,3,REP,Ben Sasse,237
 Hall,Twenty-five,U.S. Senate,3,REP,Ben Sasse,241
 Hall,Twenty-six,U.S. Senate,3,REP,Ben Sasse,200
 Hall,Twenty-eight,U.S. Senate,3,REP,Ben Sasse,0
-Hall,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Hall,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Hall,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Hall,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,45
@@ -121,7 +118,6 @@ Hall,Twenty-four,U.S. Senate,3,,Todd F. Watson,0
 Hall,Twenty-five,U.S. Senate,3,,Todd F. Watson,5
 Hall,Twenty-six,U.S. Senate,3,,Todd F. Watson,0
 Hall,Twenty-eight,U.S. Senate,3,,Todd F. Watson,0
-Hall,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Hall,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Hall,Countywide,U.S. House,3,REP,Adrian Smith,0
 Hall,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,1437
@@ -152,7 +148,6 @@ Hall,Twenty-four,U.S. House,3,REP,Adrian Smith,194
 Hall,Twenty-five,U.S. House,3,REP,Adrian Smith,186
 Hall,Twenty-six,U.S. House,3,REP,Adrian Smith,123
 Hall,Twenty-eight,U.S. House,3,REP,Adrian Smith,0
-Hall,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Hall,Provisional,U.S. House,3,REP,Adrian Smith,0
 Hall,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Hall,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,1077
@@ -183,7 +178,6 @@ Hall,Twenty-four,U.S. House,3,DEM,Mark Sullivan,111
 Hall,Twenty-five,U.S. House,3,DEM,Mark Sullivan,136
 Hall,Twenty-six,U.S. House,3,DEM,Mark Sullivan,161
 Hall,Twenty-eight,U.S. House,3,DEM,Mark Sullivan,0
-Hall,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Hall,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Hall,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Hall,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,1145
@@ -214,7 +208,6 @@ Hall,Twenty-four,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,101
 Hall,Twenty-five,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,88
 Hall,Twenty-six,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,102
 Hall,Twenty-eight,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
-Hall,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Hall,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Hall,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Hall,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,1326
@@ -245,7 +238,6 @@ Hall,Twenty-four,Governor,3,REP,Pete Ricketts and Mike Foley,191
 Hall,Twenty-five,Governor,3,REP,Pete Ricketts and Mike Foley,224
 Hall,Twenty-six,Governor,3,REP,Pete Ricketts and Mike Foley,153
 Hall,Twenty-eight,Governor,3,REP,Pete Ricketts and Mike Foley,0
-Hall,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Hall,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Hall,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Hall,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,58
@@ -276,7 +268,6 @@ Hall,Twenty-four,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,15
 Hall,Twenty-five,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,7
 Hall,Twenty-six,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,17
 Hall,Twenty-eight,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
-Hall,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Hall,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Hall,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Hall,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,506
@@ -307,7 +298,6 @@ Hall,Twenty-four,Secretary of State,3,LIB,Ben Backus,49
 Hall,Twenty-five,Secretary of State,3,LIB,Ben Backus,35
 Hall,Twenty-six,Secretary of State,3,LIB,Ben Backus,54
 Hall,Twenty-eight,Secretary of State,3,LIB,Ben Backus,0
-Hall,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Hall,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Hall,Countywide,Secretary of State,3,REP,John A. Gale,0
 Hall,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,1764
@@ -338,7 +328,6 @@ Hall,Twenty-four,Secretary of State,3,REP,John A. Gale,236
 Hall,Twenty-five,Secretary of State,3,REP,John A. Gale,261
 Hall,Twenty-six,Secretary of State,3,REP,John A. Gale,186
 Hall,Twenty-eight,Secretary of State,3,REP,John A. Gale,0
-Hall,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Hall,Provisional,Secretary of State,3,REP,John A. Gale,0
 Hall,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Hall,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,94
@@ -369,7 +358,6 @@ Hall,Twenty-four,State Treasurer,3,LIB,Michael Knebel,13
 Hall,Twenty-five,State Treasurer,3,LIB,Michael Knebel,11
 Hall,Twenty-six,State Treasurer,3,LIB,Michael Knebel,13
 Hall,Twenty-eight,State Treasurer,3,LIB,Michael Knebel,0
-Hall,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Hall,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Hall,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Hall,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,713
@@ -400,7 +388,6 @@ Hall,Twenty-four,State Treasurer,3,DEM,Michael J. O'Hara,49
 Hall,Twenty-five,State Treasurer,3,DEM,Michael J. O'Hara,39
 Hall,Twenty-six,State Treasurer,3,DEM,Michael J. O'Hara,53
 Hall,Twenty-eight,State Treasurer,3,DEM,Michael J. O'Hara,0
-Hall,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Hall,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Hall,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Hall,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,1647
@@ -431,7 +418,6 @@ Hall,Twenty-four,State Treasurer,3,REP,Don Stenberg,236
 Hall,Twenty-five,State Treasurer,3,REP,Don Stenberg,259
 Hall,Twenty-six,State Treasurer,3,REP,Don Stenberg,193
 Hall,Twenty-eight,State Treasurer,3,REP,Don Stenberg,0
-Hall,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Hall,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Hall,Countywide,Attorney General,3,REP,Doug Peterson,0
 Hall,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,1471
@@ -462,7 +448,6 @@ Hall,Twenty-four,Attorney General,3,REP,Doug Peterson,232
 Hall,Twenty-five,Attorney General,3,REP,Doug Peterson,239
 Hall,Twenty-six,Attorney General,3,REP,Doug Peterson,185
 Hall,Twenty-eight,Attorney General,3,REP,Doug Peterson,0
-Hall,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Hall,Provisional,Attorney General,3,REP,Doug Peterson,0
 Hall,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Hall,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,917
@@ -493,7 +478,6 @@ Hall,Twenty-four,Attorney General,3,DEM,Janet Stewart,66
 Hall,Twenty-five,Attorney General,3,DEM,Janet Stewart,63
 Hall,Twenty-six,Attorney General,3,DEM,Janet Stewart,71
 Hall,Twenty-eight,Attorney General,3,DEM,Janet Stewart,0
-Hall,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Hall,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Hall,Countywide,Auditor,3,REP,Charlie Janssen,0
 Hall,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,1302
@@ -524,7 +508,6 @@ Hall,Twenty-four,Auditor,3,REP,Charlie Janssen,196
 Hall,Twenty-five,Auditor,3,REP,Charlie Janssen,212
 Hall,Twenty-six,Auditor,3,REP,Charlie Janssen,157
 Hall,Twenty-eight,Auditor,3,REP,Charlie Janssen,0
-Hall,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Hall,Provisional,Auditor,3,REP,Charlie Janssen,0
 Hall,Countywide,Auditor,3,DEM,Amanda McGill,0
 Hall,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,1014
@@ -555,7 +538,6 @@ Hall,Twenty-four,Auditor,3,DEM,Amanda McGill,74
 Hall,Twenty-five,Auditor,3,DEM,Amanda McGill,80
 Hall,Twenty-six,Auditor,3,DEM,Amanda McGill,80
 Hall,Twenty-eight,Auditor,3,DEM,Amanda McGill,0
-Hall,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Hall,Provisional,Auditor,3,DEM,Amanda McGill,0
 Hall,Countywide,Legislature,LD0034,NON,Curt Friesen,0
 Hall,Absentee/Early Vote,Legislature,LD0034,NON,Curt Friesen,557
@@ -586,5 +568,4 @@ Hall,Twenty-four,Legislature,LD0034,NON,Curt Friesen,0
 Hall,Twenty-five,Legislature,LD0034,NON,Curt Friesen,0
 Hall,Twenty-six,Legislature,LD0034,NON,Curt Friesen,0
 Hall,Twenty-eight,Legislature,LD0034,NON,Curt Friesen,0
-Hall,Absentee/Early Vote,Legislature,LD0034,NON,Curt Friesen,0
 Hall,Provisional,Legislature,LD0034,NON,Curt Friesen,0

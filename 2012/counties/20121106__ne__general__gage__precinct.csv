@@ -11,7 +11,6 @@ Gage,28 Beatrice Ward 1 01,President,3,LIB,Gary Johnson and James P. Gray,11
 Gage,31 Beatrice Ward 2 01,President,3,LIB,Gary Johnson and James P. Gray,33
 Gage,34 Beatrice Ward 3 01,President,3,LIB,Gary Johnson and James P. Gray,17
 Gage,37 Beatrice Ward 4 01,President,3,LIB,Gary Johnson and James P. Gray,19
-Gage,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Gage,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Gage,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Gage,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -26,7 +25,6 @@ Gage,28 Beatrice Ward 1 01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr
 Gage,31 Beatrice Ward 2 01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",614
 Gage,34 Beatrice Ward 3 01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",427
 Gage,37 Beatrice Ward 4 01,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",610
-Gage,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Gage,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",1
 Gage,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Gage,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -41,7 +39,6 @@ Gage,28 Beatrice Ward 1 01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,7
 Gage,31 Beatrice Ward 2 01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,11
 Gage,34 Beatrice Ward 3 01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,8
 Gage,37 Beatrice Ward 4 01,President,3,ZZZ,Randall A. Terry and Marjorie Smith,14
-Gage,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Gage,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Gage,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Gage,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -56,7 +53,6 @@ Gage,28 Beatrice Ward 1 01,President,3,REP,Mitt Romney and Paul Ryan,763
 Gage,31 Beatrice Ward 2 01,President,3,REP,Mitt Romney and Paul Ryan,708
 Gage,34 Beatrice Ward 3 01,President,3,REP,Mitt Romney and Paul Ryan,425
 Gage,37 Beatrice Ward 4 01,President,3,REP,Mitt Romney and Paul Ryan,738
-Gage,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Gage,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,1
 Gage,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Gage,Countywide,Senator,3,REP,Deb Fischer,0
@@ -71,7 +67,6 @@ Gage,28 Beatrice Ward 1 01,Senator,3,REP,Deb Fischer,717
 Gage,31 Beatrice Ward 2 01,Senator,3,REP,Deb Fischer,658
 Gage,34 Beatrice Ward 3 01,Senator,3,REP,Deb Fischer,413
 Gage,37 Beatrice Ward 4 01,Senator,3,REP,Deb Fischer,699
-Gage,EV/AB,Senator,3,REP,Deb Fischer,0
 Gage,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Gage,Provisional,Senator,3,REP,Deb Fischer,0
 Gage,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -86,7 +81,6 @@ Gage,28 Beatrice Ward 1 01,Senator,3,DEM,Bob Kerrey,616
 Gage,31 Beatrice Ward 2 01,Senator,3,DEM,Bob Kerrey,698
 Gage,34 Beatrice Ward 3 01,Senator,3,DEM,Bob Kerrey,455
 Gage,37 Beatrice Ward 4 01,Senator,3,DEM,Bob Kerrey,686
-Gage,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Gage,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Gage,Provisional,Senator,3,DEM,Bob Kerrey,0
 Gage,Countywide,Representative,3,REP,Adrian Smith,0
@@ -101,7 +95,6 @@ Gage,28 Beatrice Ward 1 01,Representative,3,REP,Adrian Smith,799
 Gage,31 Beatrice Ward 2 01,Representative,3,REP,Adrian Smith,768
 Gage,34 Beatrice Ward 3 01,Representative,3,REP,Adrian Smith,464
 Gage,37 Beatrice Ward 4 01,Representative,3,REP,Adrian Smith,780
-Gage,EV/AB,Representative,3,REP,Adrian Smith,0
 Gage,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Gage,Provisional,Representative,3,REP,Adrian Smith,0
 Gage,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -116,6 +109,5 @@ Gage,28 Beatrice Ward 1 01,Representative,3,DEM,Mark Sullivan,454
 Gage,31 Beatrice Ward 2 01,Representative,3,DEM,Mark Sullivan,512
 Gage,34 Beatrice Ward 3 01,Representative,3,DEM,Mark Sullivan,372
 Gage,37 Beatrice Ward 4 01,Representative,3,DEM,Mark Sullivan,551
-Gage,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Gage,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Gage,Provisional,Representative,3,DEM,Mark Sullivan,0

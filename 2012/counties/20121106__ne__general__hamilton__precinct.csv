@@ -12,7 +12,6 @@ Hamilton,Precinct 8,President,3,LIB,Gary Johnson and James P. Gray,5
 Hamilton,Ward 1,President,3,LIB,Gary Johnson and James P. Gray,6
 Hamilton,Ward 2,President,3,LIB,Gary Johnson and James P. Gray,8
 Hamilton,Ward 3,President,3,LIB,Gary Johnson and James P. Gray,10
-Hamilton,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Hamilton,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Hamilton,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Hamilton,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -28,7 +27,6 @@ Hamilton,Precinct 8,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",62
 Hamilton,Ward 1,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",125
 Hamilton,Ward 2,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",129
 Hamilton,Ward 3,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",118
-Hamilton,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Hamilton,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Hamilton,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",10
 Hamilton,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -44,7 +42,6 @@ Hamilton,Precinct 8,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Hamilton,Ward 1,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Hamilton,Ward 2,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Hamilton,Ward 3,President,3,ZZZ,Randall A. Terry and Marjorie Smith,7
-Hamilton,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Hamilton,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Hamilton,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Hamilton,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -60,7 +57,6 @@ Hamilton,Precinct 8,President,3,REP,Mitt Romney and Paul Ryan,185
 Hamilton,Ward 1,President,3,REP,Mitt Romney and Paul Ryan,476
 Hamilton,Ward 2,President,3,REP,Mitt Romney and Paul Ryan,341
 Hamilton,Ward 3,President,3,REP,Mitt Romney and Paul Ryan,371
-Hamilton,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Hamilton,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Hamilton,Provisional,President,3,REP,Mitt Romney and Paul Ryan,18
 Hamilton,Countywide,Senator,3,REP,Deb Fischer,0
@@ -76,7 +72,6 @@ Hamilton,Precinct 8,Senator,3,REP,Deb Fischer,181
 Hamilton,Ward 1,Senator,3,REP,Deb Fischer,456
 Hamilton,Ward 2,Senator,3,REP,Deb Fischer,337
 Hamilton,Ward 3,Senator,3,REP,Deb Fischer,367
-Hamilton,EV/AB,Senator,3,REP,Deb Fischer,0
 Hamilton,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Hamilton,Provisional,Senator,3,REP,Deb Fischer,12
 Hamilton,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -92,7 +87,6 @@ Hamilton,Precinct 8,Senator,3,DEM,Bob Kerrey,72
 Hamilton,Ward 1,Senator,3,DEM,Bob Kerrey,158
 Hamilton,Ward 2,Senator,3,DEM,Bob Kerrey,144
 Hamilton,Ward 3,Senator,3,DEM,Bob Kerrey,134
-Hamilton,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Hamilton,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Hamilton,Provisional,Senator,3,DEM,Bob Kerrey,15
 Hamilton,Countywide,Representative,3,REP,Adrian Smith,0
@@ -108,7 +102,6 @@ Hamilton,Precinct 8,Representative,3,REP,Adrian Smith,183
 Hamilton,Ward 1,Representative,3,REP,Adrian Smith,477
 Hamilton,Ward 2,Representative,3,REP,Adrian Smith,359
 Hamilton,Ward 3,Representative,3,REP,Adrian Smith,380
-Hamilton,EV/AB,Representative,3,REP,Adrian Smith,0
 Hamilton,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Hamilton,Provisional,Representative,3,REP,Adrian Smith,18
 Hamilton,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -124,6 +117,5 @@ Hamilton,Precinct 8,Representative,3,DEM,Mark Sullivan,67
 Hamilton,Ward 1,Representative,3,DEM,Mark Sullivan,128
 Hamilton,Ward 2,Representative,3,DEM,Mark Sullivan,113
 Hamilton,Ward 3,Representative,3,DEM,Mark Sullivan,121
-Hamilton,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Hamilton,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Hamilton,Provisional,Representative,3,DEM,Mark Sullivan,8

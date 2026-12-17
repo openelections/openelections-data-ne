@@ -27,7 +27,6 @@ Hall,Alda,President,3,LIB,Gary Johnson and James P. Gray,4
 Hall,WR Rural/Jackson,President,3,LIB,Gary Johnson and James P. Gray,6
 Hall,Martin,President,3,LIB,Gary Johnson and James P. Gray,3
 Hall,Doniphan,President,3,LIB,Gary Johnson and James P. Gray,2
-Hall,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Hall,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Hall,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Hall,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -58,7 +57,6 @@ Hall,Alda,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",106
 Hall,WR Rural/Jackson,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",100
 Hall,Martin,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",99
 Hall,Doniphan,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",109
-Hall,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Hall,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Hall,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Hall,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -89,7 +87,6 @@ Hall,Alda,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Hall,WR Rural/Jackson,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Hall,Martin,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Hall,Doniphan,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
-Hall,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Hall,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Hall,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Hall,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -120,7 +117,6 @@ Hall,Alda,President,3,REP,Mitt Romney and Paul Ryan,223
 Hall,WR Rural/Jackson,President,3,REP,Mitt Romney and Paul Ryan,316
 Hall,Martin,President,3,REP,Mitt Romney and Paul Ryan,307
 Hall,Doniphan,President,3,REP,Mitt Romney and Paul Ryan,251
-Hall,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Hall,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Hall,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Hall,Countywide,Senator,3,REP,Deb Fischer,0
@@ -151,7 +147,6 @@ Hall,Alda,Senator,3,REP,Deb Fischer,236
 Hall,WR Rural/Jackson,Senator,3,REP,Deb Fischer,301
 Hall,Martin,Senator,3,REP,Deb Fischer,299
 Hall,Doniphan,Senator,3,REP,Deb Fischer,255
-Hall,EV/AB,Senator,3,REP,Deb Fischer,0
 Hall,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Hall,Provisional,Senator,3,REP,Deb Fischer,0
 Hall,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -182,7 +177,6 @@ Hall,Alda,Senator,3,DEM,Bob Kerrey,89
 Hall,WR Rural/Jackson,Senator,3,DEM,Bob Kerrey,118
 Hall,Martin,Senator,3,DEM,Bob Kerrey,108
 Hall,Doniphan,Senator,3,DEM,Bob Kerrey,105
-Hall,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Hall,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Hall,Provisional,Senator,3,DEM,Bob Kerrey,0
 Hall,Countywide,Representative,3,REP,Adrian Smith,0
@@ -213,7 +207,6 @@ Hall,Alda,Representative,3,REP,Adrian Smith,188
 Hall,WR Rural/Jackson,Representative,3,REP,Adrian Smith,254
 Hall,Martin,Representative,3,REP,Adrian Smith,224
 Hall,Doniphan,Representative,3,REP,Adrian Smith,170
-Hall,EV/AB,Representative,3,REP,Adrian Smith,0
 Hall,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Hall,Provisional,Representative,3,REP,Adrian Smith,0
 Hall,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -244,7 +237,6 @@ Hall,Alda,Representative,3,DEM,Mark Sullivan,139
 Hall,WR Rural/Jackson,Representative,3,DEM,Mark Sullivan,169
 Hall,Martin,Representative,3,DEM,Mark Sullivan,180
 Hall,Doniphan,Representative,3,DEM,Mark Sullivan,193
-Hall,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Hall,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Hall,Provisional,Representative,3,DEM,Mark Sullivan,0
 Hall,Countywide,Legislature,LD0033,NON,Marvin Butch Hughes,0
@@ -275,7 +267,6 @@ Hall,Alda,Legislature,LD0033,NON,Marvin Butch Hughes,0
 Hall,WR Rural/Jackson,Legislature,LD0033,NON,Marvin Butch Hughes,148
 Hall,Martin,Legislature,LD0033,NON,Marvin Butch Hughes,92
 Hall,Doniphan,Legislature,LD0033,NON,Marvin Butch Hughes,100
-Hall,EV/AB,Legislature,LD0033,NON,Marvin Butch Hughes,0
 Hall,New/Former Resident,Legislature,LD0033,NON,Marvin Butch Hughes,0
 Hall,Provisional,Legislature,LD0033,NON,Marvin Butch Hughes,0
 Hall,Countywide,Legislature,LD0033,NON,Les Seiler,0
@@ -306,7 +297,6 @@ Hall,Alda,Legislature,LD0033,NON,Les Seiler,0
 Hall,WR Rural/Jackson,Legislature,LD0033,NON,Les Seiler,178
 Hall,Martin,Legislature,LD0033,NON,Les Seiler,235
 Hall,Doniphan,Legislature,LD0033,NON,Les Seiler,166
-Hall,EV/AB,Legislature,LD0033,NON,Les Seiler,0
 Hall,New/Former Resident,Legislature,LD0033,NON,Les Seiler,0
 Hall,Provisional,Legislature,LD0033,NON,Les Seiler,0
 Hall,Countywide,Legislature,LD0035,NON,Mike Gloor,0
@@ -337,6 +327,5 @@ Hall,Alda,Legislature,LD0035,NON,Mike Gloor,0
 Hall,WR Rural/Jackson,Legislature,LD0035,NON,Mike Gloor,0
 Hall,Martin,Legislature,LD0035,NON,Mike Gloor,0
 Hall,Doniphan,Legislature,LD0035,NON,Mike Gloor,0
-Hall,EV/AB,Legislature,LD0035,NON,Mike Gloor,0
 Hall,New/Former Resident,Legislature,LD0035,NON,Mike Gloor,0
 Hall,Provisional,Legislature,LD0035,NON,Mike Gloor,0

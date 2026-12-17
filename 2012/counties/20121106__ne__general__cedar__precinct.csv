@@ -17,7 +17,6 @@ Cedar,Precinct 13 (20),President,3,LIB,Gary Johnson and James P. Gray,0
 Cedar,Precinct 14 (21E),President,3,LIB,Gary Johnson and James P. Gray,3
 Cedar,Precinct 15 (21 W),President,3,LIB,Gary Johnson and James P. Gray,3
 Cedar,Precinct 16 (1502),President,3,LIB,Gary Johnson and James P. Gray,0
-Cedar,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Cedar,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Cedar,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Cedar,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -38,7 +37,6 @@ Cedar,Precinct 13 (20),President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",4
 Cedar,Precinct 14 (21E),President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",45
 Cedar,Precinct 15 (21 W),President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",47
 Cedar,Precinct 16 (1502),President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",2
-Cedar,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cedar,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cedar,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Cedar,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -59,7 +57,6 @@ Cedar,Precinct 13 (20),President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cedar,Precinct 14 (21E),President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cedar,Precinct 15 (21 W),President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Cedar,Precinct 16 (1502),President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Cedar,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cedar,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cedar,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Cedar,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -80,7 +77,6 @@ Cedar,Precinct 13 (20),President,3,REP,Mitt Romney and Paul Ryan,81
 Cedar,Precinct 14 (21E),President,3,REP,Mitt Romney and Paul Ryan,186
 Cedar,Precinct 15 (21 W),President,3,REP,Mitt Romney and Paul Ryan,172
 Cedar,Precinct 16 (1502),President,3,REP,Mitt Romney and Paul Ryan,45
-Cedar,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Cedar,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Cedar,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Cedar,Countywide,Senator,3,REP,Deb Fischer,0
@@ -101,7 +97,6 @@ Cedar,Precinct 13 (20),Senator,3,REP,Deb Fischer,82
 Cedar,Precinct 14 (21E),Senator,3,REP,Deb Fischer,158
 Cedar,Precinct 15 (21 W),Senator,3,REP,Deb Fischer,161
 Cedar,Precinct 16 (1502),Senator,3,REP,Deb Fischer,39
-Cedar,EV/AB,Senator,3,REP,Deb Fischer,0
 Cedar,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Cedar,Provisional,Senator,3,REP,Deb Fischer,0
 Cedar,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -122,7 +117,6 @@ Cedar,Precinct 13 (20),Senator,3,DEM,Bob Kerrey,41
 Cedar,Precinct 14 (21E),Senator,3,DEM,Bob Kerrey,75
 Cedar,Precinct 15 (21 W),Senator,3,DEM,Bob Kerrey,66
 Cedar,Precinct 16 (1502),Senator,3,DEM,Bob Kerrey,9
-Cedar,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Cedar,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Cedar,Provisional,Senator,3,DEM,Bob Kerrey,0
 Cedar,Countywide,Representative,3,REP,Adrian Smith,0
@@ -143,7 +137,6 @@ Cedar,Precinct 13 (20),Representative,3,REP,Adrian Smith,84
 Cedar,Precinct 14 (21E),Representative,3,REP,Adrian Smith,190
 Cedar,Precinct 15 (21 W),Representative,3,REP,Adrian Smith,171
 Cedar,Precinct 16 (1502),Representative,3,REP,Adrian Smith,38
-Cedar,EV/AB,Representative,3,REP,Adrian Smith,0
 Cedar,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Cedar,Provisional,Representative,3,REP,Adrian Smith,0
 Cedar,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -164,6 +157,5 @@ Cedar,Precinct 13 (20),Representative,3,DEM,Mark Sullivan,23
 Cedar,Precinct 14 (21E),Representative,3,DEM,Mark Sullivan,37
 Cedar,Precinct 15 (21 W),Representative,3,DEM,Mark Sullivan,45
 Cedar,Precinct 16 (1502),Representative,3,DEM,Mark Sullivan,6
-Cedar,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Cedar,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Cedar,Provisional,Representative,3,DEM,Mark Sullivan,0

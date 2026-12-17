@@ -7,7 +7,6 @@ Johnson,Sterling,U.S. Senate,3,DEM,Dave Domina,122
 Johnson,Spring Creek,U.S. Senate,3,DEM,Dave Domina,53
 Johnson,Todd Creek,U.S. Senate,3,DEM,Dave Domina,24
 Johnson,Western,U.S. Senate,3,DEM,Dave Domina,22
-Johnson,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Johnson,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Johnson,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Johnson,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,6
@@ -17,7 +16,6 @@ Johnson,Sterling,U.S. Senate,3,,Jim Jenkins,8
 Johnson,Spring Creek,U.S. Senate,3,,Jim Jenkins,5
 Johnson,Todd Creek,U.S. Senate,3,,Jim Jenkins,4
 Johnson,Western,U.S. Senate,3,,Jim Jenkins,0
-Johnson,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Johnson,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Johnson,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Johnson,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,131
@@ -27,7 +25,6 @@ Johnson,Sterling,U.S. Senate,3,REP,Ben Sasse,253
 Johnson,Spring Creek,U.S. Senate,3,REP,Ben Sasse,120
 Johnson,Todd Creek,U.S. Senate,3,REP,Ben Sasse,94
 Johnson,Western,U.S. Senate,3,REP,Ben Sasse,60
-Johnson,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Johnson,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Johnson,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Johnson,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,5
@@ -37,7 +34,6 @@ Johnson,Sterling,U.S. Senate,3,,Todd F. Watson,10
 Johnson,Spring Creek,U.S. Senate,3,,Todd F. Watson,0
 Johnson,Todd Creek,U.S. Senate,3,,Todd F. Watson,3
 Johnson,Western,U.S. Senate,3,,Todd F. Watson,0
-Johnson,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Johnson,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Johnson,Countywide,U.S. House,3,REP,Adrian Smith,0
 Johnson,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,135
@@ -47,7 +43,6 @@ Johnson,Sterling,U.S. House,3,REP,Adrian Smith,256
 Johnson,Spring Creek,U.S. House,3,REP,Adrian Smith,127
 Johnson,Todd Creek,U.S. House,3,REP,Adrian Smith,87
 Johnson,Western,U.S. House,3,REP,Adrian Smith,56
-Johnson,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Johnson,Provisional,U.S. House,3,REP,Adrian Smith,0
 Johnson,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Johnson,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,70
@@ -57,7 +52,6 @@ Johnson,Sterling,U.S. House,3,DEM,Mark Sullivan,120
 Johnson,Spring Creek,U.S. House,3,DEM,Mark Sullivan,48
 Johnson,Todd Creek,U.S. House,3,DEM,Mark Sullivan,30
 Johnson,Western,U.S. House,3,DEM,Mark Sullivan,23
-Johnson,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Johnson,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Johnson,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Johnson,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,93
@@ -67,7 +61,6 @@ Johnson,Sterling,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,207
 Johnson,Spring Creek,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,69
 Johnson,Todd Creek,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,34
 Johnson,Western,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,33
-Johnson,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Johnson,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Johnson,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Johnson,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,110
@@ -77,7 +70,6 @@ Johnson,Sterling,Governor,3,REP,Pete Ricketts and Mike Foley,179
 Johnson,Spring Creek,Governor,3,REP,Pete Ricketts and Mike Foley,98
 Johnson,Todd Creek,Governor,3,REP,Pete Ricketts and Mike Foley,88
 Johnson,Western,Governor,3,REP,Pete Ricketts and Mike Foley,44
-Johnson,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Johnson,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Johnson,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Johnson,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,8
@@ -87,7 +79,6 @@ Johnson,Sterling,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 Johnson,Spring Creek,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,10
 Johnson,Todd Creek,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
 Johnson,Western,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,3
-Johnson,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Johnson,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Johnson,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Johnson,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,45
@@ -97,7 +88,6 @@ Johnson,Sterling,Secretary of State,3,LIB,Ben Backus,95
 Johnson,Spring Creek,Secretary of State,3,LIB,Ben Backus,28
 Johnson,Todd Creek,Secretary of State,3,LIB,Ben Backus,19
 Johnson,Western,Secretary of State,3,LIB,Ben Backus,16
-Johnson,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Johnson,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Johnson,Countywide,Secretary of State,3,REP,John A. Gale,0
 Johnson,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,150
@@ -107,7 +97,6 @@ Johnson,Sterling,Secretary of State,3,REP,John A. Gale,254
 Johnson,Spring Creek,Secretary of State,3,REP,John A. Gale,135
 Johnson,Todd Creek,Secretary of State,3,REP,John A. Gale,94
 Johnson,Western,Secretary of State,3,REP,John A. Gale,56
-Johnson,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Johnson,Provisional,Secretary of State,3,REP,John A. Gale,0
 Johnson,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Johnson,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,14
@@ -117,7 +106,6 @@ Johnson,Sterling,State Treasurer,3,LIB,Michael Knebel,35
 Johnson,Spring Creek,State Treasurer,3,LIB,Michael Knebel,18
 Johnson,Todd Creek,State Treasurer,3,LIB,Michael Knebel,10
 Johnson,Western,State Treasurer,3,LIB,Michael Knebel,7
-Johnson,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Johnson,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Johnson,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Johnson,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,49
@@ -127,7 +115,6 @@ Johnson,Sterling,State Treasurer,3,DEM,Michael J. O'Hara,80
 Johnson,Spring Creek,State Treasurer,3,DEM,Michael J. O'Hara,29
 Johnson,Todd Creek,State Treasurer,3,DEM,Michael J. O'Hara,24
 Johnson,Western,State Treasurer,3,DEM,Michael J. O'Hara,18
-Johnson,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Johnson,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Johnson,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Johnson,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,141
@@ -137,7 +124,6 @@ Johnson,Sterling,State Treasurer,3,REP,Don Stenberg,256
 Johnson,Spring Creek,State Treasurer,3,REP,Don Stenberg,127
 Johnson,Todd Creek,State Treasurer,3,REP,Don Stenberg,82
 Johnson,Western,State Treasurer,3,REP,Don Stenberg,55
-Johnson,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Johnson,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Johnson,Countywide,Attorney General,3,REP,Doug Peterson,0
 Johnson,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,124
@@ -147,7 +133,6 @@ Johnson,Sterling,Attorney General,3,REP,Doug Peterson,226
 Johnson,Spring Creek,Attorney General,3,REP,Doug Peterson,124
 Johnson,Todd Creek,Attorney General,3,REP,Doug Peterson,83
 Johnson,Western,Attorney General,3,REP,Doug Peterson,49
-Johnson,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Johnson,Provisional,Attorney General,3,REP,Doug Peterson,0
 Johnson,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Johnson,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,74
@@ -157,7 +142,6 @@ Johnson,Sterling,Attorney General,3,DEM,Janet Stewart,135
 Johnson,Spring Creek,Attorney General,3,DEM,Janet Stewart,43
 Johnson,Todd Creek,Attorney General,3,DEM,Janet Stewart,32
 Johnson,Western,Attorney General,3,DEM,Janet Stewart,29
-Johnson,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Johnson,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Johnson,Countywide,Auditor,3,REP,Charlie Janssen,0
 Johnson,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,104
@@ -167,7 +151,6 @@ Johnson,Sterling,Auditor,3,REP,Charlie Janssen,177
 Johnson,Spring Creek,Auditor,3,REP,Charlie Janssen,105
 Johnson,Todd Creek,Auditor,3,REP,Charlie Janssen,71
 Johnson,Western,Auditor,3,REP,Charlie Janssen,42
-Johnson,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Johnson,Provisional,Auditor,3,REP,Charlie Janssen,0
 Johnson,Countywide,Auditor,3,DEM,Amanda McGill,0
 Johnson,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,91
@@ -177,5 +160,4 @@ Johnson,Sterling,Auditor,3,DEM,Amanda McGill,172
 Johnson,Spring Creek,Auditor,3,DEM,Amanda McGill,57
 Johnson,Todd Creek,Auditor,3,DEM,Amanda McGill,43
 Johnson,Western,Auditor,3,DEM,Amanda McGill,31
-Johnson,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Johnson,Provisional,Auditor,3,DEM,Amanda McGill,0

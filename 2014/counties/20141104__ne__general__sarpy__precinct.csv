@@ -1,5 +1,5 @@
 county,precinct,office,district,party,candidate,votes,election_day,early_voting,provisional
-Sarpy,,United States Senator,,REP,Ben Sasse,30281,23284,6797,200
+Sarpy,Countywide,United States Senator,,REP,Ben Sasse,30281,23284,6797,200
 Sarpy,Precinct 1,United States Senator,,REP,Ben Sasse,285,232,53,0
 Sarpy,Precinct 2,United States Senator,,REP,Ben Sasse,430,383,45,2
 Sarpy,Precinct 3,United States Senator,,REP,Ben Sasse,455,334,120,1
@@ -52,7 +52,7 @@ Sarpy,Precinct 59,United States Senator,,REP,Ben Sasse,516,418,91,7
 Sarpy,Precinct 60,United States Senator,,REP,Ben Sasse,445,372,70,3
 Sarpy,Precinct 61,United States Senator,,REP,Ben Sasse,980,736,239,5
 Sarpy,Precinct 62,United States Senator,,REP,Ben Sasse,378,293,83,2
-Sarpy,,United States Senator,,DEM,Dave Domina,13163,8008,5047,108
+Sarpy,Countywide,United States Senator,,DEM,Dave Domina,13163,8008,5047,108
 Sarpy,Precinct 1,United States Senator,,DEM,Dave Domina,224,153,69,2
 Sarpy,Precinct 2,United States Senator,,DEM,Dave Domina,163,113,49,1
 Sarpy,Precinct 3,United States Senator,,DEM,Dave Domina,259,180,72,7
@@ -105,7 +105,7 @@ Sarpy,Precinct 59,United States Senator,,DEM,Dave Domina,185,114,70,1
 Sarpy,Precinct 60,United States Senator,,DEM,Dave Domina,171,122,49,0
 Sarpy,Precinct 61,United States Senator,,DEM,Dave Domina,290,167,122,1
 Sarpy,Precinct 62,United States Senator,,DEM,Dave Domina,179,102,74,3
-Sarpy,,United States Senator,,BYP,Jim Jenkins,831,579,241,11
+Sarpy,Countywide,United States Senator,,BYP,Jim Jenkins,831,579,241,11
 Sarpy,Precinct 1,United States Senator,,BYP,Jim Jenkins,11,9,2,0
 Sarpy,Precinct 2,United States Senator,,BYP,Jim Jenkins,10,10,0,0
 Sarpy,Precinct 3,United States Senator,,BYP,Jim Jenkins,15,13,2,0
@@ -158,7 +158,7 @@ Sarpy,Precinct 59,United States Senator,,BYP,Jim Jenkins,11,7,3,1
 Sarpy,Precinct 60,United States Senator,,BYP,Jim Jenkins,17,15,1,1
 Sarpy,Precinct 61,United States Senator,,BYP,Jim Jenkins,22,15,7,0
 Sarpy,Precinct 62,United States Senator,,BYP,Jim Jenkins,15,7,7,1
-Sarpy,,United States Senator,,BYP,Todd F. Watson,384,275,104,5
+Sarpy,Countywide,United States Senator,,BYP,Todd F. Watson,384,275,104,5
 Sarpy,Precinct 1,United States Senator,,BYP,Todd F. Watson,6,6,0,0
 Sarpy,Precinct 2,United States Senator,,BYP,Todd F. Watson,6,6,0,0
 Sarpy,Precinct 3,United States Senator,,BYP,Todd F. Watson,7,5,2,0
@@ -211,7 +211,7 @@ Sarpy,Precinct 59,United States Senator,,BYP,Todd F. Watson,10,8,2,0
 Sarpy,Precinct 60,United States Senator,,BYP,Todd F. Watson,5,5,0,0
 Sarpy,Precinct 61,United States Senator,,BYP,Todd F. Watson,9,4,4,1
 Sarpy,Precinct 62,United States Senator,,BYP,Todd F. Watson,5,4,1,0
-Sarpy,,United States Senator,,NON,WRITE-IN,49,40,9,0
+Sarpy,Countywide,United States Senator,,NON,WRITE-IN,49,40,9,0
 Sarpy,Precinct 1,United States Senator,,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 2,United States Senator,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 3,United States Senator,,NON,WRITE-IN,1,1,0,0
@@ -264,7 +264,7 @@ Sarpy,Precinct 59,United States Senator,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 60,United States Senator,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 61,United States Senator,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,United States Senator,,NON,WRITE-IN,0,0,0,0
-Sarpy,,United States Representative,1,REP,Jeff Fortenberry,11220,8665,2472,83
+Sarpy,Countywide,United States Representative,1,REP,Jeff Fortenberry,11220,8665,2472,83
 Sarpy,Precinct 1,United States Representative,1,REP,Jeff Fortenberry,284,231,51,2
 Sarpy,Precinct 2,United States Representative,1,REP,Jeff Fortenberry,442,387,53,2
 Sarpy,Precinct 3,United States Representative,1,REP,Jeff Fortenberry,463,339,124,0
@@ -288,7 +288,7 @@ Sarpy,Precinct 22,United States Representative,1,REP,Jeff Fortenberry,489,374,11
 Sarpy,Precinct 24,United States Representative,1,REP,Jeff Fortenberry,438,364,72,2
 Sarpy,Precinct 25,United States Representative,1,REP,Jeff Fortenberry,365,257,107,1
 Sarpy,Precinct 26,United States Representative,1,REP,Jeff Fortenberry,600,467,131,2
-Sarpy,,United States Representative,1,DEM,Dennis P. Crawford,5358,3410,1888,60
+Sarpy,Countywide,United States Representative,1,DEM,Dennis P. Crawford,5358,3410,1888,60
 Sarpy,Precinct 1,United States Representative,1,DEM,Dennis P. Crawford,234,164,70,0
 Sarpy,Precinct 2,United States Representative,1,DEM,Dennis P. Crawford,161,118,42,1
 Sarpy,Precinct 3,United States Representative,1,DEM,Dennis P. Crawford,271,191,71,9
@@ -312,7 +312,7 @@ Sarpy,Precinct 22,United States Representative,1,DEM,Dennis P. Crawford,261,164,
 Sarpy,Precinct 24,United States Representative,1,DEM,Dennis P. Crawford,135,86,48,1
 Sarpy,Precinct 25,United States Representative,1,DEM,Dennis P. Crawford,148,82,62,4
 Sarpy,Precinct 26,United States Representative,1,DEM,Dennis P. Crawford,245,154,89,2
-Sarpy,,United States Representative,1,NON,WRITE-IN,45,38,7,0
+Sarpy,Countywide,United States Representative,1,NON,WRITE-IN,45,38,7,0
 Sarpy,Precinct 1,United States Representative,1,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 2,United States Representative,1,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 3,United States Representative,1,NON,WRITE-IN,3,2,1,0
@@ -336,7 +336,7 @@ Sarpy,Precinct 22,United States Representative,1,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 24,United States Representative,1,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 25,United States Representative,1,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 26,United States Representative,1,NON,WRITE-IN,2,1,1,0
-Sarpy,,United States Representative,2,REP,Lee Terry,15113,11474,3535,104
+Sarpy,Countywide,United States Representative,2,REP,Lee Terry,15113,11474,3535,104
 Sarpy,Precinct 19,United States Representative,2,REP,Lee Terry,388,210,177,1
 Sarpy,Precinct 21,United States Representative,2,REP,Lee Terry,484,322,156,6
 Sarpy,Precinct 23,United States Representative,2,REP,Lee Terry,630,445,174,11
@@ -368,7 +368,7 @@ Sarpy,Precinct 59,United States Representative,2,REP,Lee Terry,399,318,77,4
 Sarpy,Precinct 60,United States Representative,2,REP,Lee Terry,320,268,50,2
 Sarpy,Precinct 61,United States Representative,2,REP,Lee Terry,763,561,197,5
 Sarpy,Precinct 62,United States Representative,2,REP,Lee Terry,292,230,60,2
-Sarpy,,United States Representative,2,DEM,Brad Ashford,10934,7019,3849,66
+Sarpy,Countywide,United States Representative,2,DEM,Brad Ashford,10934,7019,3849,66
 Sarpy,Precinct 19,United States Representative,2,DEM,Brad Ashford,213,79,134,0
 Sarpy,Precinct 21,United States Representative,2,DEM,Brad Ashford,263,119,142,2
 Sarpy,Precinct 23,United States Representative,2,DEM,Brad Ashford,337,178,157,2
@@ -400,7 +400,7 @@ Sarpy,Precinct 59,United States Representative,2,DEM,Brad Ashford,266,179,84,3
 Sarpy,Precinct 60,United States Representative,2,DEM,Brad Ashford,251,190,60,1
 Sarpy,Precinct 61,United States Representative,2,DEM,Brad Ashford,458,303,152,3
 Sarpy,Precinct 62,United States Representative,2,DEM,Brad Ashford,246,149,93,4
-Sarpy,,United States Representative,2,LIB,Steven Laird,1754,1332,410,12
+Sarpy,Countywide,United States Representative,2,LIB,Steven Laird,1754,1332,410,12
 Sarpy,Precinct 19,United States Representative,2,LIB,Steven Laird,34,18,16,0
 Sarpy,Precinct 21,United States Representative,2,LIB,Steven Laird,48,34,14,0
 Sarpy,Precinct 23,United States Representative,2,LIB,Steven Laird,63,38,25,0
@@ -432,7 +432,7 @@ Sarpy,Precinct 59,United States Representative,2,LIB,Steven Laird,49,40,7,2
 Sarpy,Precinct 60,United States Representative,2,LIB,Steven Laird,54,44,9,1
 Sarpy,Precinct 61,United States Representative,2,LIB,Steven Laird,72,49,23,0
 Sarpy,Precinct 62,United States Representative,2,LIB,Steven Laird,42,29,13,0
-Sarpy,,United States Representative,2,NON,WRITE-IN,91,81,10,0
+Sarpy,Countywide,United States Representative,2,NON,WRITE-IN,91,81,10,0
 Sarpy,Precinct 19,United States Representative,2,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 21,United States Representative,2,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 23,United States Representative,2,NON,WRITE-IN,1,1,0,0
@@ -464,7 +464,7 @@ Sarpy,Precinct 59,United States Representative,2,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 60,United States Representative,2,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 61,United States Representative,2,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 62,United States Representative,2,NON,WRITE-IN,1,1,0,0
-Sarpy,,Governor,,REP,Ricketts/Foley,26932,20654,6090,188
+Sarpy,Countywide,Governor,,REP,Ricketts/Foley,26932,20654,6090,188
 Sarpy,Precinct 1,Governor,,REP,Ricketts/Foley,241,197,44,0
 Sarpy,Precinct 2,Governor,,REP,Ricketts/Foley,367,321,44,2
 Sarpy,Precinct 3,Governor,,REP,Ricketts/Foley,377,278,98,1
@@ -517,7 +517,7 @@ Sarpy,Precinct 59,Governor,,REP,Ricketts/Foley,454,371,79,4
 Sarpy,Precinct 60,Governor,,REP,Ricketts/Foley,380,321,55,4
 Sarpy,Precinct 61,Governor,,REP,Ricketts/Foley,882,659,218,5
 Sarpy,Precinct 62,Governor,,REP,Ricketts/Foley,334,261,70,3
-Sarpy,,Governor,,DEM,Hassebrook/Raybould,16078,10198,5759,121
+Sarpy,Countywide,Governor,,DEM,Hassebrook/Raybould,16078,10198,5759,121
 Sarpy,Precinct 1,Governor,,DEM,Hassebrook/Raybould,264,184,80,0
 Sarpy,Precinct 2,Governor,,DEM,Hassebrook/Raybould,219,168,50,1
 Sarpy,Precinct 3,Governor,,DEM,Hassebrook/Raybould,315,221,89,5
@@ -570,7 +570,7 @@ Sarpy,Precinct 59,Governor,,DEM,Hassebrook/Raybould,238,154,81,3
 Sarpy,Precinct 60,Governor,,DEM,Hassebrook/Raybould,231,171,60,0
 Sarpy,Precinct 61,Governor,,DEM,Hassebrook/Raybould,397,246,148,3
 Sarpy,Precinct 62,Governor,,DEM,Hassebrook/Raybould,224,133,88,3
-Sarpy,,Governor,,LIB,Elworth Jr./Zimmerman,1690,1315,356,19
+Sarpy,Countywide,Governor,,LIB,Elworth Jr./Zimmerman,1690,1315,356,19
 Sarpy,Precinct 1,Governor,,LIB,Elworth Jr./Zimmerman,18,15,1,2
 Sarpy,Precinct 2,Governor,,LIB,Elworth Jr./Zimmerman,28,26,2,0
 Sarpy,Precinct 3,Governor,,LIB,Elworth Jr./Zimmerman,43,31,9,3
@@ -623,7 +623,7 @@ Sarpy,Precinct 59,Governor,,LIB,Elworth Jr./Zimmerman,30,24,4,2
 Sarpy,Precinct 60,Governor,,LIB,Elworth Jr./Zimmerman,20,16,4,0
 Sarpy,Precinct 61,Governor,,LIB,Elworth Jr./Zimmerman,26,19,7,0
 Sarpy,Precinct 62,Governor,,LIB,Elworth Jr./Zimmerman,24,15,9,0
-Sarpy,,Governor,,NON,WRITE-IN,47,36,11,0
+Sarpy,Countywide,Governor,,NON,WRITE-IN,47,36,11,0
 Sarpy,Precinct 1,Governor,,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 2,Governor,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 3,Governor,,NON,WRITE-IN,1,1,0,0
@@ -676,7 +676,7 @@ Sarpy,Precinct 59,Governor,,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 60,Governor,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 61,Governor,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,Governor,,NON,WRITE-IN,1,1,0,0
-Sarpy,,Secretary of State,,REP,John A. Gale,30463,22767,7494,202
+Sarpy,Countywide,Secretary of State,,REP,John A. Gale,30463,22767,7494,202
 Sarpy,Precinct 1,Secretary of State,,REP,John A. Gale,272,218,54,0
 Sarpy,Precinct 2,Secretary of State,,REP,John A. Gale,426,367,57,2
 Sarpy,Precinct 3,Secretary of State,,REP,John A. Gale,447,321,125,1
@@ -729,7 +729,7 @@ Sarpy,Precinct 59,Secretary of State,,REP,John A. Gale,523,409,110,4
 Sarpy,Precinct 60,Secretary of State,,REP,John A. Gale,452,380,69,3
 Sarpy,Precinct 61,Secretary of State,,REP,John A. Gale,989,705,279,5
 Sarpy,Precinct 62,Secretary of State,,REP,John A. Gale,386,280,102,4
-Sarpy,,Secretary of State,,LIB,Ben Backus,10690,7212,3379,99
+Sarpy,Countywide,Secretary of State,,LIB,Ben Backus,10690,7212,3379,99
 Sarpy,Precinct 1,Secretary of State,,LIB,Ben Backus,199,146,51,2
 Sarpy,Precinct 2,Secretary of State,,LIB,Ben Backus,140,115,24,1
 Sarpy,Precinct 3,Secretary of State,,LIB,Ben Backus,233,167,61,5
@@ -782,7 +782,7 @@ Sarpy,Precinct 59,Secretary of State,,LIB,Ben Backus,127,88,37,2
 Sarpy,Precinct 60,Secretary of State,,LIB,Ben Backus,139,103,35,1
 Sarpy,Precinct 61,Secretary of State,,LIB,Ben Backus,227,162,63,2
 Sarpy,Precinct 62,Secretary of State,,LIB,Ben Backus,159,107,51,1
-Sarpy,,Secretary of State,,NON,WRITE-IN,151,103,45,3
+Sarpy,Countywide,Secretary of State,,NON,WRITE-IN,151,103,45,3
 Sarpy,Precinct 1,Secretary of State,,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 2,Secretary of State,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 3,Secretary of State,,NON,WRITE-IN,3,2,0,1
@@ -835,7 +835,7 @@ Sarpy,Precinct 59,Secretary of State,,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 60,Secretary of State,,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 61,Secretary of State,,NON,WRITE-IN,6,2,3,1
 Sarpy,Precinct 62,Secretary of State,,NON,WRITE-IN,1,1,0,0
-Sarpy,,State Treasurer,,REP,Don Stenberg,29069,22164,6714,191
+Sarpy,Countywide,State Treasurer,,REP,Don Stenberg,29069,22164,6714,191
 Sarpy,Precinct 1,State Treasurer,,REP,Don Stenberg,264,213,51,0
 Sarpy,Precinct 2,State Treasurer,,REP,Don Stenberg,406,358,46,2
 Sarpy,Precinct 3,State Treasurer,,REP,Don Stenberg,419,305,113,1
@@ -888,7 +888,7 @@ Sarpy,Precinct 59,State Treasurer,,REP,Don Stenberg,512,412,94,6
 Sarpy,Precinct 60,State Treasurer,,REP,Don Stenberg,447,384,59,4
 Sarpy,Precinct 61,State Treasurer,,REP,Don Stenberg,945,705,236,4
 Sarpy,Precinct 62,State Treasurer,,REP,Don Stenberg,343,264,76,3
-Sarpy,,State Treasurer,,DEM,Michael J. O'Hara,11662,6922,4644,96
+Sarpy,Countywide,State Treasurer,,DEM,Michael J. O'Hara,11662,6922,4644,96
 Sarpy,Precinct 1,State Treasurer,,DEM,Michael J. O'Hara,206,140,66,0
 Sarpy,Precinct 2,State Treasurer,,DEM,Michael J. O'Hara,151,108,42,1
 Sarpy,Precinct 3,State Treasurer,,DEM,Michael J. O'Hara,228,153,70,5
@@ -941,7 +941,7 @@ Sarpy,Precinct 59,State Treasurer,,DEM,Michael J. O'Hara,153,88,64,1
 Sarpy,Precinct 60,State Treasurer,,DEM,Michael J. O'Hara,135,83,52,0
 Sarpy,Precinct 61,State Treasurer,,DEM,Michael J. O'Hara,265,151,111,3
 Sarpy,Precinct 62,State Treasurer,,DEM,Michael J. O'Hara,176,102,72,2
-Sarpy,,State Treasurer,,LIB,Michael Knebel,2814,2222,562,30
+Sarpy,Countywide,State Treasurer,,LIB,Michael Knebel,2814,2222,562,30
 Sarpy,Precinct 1,State Treasurer,,LIB,Michael Knebel,37,33,2,2
 Sarpy,Precinct 2,State Treasurer,,LIB,Michael Knebel,48,41,7,0
 Sarpy,Precinct 3,State Treasurer,,LIB,Michael Knebel,79,63,15,1
@@ -994,7 +994,7 @@ Sarpy,Precinct 59,State Treasurer,,LIB,Michael Knebel,34,28,5,1
 Sarpy,Precinct 60,State Treasurer,,LIB,Michael Knebel,35,29,6,0
 Sarpy,Precinct 61,State Treasurer,,LIB,Michael Knebel,71,53,17,1
 Sarpy,Precinct 62,State Treasurer,,LIB,Michael Knebel,49,32,17,0
-Sarpy,,State Treasurer,,NON,WRITE-IN,30,24,6,0
+Sarpy,Countywide,State Treasurer,,NON,WRITE-IN,30,24,6,0
 Sarpy,Precinct 1,State Treasurer,,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 2,State Treasurer,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 3,State Treasurer,,NON,WRITE-IN,1,1,0,0
@@ -1047,7 +1047,7 @@ Sarpy,Precinct 59,State Treasurer,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 60,State Treasurer,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 61,State Treasurer,,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 62,State Treasurer,,NON,WRITE-IN,0,0,0,0
-Sarpy,,Attorney General,,REP,Doug Peterson,28571,22078,6298,195
+Sarpy,Countywide,Attorney General,,REP,Doug Peterson,28571,22078,6298,195
 Sarpy,Precinct 1,Attorney General,,REP,Doug Peterson,248,203,45,0
 Sarpy,Precinct 2,Attorney General,,REP,Doug Peterson,390,340,48,2
 Sarpy,Precinct 3,Attorney General,,REP,Doug Peterson,428,315,113,0
@@ -1100,7 +1100,7 @@ Sarpy,Precinct 59,Attorney General,,REP,Doug Peterson,483,396,82,5
 Sarpy,Precinct 60,Attorney General,,REP,Doug Peterson,436,375,57,4
 Sarpy,Precinct 61,Attorney General,,REP,Doug Peterson,921,685,230,6
 Sarpy,Precinct 62,Attorney General,,REP,Doug Peterson,352,276,73,3
-Sarpy,,Attorney General,,DEM,Janet Stewart,14338,8792,5430,116
+Sarpy,Countywide,Attorney General,,DEM,Janet Stewart,14338,8792,5430,116
 Sarpy,Precinct 1,Attorney General,,DEM,Janet Stewart,253,180,71,2
 Sarpy,Precinct 2,Attorney General,,DEM,Janet Stewart,194,146,47,1
 Sarpy,Precinct 3,Attorney General,,DEM,Janet Stewart,289,201,81,7
@@ -1153,7 +1153,7 @@ Sarpy,Precinct 59,Attorney General,,DEM,Janet Stewart,199,118,78,3
 Sarpy,Precinct 60,Attorney General,,DEM,Janet Stewart,175,115,60,0
 Sarpy,Precinct 61,Attorney General,,DEM,Janet Stewart,335,203,130,2
 Sarpy,Precinct 62,Attorney General,,DEM,Janet Stewart,210,120,88,2
-Sarpy,,Attorney General,,NON,WRITE-IN,53,38,15,0
+Sarpy,Countywide,Attorney General,,NON,WRITE-IN,53,38,15,0
 Sarpy,Precinct 1,Attorney General,,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 2,Attorney General,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 3,Attorney General,,NON,WRITE-IN,1,1,0,0
@@ -1206,7 +1206,7 @@ Sarpy,Precinct 59,Attorney General,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 60,Attorney General,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 61,Attorney General,,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 62,Attorney General,,NON,WRITE-IN,0,0,0,0
-Sarpy,,Auditor,,REP,Charlie Janssen,26039,20042,5815,182
+Sarpy,Countywide,Auditor,,REP,Charlie Janssen,26039,20042,5815,182
 Sarpy,Precinct 1,Auditor,,REP,Charlie Janssen,230,191,39,0
 Sarpy,Precinct 2,Auditor,,REP,Charlie Janssen,365,319,44,2
 Sarpy,Precinct 3,Auditor,,REP,Charlie Janssen,399,300,99,0
@@ -1259,7 +1259,7 @@ Sarpy,Precinct 59,Auditor,,REP,Charlie Janssen,455,370,80,5
 Sarpy,Precinct 60,Auditor,,REP,Charlie Janssen,378,326,49,3
 Sarpy,Precinct 61,Auditor,,REP,Charlie Janssen,830,622,202,6
 Sarpy,Precinct 62,Auditor,,REP,Charlie Janssen,316,247,69,0
-Sarpy,,Auditor,,DEM,Amanda McGill,16293,10369,5802,122
+Sarpy,Countywide,Auditor,,DEM,Amanda McGill,16293,10369,5802,122
 Sarpy,Precinct 1,Auditor,,DEM,Amanda McGill,258,180,76,2
 Sarpy,Precinct 2,Auditor,,DEM,Amanda McGill,217,169,47,1
 Sarpy,Precinct 3,Auditor,,DEM,Amanda McGill,307,210,90,7
@@ -1312,7 +1312,7 @@ Sarpy,Precinct 59,Auditor,,DEM,Amanda McGill,221,142,78,1
 Sarpy,Precinct 60,Auditor,,DEM,Amanda McGill,217,151,65,1
 Sarpy,Precinct 61,Auditor,,DEM,Amanda McGill,411,252,157,2
 Sarpy,Precinct 62,Auditor,,DEM,Amanda McGill,238,142,93,3
-Sarpy,,Auditor,,NON,WRITE-IN,57,42,15,0
+Sarpy,Countywide,Auditor,,NON,WRITE-IN,57,42,15,0
 Sarpy,Precinct 1,Auditor,,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 2,Auditor,,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 3,Auditor,,NON,WRITE-IN,1,1,0,0
@@ -1365,7 +1365,7 @@ Sarpy,Precinct 59,Auditor,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 60,Auditor,,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 61,Auditor,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,Auditor,,NON,WRITE-IN,0,0,0,0
-Sarpy,,County Assessor,,REP,Dan Pittman,35293,26114,8930,249
+Sarpy,Countywide,County Assessor,,REP,Dan Pittman,35293,26114,8930,249
 Sarpy,Precinct 1,County Assessor,,REP,Dan Pittman,393,308,83,2
 Sarpy,Precinct 2,County Assessor,,REP,Dan Pittman,483,420,60,3
 Sarpy,Precinct 3,County Assessor,,REP,Dan Pittman,578,418,156,4
@@ -1418,7 +1418,7 @@ Sarpy,Precinct 59,County Assessor,,REP,Dan Pittman,559,435,117,7
 Sarpy,Precinct 60,County Assessor,,REP,Dan Pittman,506,418,85,3
 Sarpy,Precinct 61,County Assessor,,REP,Dan Pittman,1057,772,279,6
 Sarpy,Precinct 62,County Assessor,,REP,Dan Pittman,460,336,121,3
-Sarpy,,County Assessor,,NON,WRITE-IN,832,604,218,10
+Sarpy,Countywide,County Assessor,,NON,WRITE-IN,832,604,218,10
 Sarpy,Precinct 1,County Assessor,,NON,WRITE-IN,15,8,7,0
 Sarpy,Precinct 2,County Assessor,,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 3,County Assessor,,NON,WRITE-IN,18,10,7,1
@@ -1471,7 +1471,7 @@ Sarpy,Precinct 59,County Assessor,,NON,WRITE-IN,8,5,3,0
 Sarpy,Precinct 60,County Assessor,,NON,WRITE-IN,8,6,2,0
 Sarpy,Precinct 61,County Assessor,,NON,WRITE-IN,16,13,2,1
 Sarpy,Precinct 62,County Assessor,,NON,WRITE-IN,12,8,4,0
-Sarpy,,County Attorney,,REP,Lee Polikov,35262,26064,8950,248
+Sarpy,Countywide,County Attorney,,REP,Lee Polikov,35262,26064,8950,248
 Sarpy,Precinct 1,County Attorney,,REP,Lee Polikov,383,300,81,2
 Sarpy,Precinct 2,County Attorney,,REP,Lee Polikov,480,418,59,3
 Sarpy,Precinct 3,County Attorney,,REP,Lee Polikov,570,413,153,4
@@ -1524,7 +1524,7 @@ Sarpy,Precinct 59,County Attorney,,REP,Lee Polikov,572,444,121,7
 Sarpy,Precinct 60,County Attorney,,REP,Lee Polikov,509,419,87,3
 Sarpy,Precinct 61,County Attorney,,REP,Lee Polikov,1053,770,277,6
 Sarpy,Precinct 62,County Attorney,,REP,Lee Polikov,466,338,125,3
-Sarpy,,County Attorney,,NON,WRITE-IN,781,570,200,11
+Sarpy,Countywide,County Attorney,,NON,WRITE-IN,781,570,200,11
 Sarpy,Precinct 1,County Attorney,,NON,WRITE-IN,22,12,10,0
 Sarpy,Precinct 2,County Attorney,,NON,WRITE-IN,6,6,0,0
 Sarpy,Precinct 3,County Attorney,,NON,WRITE-IN,18,11,6,1
@@ -1577,7 +1577,7 @@ Sarpy,Precinct 59,County Attorney,,NON,WRITE-IN,8,6,2,0
 Sarpy,Precinct 60,County Attorney,,NON,WRITE-IN,8,7,1,0
 Sarpy,Precinct 61,County Attorney,,NON,WRITE-IN,7,5,1,1
 Sarpy,Precinct 62,County Attorney,,NON,WRITE-IN,11,7,4,0
-Sarpy,,County Clerk,,REP,Deb Houghtaling,35716,26349,9114,253
+Sarpy,Countywide,County Clerk,,REP,Deb Houghtaling,35716,26349,9114,253
 Sarpy,Precinct 1,County Clerk,,REP,Deb Houghtaling,384,303,79,2
 Sarpy,Precinct 2,County Clerk,,REP,Deb Houghtaling,502,441,58,3
 Sarpy,Precinct 3,County Clerk,,REP,Deb Houghtaling,579,416,159,4
@@ -1630,7 +1630,7 @@ Sarpy,Precinct 59,County Clerk,,REP,Deb Houghtaling,581,451,123,7
 Sarpy,Precinct 60,County Clerk,,REP,Deb Houghtaling,515,421,91,3
 Sarpy,Precinct 61,County Clerk,,REP,Deb Houghtaling,1063,778,279,6
 Sarpy,Precinct 62,County Clerk,,REP,Deb Houghtaling,471,343,125,3
-Sarpy,,County Clerk,,NON,WRITE-IN,643,463,169,11
+Sarpy,Countywide,County Clerk,,NON,WRITE-IN,643,463,169,11
 Sarpy,Precinct 1,County Clerk,,NON,WRITE-IN,19,9,10,0
 Sarpy,Precinct 2,County Clerk,,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 3,County Clerk,,NON,WRITE-IN,17,11,5,1
@@ -1683,7 +1683,7 @@ Sarpy,Precinct 59,County Clerk,,NON,WRITE-IN,4,3,1,0
 Sarpy,Precinct 60,County Clerk,,NON,WRITE-IN,6,4,2,0
 Sarpy,Precinct 61,County Clerk,,NON,WRITE-IN,8,6,1,1
 Sarpy,Precinct 62,County Clerk,,NON,WRITE-IN,10,8,2,0
-Sarpy,,Clerk of,Court,REP,Carol Kremer,35154,25973,8933,248
+Sarpy,Countywide,Clerk of,Court,REP,Carol Kremer,35154,25973,8933,248
 Sarpy,Precinct 1,Clerk of,Court,REP,Carol Kremer,376,297,78,1
 Sarpy,Precinct 2,Clerk of,Court,REP,Carol Kremer,482,419,60,3
 Sarpy,Precinct 3,Clerk of,Court,REP,Carol Kremer,574,412,158,4
@@ -1736,7 +1736,7 @@ Sarpy,Precinct 59,Clerk of,Court,REP,Carol Kremer,572,443,122,7
 Sarpy,Precinct 60,Clerk of,Court,REP,Carol Kremer,508,417,88,3
 Sarpy,Precinct 61,Clerk of,Court,REP,Carol Kremer,1053,768,279,6
 Sarpy,Precinct 62,Clerk of,Court,REP,Carol Kremer,466,339,124,3
-Sarpy,,Clerk of,Court,NON,WRITE-IN,644,468,163,13
+Sarpy,Countywide,Clerk of,Court,NON,WRITE-IN,644,468,163,13
 Sarpy,Precinct 1,Clerk of,Court,NON,WRITE-IN,19,10,8,1
 Sarpy,Precinct 2,Clerk of,Court,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 3,Clerk of,Court,NON,WRITE-IN,15,11,3,1
@@ -1789,7 +1789,7 @@ Sarpy,Precinct 59,Clerk of,Court,NON,WRITE-IN,5,3,2,0
 Sarpy,Precinct 60,Clerk of,Court,NON,WRITE-IN,5,3,2,0
 Sarpy,Precinct 61,Clerk of,Court,NON,WRITE-IN,6,4,1,1
 Sarpy,Precinct 62,Clerk of,Court,NON,WRITE-IN,10,8,2,0
-Sarpy,,County Treasurer,,REP,Rich James,36119,26598,9269,252
+Sarpy,Countywide,County Treasurer,,REP,Rich James,36119,26598,9269,252
 Sarpy,Precinct 1,County Treasurer,,REP,Rich James,396,308,86,2
 Sarpy,Precinct 2,County Treasurer,,REP,Rich James,502,438,61,3
 Sarpy,Precinct 3,County Treasurer,,REP,Rich James,593,427,162,4
@@ -1842,7 +1842,7 @@ Sarpy,Precinct 59,County Treasurer,,REP,Rich James,584,453,125,6
 Sarpy,Precinct 60,County Treasurer,,REP,Rich James,522,428,91,3
 Sarpy,Precinct 61,County Treasurer,,REP,Rich James,1072,783,283,6
 Sarpy,Precinct 62,County Treasurer,,REP,Rich James,475,345,126,4
-Sarpy,,County Treasurer,,NON,WRITE-IN,621,449,160,12
+Sarpy,Countywide,County Treasurer,,NON,WRITE-IN,621,449,160,12
 Sarpy,Precinct 1,County Treasurer,,NON,WRITE-IN,14,9,5,0
 Sarpy,Precinct 2,County Treasurer,,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 3,County Treasurer,,NON,WRITE-IN,14,10,3,1
@@ -1895,7 +1895,7 @@ Sarpy,Precinct 59,County Treasurer,,NON,WRITE-IN,5,3,1,1
 Sarpy,Precinct 60,County Treasurer,,NON,WRITE-IN,4,3,1,0
 Sarpy,Precinct 61,County Treasurer,,NON,WRITE-IN,10,7,2,1
 Sarpy,Precinct 62,County Treasurer,,NON,WRITE-IN,8,6,2,0
-Sarpy,,Register of Deeds,,REP,Lloyd J. Dowding,35187,25994,8944,249
+Sarpy,Countywide,Register of Deeds,,REP,Lloyd J. Dowding,35187,25994,8944,249
 Sarpy,Precinct 1,Register of Deeds,,REP,Lloyd J. Dowding,381,298,81,2
 Sarpy,Precinct 2,Register of Deeds,,REP,Lloyd J. Dowding,491,430,58,3
 Sarpy,Precinct 3,Register of Deeds,,REP,Lloyd J. Dowding,573,412,157,4
@@ -1948,7 +1948,7 @@ Sarpy,Precinct 59,Register of Deeds,,REP,Lloyd J. Dowding,568,443,118,7
 Sarpy,Precinct 60,Register of Deeds,,REP,Lloyd J. Dowding,509,418,88,3
 Sarpy,Precinct 61,Register of Deeds,,REP,Lloyd J. Dowding,1055,770,279,6
 Sarpy,Precinct 62,Register of Deeds,,REP,Lloyd J. Dowding,465,338,124,3
-Sarpy,,Register of Deeds,,NON,WRITE-IN,591,432,149,10
+Sarpy,Countywide,Register of Deeds,,NON,WRITE-IN,591,432,149,10
 Sarpy,Precinct 1,Register of Deeds,,NON,WRITE-IN,12,7,5,0
 Sarpy,Precinct 2,Register of Deeds,,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 3,Register of Deeds,,NON,WRITE-IN,14,10,3,1
@@ -2001,7 +2001,7 @@ Sarpy,Precinct 59,Register of Deeds,,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 60,Register of Deeds,,NON,WRITE-IN,7,5,2,0
 Sarpy,Precinct 61,Register of Deeds,,NON,WRITE-IN,6,4,1,1
 Sarpy,Precinct 62,Register of Deeds,,NON,WRITE-IN,6,5,1,0
-Sarpy,,County Sheriff,,REP,Jeffrey L. Davis,35589,26236,9106,247
+Sarpy,Countywide,County Sheriff,,REP,Jeffrey L. Davis,35589,26236,9106,247
 Sarpy,Precinct 1,County Sheriff,,REP,Jeffrey L. Davis,382,302,78,2
 Sarpy,Precinct 2,County Sheriff,,REP,Jeffrey L. Davis,493,429,61,3
 Sarpy,Precinct 3,County Sheriff,,REP,Jeffrey L. Davis,575,413,158,4
@@ -2054,7 +2054,7 @@ Sarpy,Precinct 59,County Sheriff,,REP,Jeffrey L. Davis,577,448,122,7
 Sarpy,Precinct 60,County Sheriff,,REP,Jeffrey L. Davis,515,424,88,3
 Sarpy,Precinct 61,County Sheriff,,REP,Jeffrey L. Davis,1055,770,279,6
 Sarpy,Precinct 62,County Sheriff,,REP,Jeffrey L. Davis,470,341,126,3
-Sarpy,,County Sheriff,,NON,WRITE-IN,635,471,155,9
+Sarpy,Countywide,County Sheriff,,NON,WRITE-IN,635,471,155,9
 Sarpy,Precinct 1,County Sheriff,,NON,WRITE-IN,15,8,7,0
 Sarpy,Precinct 2,County Sheriff,,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 3,County Sheriff,,NON,WRITE-IN,17,11,5,1
@@ -2107,7 +2107,7 @@ Sarpy,Precinct 59,County Sheriff,,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 60,County Sheriff,,NON,WRITE-IN,8,6,2,0
 Sarpy,Precinct 61,County Sheriff,,NON,WRITE-IN,8,5,2,1
 Sarpy,Precinct 62,County Sheriff,,NON,WRITE-IN,10,9,1,0
-Sarpy,,County Engineer,,REP,Dennis L. Wilson,34239,25313,8688,238
+Sarpy,Countywide,County Engineer,,REP,Dennis L. Wilson,34239,25313,8688,238
 Sarpy,Precinct 1,County Engineer,,REP,Dennis L. Wilson,364,286,76,2
 Sarpy,Precinct 2,County Engineer,,REP,Dennis L. Wilson,470,409,58,3
 Sarpy,Precinct 3,County Engineer,,REP,Dennis L. Wilson,554,400,151,3
@@ -2160,7 +2160,7 @@ Sarpy,Precinct 59,County Engineer,,REP,Dennis L. Wilson,542,425,111,6
 Sarpy,Precinct 60,County Engineer,,REP,Dennis L. Wilson,494,405,86,3
 Sarpy,Precinct 61,County Engineer,,REP,Dennis L. Wilson,1028,751,271,6
 Sarpy,Precinct 62,County Engineer,,REP,Dennis L. Wilson,448,325,120,3
-Sarpy,,County Engineer,,NON,WRITE-IN,564,415,140,9
+Sarpy,Countywide,County Engineer,,NON,WRITE-IN,564,415,140,9
 Sarpy,Precinct 1,County Engineer,,NON,WRITE-IN,13,8,5,0
 Sarpy,Precinct 2,County Engineer,,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 3,County Engineer,,NON,WRITE-IN,15,9,5,1
@@ -2213,7 +2213,7 @@ Sarpy,Precinct 59,County Engineer,,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 60,County Engineer,,NON,WRITE-IN,6,5,1,0
 Sarpy,Precinct 61,County Engineer,,NON,WRITE-IN,8,6,1,1
 Sarpy,Precinct 62,County Engineer,,NON,WRITE-IN,7,5,2,0
-Sarpy,,Co Comm,2,REP,Jim Thompson,6123,4669,1410,44
+Sarpy,Countywide,Co Comm,2,REP,Jim Thompson,6123,4669,1410,44
 Sarpy,Precinct 31,Co Comm,2,REP,Jim Thompson,911,743,162,6
 Sarpy,Precinct 32,Co Comm,2,REP,Jim Thompson,425,334,88,3
 Sarpy,Precinct 33,Co Comm,2,REP,Jim Thompson,483,349,120,14
@@ -2227,7 +2227,7 @@ Sarpy,Precinct 55,Co Comm,2,REP,Jim Thompson,416,321,95,0
 Sarpy,Precinct 56,Co Comm,2,REP,Jim Thompson,473,392,78,3
 Sarpy,Precinct 57,Co Comm,2,REP,Jim Thompson,361,316,45,0
 Sarpy,Precinct 62,Co Comm,2,REP,Jim Thompson,350,260,89,1
-Sarpy,,Co Comm,2,DEM,Terry Dale,2581,1613,948,20
+Sarpy,Countywide,Co Comm,2,DEM,Terry Dale,2581,1613,948,20
 Sarpy,Precinct 31,Co Comm,2,DEM,Terry Dale,366,258,106,2
 Sarpy,Precinct 32,Co Comm,2,DEM,Terry Dale,234,121,111,2
 Sarpy,Precinct 33,Co Comm,2,DEM,Terry Dale,234,152,78,4
@@ -2241,7 +2241,7 @@ Sarpy,Precinct 55,Co Comm,2,DEM,Terry Dale,173,127,43,3
 Sarpy,Precinct 56,Co Comm,2,DEM,Terry Dale,231,148,81,2
 Sarpy,Precinct 57,Co Comm,2,DEM,Terry Dale,242,165,76,1
 Sarpy,Precinct 62,Co Comm,2,DEM,Terry Dale,190,120,68,2
-Sarpy,,Co Comm,2,NON,WRITE-IN,10,7,3,0
+Sarpy,Countywide,Co Comm,2,NON,WRITE-IN,10,7,3,0
 Sarpy,Precinct 31,Co Comm,2,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 32,Co Comm,2,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 33,Co Comm,2,NON,WRITE-IN,0,0,0,0
@@ -2255,7 +2255,7 @@ Sarpy,Precinct 55,Co Comm,2,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 56,Co Comm,2,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 57,Co Comm,2,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 62,Co Comm,2,NON,WRITE-IN,0,0,0,0
-Sarpy,,Co Comm,5,REP,Jim Warren,7075,5414,1620,41
+Sarpy,Countywide,Co Comm,5,REP,Jim Warren,7075,5414,1620,41
 Sarpy,Precinct 46,Co Comm,5,REP,Jim Warren,546,418,126,2
 Sarpy,Precinct 47,Co Comm,5,REP,Jim Warren,393,341,52,0
 Sarpy,Precinct 51,Co Comm,5,REP,Jim Warren,838,638,192,8
@@ -2267,7 +2267,7 @@ Sarpy,Precinct 58,Co Comm,5,REP,Jim Warren,518,426,89,3
 Sarpy,Precinct 59,Co Comm,5,REP,Jim Warren,585,459,119,7
 Sarpy,Precinct 60,Co Comm,5,REP,Jim Warren,522,433,86,3
 Sarpy,Precinct 61,Co Comm,5,REP,Jim Warren,1068,774,288,6
-Sarpy,,Co Comm,5,NON,WRITE-IN,106,68,36,2
+Sarpy,Countywide,Co Comm,5,NON,WRITE-IN,106,68,36,2
 Sarpy,Precinct 46,Co Comm,5,NON,WRITE-IN,11,8,3,0
 Sarpy,Precinct 47,Co Comm,5,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 51,Co Comm,5,NON,WRITE-IN,7,7,0,0
@@ -2279,22 +2279,22 @@ Sarpy,Precinct 58,Co Comm,5,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 59,Co Comm,5,NON,WRITE-IN,7,4,3,0
 Sarpy,Precinct 60,Co Comm,5,NON,WRITE-IN,8,7,1,0
 Sarpy,Precinct 61,Co Comm,5,NON,WRITE-IN,11,8,2,1
-Sarpy,,Mem of Leg,2,NON,Ron Nolte,880,597,281,2
+Sarpy,Countywide,Mem of Leg,2,NON,Ron Nolte,880,597,281,2
 Sarpy,Precinct 46,Mem of Leg,2,NON,Ron Nolte,178,124,54,0
 Sarpy,Precinct 47,Mem of Leg,2,NON,Ron Nolte,152,126,26,0
 Sarpy,Precinct 48,Mem of Leg,2,NON,Ron Nolte,280,185,94,1
 Sarpy,Precinct 49,Mem of Leg,2,NON,Ron Nolte,270,162,107,1
-Sarpy,,Mem of Leg,2,NON,Bill Kintner,2221,1602,611,8
+Sarpy,Countywide,Mem of Leg,2,NON,Bill Kintner,2221,1602,611,8
 Sarpy,Precinct 46,Mem of Leg,2,NON,Bill Kintner,464,347,115,2
 Sarpy,Precinct 47,Mem of Leg,2,NON,Bill Kintner,339,294,45,0
 Sarpy,Precinct 48,Mem of Leg,2,NON,Bill Kintner,781,491,287,3
 Sarpy,Precinct 49,Mem of Leg,2,NON,Bill Kintner,637,470,164,3
-Sarpy,,Mem of Leg,2,NON,WRITE-IN,17,13,3,1
+Sarpy,Countywide,Mem of Leg,2,NON,WRITE-IN,17,13,3,1
 Sarpy,Precinct 46,Mem of Leg,2,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 47,Mem of Leg,2,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 48,Mem of Leg,2,NON,WRITE-IN,7,5,2,0
 Sarpy,Precinct 49,Mem of Leg,2,NON,WRITE-IN,7,5,1,1
-Sarpy,,Mem of Leg,3,NON,Carol Blood,4179,2502,1641,36
+Sarpy,Countywide,Mem of Leg,3,NON,Carol Blood,4179,2502,1641,36
 Sarpy,Precinct 16,Mem of Leg,3,NON,Carol Blood,514,311,203,0
 Sarpy,Precinct 17,Mem of Leg,3,NON,Carol Blood,446,269,176,1
 Sarpy,Precinct 18,Mem of Leg,3,NON,Carol Blood,304,173,128,3
@@ -2306,7 +2306,7 @@ Sarpy,Precinct 23,Mem of Leg,3,NON,Carol Blood,358,199,155,4
 Sarpy,Precinct 24,Mem of Leg,3,NON,Carol Blood,205,153,51,1
 Sarpy,Precinct 25,Mem of Leg,3,NON,Carol Blood,220,133,85,2
 Sarpy,Precinct 26,Mem of Leg,3,NON,Carol Blood,342,239,100,3
-Sarpy,,Mem of Leg,3,NON,Tommy L. Garrett,4845,3452,1364,29
+Sarpy,Countywide,Mem of Leg,3,NON,Tommy L. Garrett,4845,3452,1364,29
 Sarpy,Precinct 16,Mem of Leg,3,NON,Tommy L. Garrett,348,264,83,1
 Sarpy,Precinct 17,Mem of Leg,3,NON,Tommy L. Garrett,381,281,98,2
 Sarpy,Precinct 18,Mem of Leg,3,NON,Tommy L. Garrett,279,210,68,1
@@ -2318,7 +2318,7 @@ Sarpy,Precinct 23,Mem of Leg,3,NON,Tommy L. Garrett,549,383,161,5
 Sarpy,Precinct 24,Mem of Leg,3,NON,Tommy L. Garrett,350,283,65,2
 Sarpy,Precinct 25,Mem of Leg,3,NON,Tommy L. Garrett,273,194,78,1
 Sarpy,Precinct 26,Mem of Leg,3,NON,Tommy L. Garrett,463,353,109,1
-Sarpy,,Mem of Leg,3,NON,WRITE-IN,26,18,7,1
+Sarpy,Countywide,Mem of Leg,3,NON,WRITE-IN,26,18,7,1
 Sarpy,Precinct 16,Mem of Leg,3,NON,WRITE-IN,2,1,1,0
 Sarpy,Precinct 17,Mem of Leg,3,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 18,Mem of Leg,3,NON,WRITE-IN,1,1,0,0
@@ -2330,7 +2330,7 @@ Sarpy,Precinct 23,Mem of Leg,3,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 24,Mem of Leg,3,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 25,Mem of Leg,3,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 26,Mem of Leg,3,NON,WRITE-IN,8,6,2,0
-Sarpy,,Mem of Leg,14,NON,Jim Smith,8475,6141,2272,62
+Sarpy,Countywide,Mem of Leg,14,NON,Jim Smith,8475,6141,2272,62
 Sarpy,Precinct 31,Mem of Leg,14,NON,Jim Smith,977,763,207,7
 Sarpy,Precinct 32,Mem of Leg,14,NON,Jim Smith,502,355,143,4
 Sarpy,Precinct 33,Mem of Leg,14,NON,Jim Smith,566,402,150,14
@@ -2343,7 +2343,7 @@ Sarpy,Precinct 39,Mem of Leg,14,NON,Jim Smith,743,517,224,2
 Sarpy,Precinct 40,Mem of Leg,14,NON,Jim Smith,710,509,198,3
 Sarpy,Precinct 41,Mem of Leg,14,NON,Jim Smith,779,551,223,5
 Sarpy,Precinct 42,Mem of Leg,14,NON,Jim Smith,685,444,233,8
-Sarpy,,Mem of Leg,14,NON,WRITE-IN,133,99,34,0
+Sarpy,Countywide,Mem of Leg,14,NON,WRITE-IN,133,99,34,0
 Sarpy,Precinct 31,Mem of Leg,14,NON,WRITE-IN,13,10,3,0
 Sarpy,Precinct 32,Mem of Leg,14,NON,WRITE-IN,10,8,2,0
 Sarpy,Precinct 33,Mem of Leg,14,NON,WRITE-IN,10,8,2,0
@@ -2356,7 +2356,7 @@ Sarpy,Precinct 39,Mem of Leg,14,NON,WRITE-IN,5,3,2,0
 Sarpy,Precinct 40,Mem of Leg,14,NON,WRITE-IN,12,10,2,0
 Sarpy,Precinct 41,Mem of Leg,14,NON,WRITE-IN,9,7,2,0
 Sarpy,Precinct 42,Mem of Leg,14,NON,WRITE-IN,8,6,2,0
-Sarpy,,Mem Bd Regents,2,NON,Howard Hawks,24241,17724,6326,191
+Sarpy,Countywide,Mem Bd Regents,2,NON,Howard Hawks,24241,17724,6326,191
 Sarpy,Precinct 2,Mem Bd Regents,2,NON,Howard Hawks,119,103,15,1
 Sarpy,Precinct 5,Mem Bd Regents,2,NON,Howard Hawks,501,339,160,2
 Sarpy,Precinct 6,Mem Bd Regents,2,NON,Howard Hawks,584,453,127,4
@@ -2398,7 +2398,7 @@ Sarpy,Precinct 59,Mem Bd Regents,2,NON,Howard Hawks,493,386,102,5
 Sarpy,Precinct 60,Mem Bd Regents,2,NON,Howard Hawks,463,375,85,3
 Sarpy,Precinct 61,Mem Bd Regents,2,NON,Howard Hawks,951,694,252,5
 Sarpy,Precinct 62,Mem Bd Regents,2,NON,Howard Hawks,438,303,131,4
-Sarpy,,Mem Bd Regents,2,NON,WRITE-IN,334,239,89,6
+Sarpy,Countywide,Mem Bd Regents,2,NON,WRITE-IN,334,239,89,6
 Sarpy,Precinct 2,Mem Bd Regents,2,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 5,Mem Bd Regents,2,NON,WRITE-IN,8,6,1,1
 Sarpy,Precinct 6,Mem Bd Regents,2,NON,WRITE-IN,7,6,1,0
@@ -2440,7 +2440,7 @@ Sarpy,Precinct 59,Mem Bd Regents,2,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 60,Mem Bd Regents,2,NON,WRITE-IN,11,10,1,0
 Sarpy,Precinct 61,Mem Bd Regents,2,NON,WRITE-IN,11,6,5,0
 Sarpy,Precinct 62,Mem Bd Regents,2,NON,WRITE-IN,4,4,0,0
-Sarpy,,Retain Irwin,,NON,Yes,20405,14600,5641,164
+Sarpy,Countywide,Retain Irwin,,NON,Yes,20405,14600,5641,164
 Sarpy,Precinct 1,Retain Irwin,,NON,Yes,286,221,63,2
 Sarpy,Precinct 2,Retain Irwin,,NON,Yes,366,311,53,2
 Sarpy,Precinct 3,Retain Irwin,,NON,Yes,430,313,111,6
@@ -2483,7 +2483,7 @@ Sarpy,Precinct 49,Retain Irwin,,NON,Yes,605,429,172,4
 Sarpy,Precinct 56,Retain Irwin,,NON,Yes,393,307,82,4
 Sarpy,Precinct 57,Retain Irwin,,NON,Yes,356,284,71,1
 Sarpy,Precinct 62,Retain Irwin,,NON,Yes,171,117,51,3
-Sarpy,,Retain Irwin,,NON,No,8359,6088,2218,53
+Sarpy,Countywide,Retain Irwin,,NON,No,8359,6088,2218,53
 Sarpy,Precinct 1,Retain Irwin,,NON,No,154,114,40,0
 Sarpy,Precinct 2,Retain Irwin,,NON,No,154,131,22,1
 Sarpy,Precinct 3,Retain Irwin,,NON,No,207,139,68,0
@@ -2526,7 +2526,7 @@ Sarpy,Precinct 49,Retain Irwin,,NON,No,221,149,71,1
 Sarpy,Precinct 56,Retain Irwin,,NON,No,213,153,60,0
 Sarpy,Precinct 57,Retain Irwin,,NON,No,183,153,30,0
 Sarpy,Precinct 62,Retain Irwin,,NON,No,56,37,19,0
-Sarpy,,Retain Stine,,NON,Yes,25300,18320,6783,197
+Sarpy,Countywide,Retain Stine,,NON,Yes,25300,18320,6783,197
 Sarpy,Precinct 1,Retain Stine,,NON,Yes,288,224,62,2
 Sarpy,Precinct 2,Retain Stine,,NON,Yes,352,303,47,2
 Sarpy,Precinct 3,Retain Stine,,NON,Yes,414,301,107,6
@@ -2579,7 +2579,7 @@ Sarpy,Precinct 59,Retain Stine,,NON,Yes,365,290,71,4
 Sarpy,Precinct 60,Retain Stine,,NON,Yes,339,269,67,3
 Sarpy,Precinct 61,Retain Stine,,NON,Yes,724,515,205,4
 Sarpy,Precinct 62,Retain Stine,,NON,Yes,341,241,96,4
-Sarpy,,Retain Stine,,NON,No,10966,7992,2907,67
+Sarpy,Countywide,Retain Stine,,NON,No,10966,7992,2907,67
 Sarpy,Precinct 1,Retain Stine,,NON,No,148,108,40,0
 Sarpy,Precinct 2,Retain Stine,,NON,No,160,134,25,1
 Sarpy,Precinct 3,Retain Stine,,NON,No,215,146,69,0
@@ -2632,7 +2632,7 @@ Sarpy,Precinct 59,Retain Stine,,NON,No,167,118,47,2
 Sarpy,Precinct 60,Retain Stine,,NON,No,170,141,28,1
 Sarpy,Precinct 61,Retain Stine,,NON,No,298,220,75,3
 Sarpy,Precinct 62,Retain Stine,,NON,No,147,103,44,0
-Sarpy,,Retain Van Norman,,NON,Yes,25299,18202,6899,198
+Sarpy,Countywide,Retain Van Norman,,NON,Yes,25299,18202,6899,198
 Sarpy,Precinct 1,Retain Van Norman,,NON,Yes,288,222,64,2
 Sarpy,Precinct 2,Retain Van Norman,,NON,Yes,349,298,49,2
 Sarpy,Precinct 3,Retain Van Norman,,NON,Yes,430,313,111,6
@@ -2685,7 +2685,7 @@ Sarpy,Precinct 59,Retain Van Norman,,NON,Yes,355,279,72,4
 Sarpy,Precinct 60,Retain Van Norman,,NON,Yes,337,268,66,3
 Sarpy,Precinct 61,Retain Van Norman,,NON,Yes,714,507,202,5
 Sarpy,Precinct 62,Retain Van Norman,,NON,Yes,333,237,93,3
-Sarpy,,Retain Van Norman,,NON,No,10878,8007,2806,65
+Sarpy,Countywide,Retain Van Norman,,NON,No,10878,8007,2806,65
 Sarpy,Precinct 1,Retain Van Norman,,NON,No,147,110,37,0
 Sarpy,Precinct 2,Retain Van Norman,,NON,No,164,140,23,1
 Sarpy,Precinct 3,Retain Van Norman,,NON,No,198,133,65,0
@@ -2738,7 +2738,7 @@ Sarpy,Precinct 59,Retain Van Norman,,NON,No,172,126,44,2
 Sarpy,Precinct 60,Retain Van Norman,,NON,No,170,141,28,1
 Sarpy,Precinct 61,Retain Van Norman,,NON,No,301,223,76,2
 Sarpy,Precinct 62,Retain Van Norman,,NON,No,154,107,47,0
-Sarpy,,Retain High,,NON,Yes,24726,17879,6652,195
+Sarpy,Countywide,Retain High,,NON,Yes,24726,17879,6652,195
 Sarpy,Precinct 1,Retain High,,NON,Yes,285,220,63,2
 Sarpy,Precinct 2,Retain High,,NON,Yes,347,296,49,2
 Sarpy,Precinct 3,Retain High,,NON,Yes,411,298,107,6
@@ -2791,7 +2791,7 @@ Sarpy,Precinct 59,Retain High,,NON,Yes,355,282,69,4
 Sarpy,Precinct 60,Retain High,,NON,Yes,331,262,66,3
 Sarpy,Precinct 61,Retain High,,NON,Yes,703,499,200,4
 Sarpy,Precinct 62,Retain High,,NON,Yes,332,234,95,3
-Sarpy,,Retain High,,NON,No,11111,8103,2941,67
+Sarpy,Countywide,Retain High,,NON,No,11111,8103,2941,67
 Sarpy,Precinct 1,Retain High,,NON,No,148,111,37,0
 Sarpy,Precinct 2,Retain High,,NON,No,163,139,23,1
 Sarpy,Precinct 3,Retain High,,NON,No,215,145,70,0
@@ -2844,7 +2844,7 @@ Sarpy,Precinct 59,Retain High,,NON,No,178,127,49,2
 Sarpy,Precinct 60,Retain High,,NON,No,174,144,29,1
 Sarpy,Precinct 61,Retain High,,NON,No,311,228,80,3
 Sarpy,Precinct 62,Retain High,,NON,No,152,107,45,0
-Sarpy,,Retain Arterburn,,NON,Yes,25189,18138,6851,200
+Sarpy,Countywide,Retain Arterburn,,NON,Yes,25189,18138,6851,200
 Sarpy,Precinct 1,Retain Arterburn,,NON,Yes,288,223,63,2
 Sarpy,Precinct 2,Retain Arterburn,,NON,Yes,362,308,53,1
 Sarpy,Precinct 3,Retain Arterburn,,NON,Yes,415,303,107,5
@@ -2897,7 +2897,7 @@ Sarpy,Precinct 59,Retain Arterburn,,NON,Yes,353,276,73,4
 Sarpy,Precinct 60,Retain Arterburn,,NON,Yes,334,261,69,4
 Sarpy,Precinct 61,Retain Arterburn,,NON,Yes,717,506,207,4
 Sarpy,Precinct 62,Retain Arterburn,,NON,Yes,336,239,94,3
-Sarpy,,Retain Arterburn,,NON,No,10575,7758,2759,58
+Sarpy,Countywide,Retain Arterburn,,NON,No,10575,7758,2759,58
 Sarpy,Precinct 1,Retain Arterburn,,NON,No,149,109,40,0
 Sarpy,Precinct 2,Retain Arterburn,,NON,No,151,127,22,2
 Sarpy,Precinct 3,Retain Arterburn,,NON,No,199,134,65,0
@@ -2950,7 +2950,7 @@ Sarpy,Precinct 59,Retain Arterburn,,NON,No,164,120,42,2
 Sarpy,Precinct 60,Retain Arterburn,,NON,No,167,140,27,0
 Sarpy,Precinct 61,Retain Arterburn,,NON,No,282,207,73,2
 Sarpy,Precinct 62,Retain Arterburn,,NON,No,143,101,42,0
-Sarpy,,Retain Gendler,,NON,Yes,25909,18587,7127,195
+Sarpy,Countywide,Retain Gendler,,NON,Yes,25909,18587,7127,195
 Sarpy,Precinct 1,Retain Gendler,,NON,Yes,302,236,64,2
 Sarpy,Precinct 2,Retain Gendler,,NON,Yes,367,312,54,1
 Sarpy,Precinct 3,Retain Gendler,,NON,Yes,428,320,103,5
@@ -3003,7 +3003,7 @@ Sarpy,Precinct 59,Retain Gendler,,NON,Yes,365,280,81,4
 Sarpy,Precinct 60,Retain Gendler,,NON,Yes,351,275,72,4
 Sarpy,Precinct 61,Retain Gendler,,NON,Yes,725,512,209,4
 Sarpy,Precinct 62,Retain Gendler,,NON,Yes,344,244,97,3
-Sarpy,,Retain Gendler,,NON,No,10228,7541,2622,65
+Sarpy,Countywide,Retain Gendler,,NON,No,10228,7541,2622,65
 Sarpy,Precinct 1,Retain Gendler,,NON,No,140,102,38,0
 Sarpy,Precinct 2,Retain Gendler,,NON,No,156,132,22,2
 Sarpy,Precinct 3,Retain Gendler,,NON,No,195,128,67,0
@@ -3056,7 +3056,7 @@ Sarpy,Precinct 59,Retain Gendler,,NON,No,165,122,41,2
 Sarpy,Precinct 60,Retain Gendler,,NON,No,155,131,24,0
 Sarpy,Precinct 61,Retain Gendler,,NON,No,278,204,72,2
 Sarpy,Precinct 62,Retain Gendler,,NON,No,141,102,39,0
-Sarpy,,Retain Hutton,,NON,Yes,25161,18133,6831,197
+Sarpy,Countywide,Retain Hutton,,NON,Yes,25161,18133,6831,197
 Sarpy,Precinct 1,Retain Hutton,,NON,Yes,287,224,61,2
 Sarpy,Precinct 2,Retain Hutton,,NON,Yes,353,301,51,1
 Sarpy,Precinct 3,Retain Hutton,,NON,Yes,415,303,107,5
@@ -3109,7 +3109,7 @@ Sarpy,Precinct 59,Retain Hutton,,NON,Yes,356,278,75,3
 Sarpy,Precinct 60,Retain Hutton,,NON,Yes,343,272,67,4
 Sarpy,Precinct 61,Retain Hutton,,NON,Yes,708,503,201,4
 Sarpy,Precinct 62,Retain Hutton,,NON,Yes,342,244,95,3
-Sarpy,,Retain Hutton,,NON,No,10476,7684,2733,59
+Sarpy,Countywide,Retain Hutton,,NON,No,10476,7684,2733,59
 Sarpy,Precinct 1,Retain Hutton,,NON,No,148,109,39,0
 Sarpy,Precinct 2,Retain Hutton,,NON,No,159,133,24,2
 Sarpy,Precinct 3,Retain Hutton,,NON,No,198,134,64,0
@@ -3162,22 +3162,22 @@ Sarpy,Precinct 59,Retain Hutton,,NON,No,165,121,42,2
 Sarpy,Precinct 60,Retain Hutton,,NON,No,159,132,27,0
 Sarpy,Precinct 61,Retain Hutton,,NON,No,290,211,77,2
 Sarpy,Precinct 62,Retain Hutton,,NON,No,139,97,42,0
-Sarpy,,Govs Bd Mem Metro CC,1,NON,Phillip Klein,1217,902,310,5
+Sarpy,Countywide,Govs Bd Mem Metro CC,1,NON,Phillip Klein,1217,902,310,5
 Sarpy,Precinct 51,Govs Bd Mem Metro CC,1,NON,Phillip Klein,385,301,81,3
 Sarpy,Precinct 52,Govs Bd Mem Metro CC,1,NON,Phillip Klein,348,255,91,2
 Sarpy,Precinct 53,Govs Bd Mem Metro CC,1,NON,Phillip Klein,357,255,102,0
 Sarpy,Precinct 54,Govs Bd Mem Metro CC,1,NON,Phillip Klein,127,91,36,0
-Sarpy,,Govs Bd Mem Metro CC,1,NON,Judy M. Domina,1339,890,441,8
+Sarpy,Countywide,Govs Bd Mem Metro CC,1,NON,Judy M. Domina,1339,890,441,8
 Sarpy,Precinct 51,Govs Bd Mem Metro CC,1,NON,Judy M. Domina,372,267,103,2
 Sarpy,Precinct 52,Govs Bd Mem Metro CC,1,NON,Judy M. Domina,462,325,135,2
 Sarpy,Precinct 53,Govs Bd Mem Metro CC,1,NON,Judy M. Domina,320,190,127,3
 Sarpy,Precinct 54,Govs Bd Mem Metro CC,1,NON,Judy M. Domina,185,108,76,1
-Sarpy,,Govs Bd Mem Metro CC,1,NON,WRITE-IN,8,4,4,0
+Sarpy,Countywide,Govs Bd Mem Metro CC,1,NON,WRITE-IN,8,4,4,0
 Sarpy,Precinct 51,Govs Bd Mem Metro CC,1,NON,WRITE-IN,4,2,2,0
 Sarpy,Precinct 52,Govs Bd Mem Metro CC,1,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 53,Govs Bd Mem Metro CC,1,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 54,Govs Bd Mem Metro CC,1,NON,WRITE-IN,0,0,0,0
-Sarpy,,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,29587,21627,7743,217
+Sarpy,Countywide,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,29587,21627,7743,217
 Sarpy,Precinct 1,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,371,291,78,2
 Sarpy,Precinct 2,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,436,377,56,3
 Sarpy,Precinct 3,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,542,391,148,3
@@ -3227,7 +3227,7 @@ Sarpy,Precinct 59,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,487,374,108,5
 Sarpy,Precinct 60,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,454,372,79,3
 Sarpy,Precinct 61,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,908,665,239,4
 Sarpy,Precinct 62,Govs Bd Mem Metro CC,5,NON,Steven Grabowski,425,297,124,4
-Sarpy,,Govs Bd Mem Metro CC,5,NON,WRITE-IN,406,295,109,2
+Sarpy,Countywide,Govs Bd Mem Metro CC,5,NON,WRITE-IN,406,295,109,2
 Sarpy,Precinct 1,Govs Bd Mem Metro CC,5,NON,WRITE-IN,13,6,7,0
 Sarpy,Precinct 2,Govs Bd Mem Metro CC,5,NON,WRITE-IN,3,1,2,0
 Sarpy,Precinct 3,Govs Bd Mem Metro CC,5,NON,WRITE-IN,11,7,4,0
@@ -3277,7 +3277,7 @@ Sarpy,Precinct 59,Govs Bd Mem Metro CC,5,NON,WRITE-IN,6,6,0,0
 Sarpy,Precinct 60,Govs Bd Mem Metro CC,5,NON,WRITE-IN,4,3,1,0
 Sarpy,Precinct 61,Govs Bd Mem Metro CC,5,NON,WRITE-IN,6,5,1,0
 Sarpy,Precinct 62,Govs Bd Mem Metro CC,5,NON,WRITE-IN,3,3,0,0
-Sarpy,,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,19773,14309,5330,134
+Sarpy,Countywide,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,19773,14309,5330,134
 Sarpy,Precinct 1,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,252,183,67,2
 Sarpy,Precinct 2,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,287,238,48,1
 Sarpy,Precinct 3,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,323,237,82,4
@@ -3330,7 +3330,7 @@ Sarpy,Precinct 59,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,268,204,62,2
 Sarpy,Precinct 60,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,253,203,48,2
 Sarpy,Precinct 61,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,510,379,129,2
 Sarpy,Precinct 62,Govs Bd Mem Metro CC At-Lg,,NON,Ron Hug,256,170,85,1
-Sarpy,,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,13039,9210,3730,99
+Sarpy,Countywide,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,13039,9210,3730,99
 Sarpy,Precinct 1,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,152,126,26,0
 Sarpy,Precinct 2,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,181,159,20,2
 Sarpy,Precinct 3,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,245,166,77,2
@@ -3383,7 +3383,7 @@ Sarpy,Precinct 59,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,205,158,44,3
 Sarpy,Precinct 60,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,182,144,36,2
 Sarpy,Precinct 61,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,377,254,120,3
 Sarpy,Precinct 62,Govs Bd Mem Metro CC At-Lg,,NON,Jon Tucker,193,143,47,3
-Sarpy,,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,257,197,56,4
+Sarpy,Countywide,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,257,197,56,4
 Sarpy,Precinct 1,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,9,6,3,0
 Sarpy,Precinct 2,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,2,1,1,0
 Sarpy,Precinct 3,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,7,5,2,0
@@ -3436,7 +3436,7 @@ Sarpy,Precinct 59,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 60,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,7,6,1,0
 Sarpy,Precinct 61,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,2,1,1,0
 Sarpy,Precinct 62,Govs Bd Mem Metro CC At-Lg,,NON,WRITE-IN,1,0,1,0
-Sarpy,,Douglas/Sarpy LCCC,5,NON,John Synowiecki,3018,2148,855,15
+Sarpy,Countywide,Douglas/Sarpy LCCC,5,NON,John Synowiecki,3018,2148,855,15
 Sarpy,Precinct 1,Douglas/Sarpy LCCC,5,NON,John Synowiecki,112,92,20,0
 Sarpy,Precinct 2,Douglas/Sarpy LCCC,5,NON,John Synowiecki,108,89,19,0
 Sarpy,Precinct 3,Douglas/Sarpy LCCC,5,NON,John Synowiecki,158,106,51,1
@@ -3461,7 +3461,7 @@ Sarpy,Precinct 24,Douglas/Sarpy LCCC,5,NON,John Synowiecki,115,96,19,0
 Sarpy,Precinct 25,Douglas/Sarpy LCCC,5,NON,John Synowiecki,106,72,34,0
 Sarpy,Precinct 26,Douglas/Sarpy LCCC,5,NON,John Synowiecki,117,83,34,0
 Sarpy,Precinct 37,Douglas/Sarpy LCCC,5,NON,John Synowiecki,1,1,0,0
-Sarpy,,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,4783,3384,1368,31
+Sarpy,Countywide,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,4783,3384,1368,31
 Sarpy,Precinct 1,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,143,105,38,0
 Sarpy,Precinct 2,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,255,207,47,1
 Sarpy,Precinct 3,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,208,142,63,3
@@ -3486,7 +3486,7 @@ Sarpy,Precinct 24,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,149,107,41,1
 Sarpy,Precinct 25,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,159,102,56,1
 Sarpy,Precinct 26,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,268,191,74,3
 Sarpy,Precinct 37,Douglas/Sarpy LCCC,5,NON,D. Paul Hartnett,0,0,0,0
-Sarpy,,Douglas/Sarpy LCCC,5,NON,Tonya Ward,4207,3165,994,48
+Sarpy,Countywide,Douglas/Sarpy LCCC,5,NON,Tonya Ward,4207,3165,994,48
 Sarpy,Precinct 1,Douglas/Sarpy LCCC,5,NON,Tonya Ward,158,119,37,2
 Sarpy,Precinct 2,Douglas/Sarpy LCCC,5,NON,Tonya Ward,136,116,18,2
 Sarpy,Precinct 3,Douglas/Sarpy LCCC,5,NON,Tonya Ward,210,161,47,2
@@ -3511,7 +3511,7 @@ Sarpy,Precinct 24,Douglas/Sarpy LCCC,5,NON,Tonya Ward,170,137,31,2
 Sarpy,Precinct 25,Douglas/Sarpy LCCC,5,NON,Tonya Ward,145,90,52,3
 Sarpy,Precinct 26,Douglas/Sarpy LCCC,5,NON,Tonya Ward,266,211,54,1
 Sarpy,Precinct 37,Douglas/Sarpy LCCC,5,NON,Tonya Ward,1,0,1,0
-Sarpy,,Douglas/Sarpy LCCC,5,NON,WRITE-IN,114,92,20,2
+Sarpy,Countywide,Douglas/Sarpy LCCC,5,NON,WRITE-IN,114,92,20,2
 Sarpy,Precinct 1,Douglas/Sarpy LCCC,5,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 2,Douglas/Sarpy LCCC,5,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 3,Douglas/Sarpy LCCC,5,NON,WRITE-IN,10,8,2,0
@@ -3536,22 +3536,22 @@ Sarpy,Precinct 24,Douglas/Sarpy LCCC,5,NON,WRITE-IN,7,3,4,0
 Sarpy,Precinct 25,Douglas/Sarpy LCCC,5,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 26,Douglas/Sarpy LCCC,5,NON,WRITE-IN,10,8,2,0
 Sarpy,Precinct 37,Douglas/Sarpy LCCC,5,NON,WRITE-IN,0,0,0,0
-Sarpy,,Dir Papio NRD,8,NON,Jim Kusek,1024,781,235,8
+Sarpy,Countywide,Dir Papio NRD,8,NON,Jim Kusek,1024,781,235,8
 Sarpy,Precinct 32,Dir Papio NRD,8,NON,Jim Kusek,203,159,42,2
 Sarpy,Precinct 33,Dir Papio NRD,8,NON,Jim Kusek,245,177,63,5
 Sarpy,Precinct 34,Dir Papio NRD,8,NON,Jim Kusek,313,237,75,1
 Sarpy,Precinct 35,Dir Papio NRD,8,NON,Jim Kusek,263,208,55,0
-Sarpy,,Dir Papio NRD,8,NON,Tim N. Fowler,1206,864,331,11
+Sarpy,Countywide,Dir Papio NRD,8,NON,Tim N. Fowler,1206,864,331,11
 Sarpy,Precinct 32,Dir Papio NRD,8,NON,Tim N. Fowler,294,188,104,2
 Sarpy,Precinct 33,Dir Papio NRD,8,NON,Tim N. Fowler,297,208,83,6
 Sarpy,Precinct 34,Dir Papio NRD,8,NON,Tim N. Fowler,307,220,84,3
 Sarpy,Precinct 35,Dir Papio NRD,8,NON,Tim N. Fowler,308,248,60,0
-Sarpy,,Dir Papio NRD,8,NON,WRITE-IN,23,17,6,0
+Sarpy,Countywide,Dir Papio NRD,8,NON,WRITE-IN,23,17,6,0
 Sarpy,Precinct 32,Dir Papio NRD,8,NON,WRITE-IN,6,6,0,0
 Sarpy,Precinct 33,Dir Papio NRD,8,NON,WRITE-IN,5,2,3,0
 Sarpy,Precinct 34,Dir Papio NRD,8,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 35,Dir Papio NRD,8,NON,WRITE-IN,7,5,2,0
-Sarpy,,Dir Papio NRD,10,NON,David Klug,11131,7991,3075,65
+Sarpy,Countywide,Dir Papio NRD,10,NON,David Klug,11131,7991,3075,65
 Sarpy,Precinct 16,Dir Papio NRD,10,NON,David Klug,515,345,169,1
 Sarpy,Precinct 19,Dir Papio NRD,10,NON,David Klug,641,329,306,6
 Sarpy,Precinct 31,Dir Papio NRD,10,NON,David Klug,777,607,162,8
@@ -3574,7 +3574,7 @@ Sarpy,Precinct 59,Dir Papio NRD,10,NON,David Klug,377,295,79,3
 Sarpy,Precinct 60,Dir Papio NRD,10,NON,David Klug,352,292,57,3
 Sarpy,Precinct 61,Dir Papio NRD,10,NON,David Klug,712,510,196,6
 Sarpy,Precinct 62,Dir Papio NRD,10,NON,David Klug,309,214,93,2
-Sarpy,,Dir Papio NRD,10,NON,R. Lee Menges,3380,2319,1044,17
+Sarpy,Countywide,Dir Papio NRD,10,NON,R. Lee Menges,3380,2319,1044,17
 Sarpy,Precinct 16,Dir Papio NRD,10,NON,R. Lee Menges,145,97,48,0
 Sarpy,Precinct 19,Dir Papio NRD,10,NON,R. Lee Menges,248,137,110,1
 Sarpy,Precinct 31,Dir Papio NRD,10,NON,R. Lee Menges,183,138,45,0
@@ -3597,7 +3597,7 @@ Sarpy,Precinct 59,Dir Papio NRD,10,NON,R. Lee Menges,91,65,24,2
 Sarpy,Precinct 60,Dir Papio NRD,10,NON,R. Lee Menges,96,69,26,1
 Sarpy,Precinct 61,Dir Papio NRD,10,NON,R. Lee Menges,175,126,49,0
 Sarpy,Precinct 62,Dir Papio NRD,10,NON,R. Lee Menges,131,96,35,0
-Sarpy,,Dir Papio NRD,10,NON,WRITE-IN,106,84,20,2
+Sarpy,Countywide,Dir Papio NRD,10,NON,WRITE-IN,106,84,20,2
 Sarpy,Precinct 16,Dir Papio NRD,10,NON,WRITE-IN,6,4,2,0
 Sarpy,Precinct 19,Dir Papio NRD,10,NON,WRITE-IN,9,7,1,1
 Sarpy,Precinct 31,Dir Papio NRD,10,NON,WRITE-IN,8,6,2,0
@@ -3620,7 +3620,7 @@ Sarpy,Precinct 59,Dir Papio NRD,10,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 60,Dir Papio NRD,10,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 61,Dir Papio NRD,10,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 62,Dir Papio NRD,10,NON,WRITE-IN,1,1,0,0
-Sarpy,,Dir OPPD,3,NON,Tim Gay,13008,9157,3767,84
+Sarpy,Countywide,Dir OPPD,3,NON,Tim Gay,13008,9157,3767,84
 Sarpy,Precinct 1,Dir OPPD,3,NON,Tim Gay,212,162,48,2
 Sarpy,Precinct 2,Dir OPPD,3,NON,Tim Gay,285,238,46,1
 Sarpy,Precinct 3,Dir OPPD,3,NON,Tim Gay,353,241,110,2
@@ -3652,7 +3652,7 @@ Sarpy,Precinct 39,Dir OPPD,3,NON,Tim Gay,550,374,174,2
 Sarpy,Precinct 40,Dir OPPD,3,NON,Tim Gay,547,395,151,1
 Sarpy,Precinct 41,Dir OPPD,3,NON,Tim Gay,607,429,176,2
 Sarpy,Precinct 42,Dir OPPD,3,NON,Tim Gay,536,347,185,4
-Sarpy,,Dir OPPD,3,NON,Krystle Craig,8059,5662,2328,69
+Sarpy,Countywide,Dir OPPD,3,NON,Krystle Craig,8059,5662,2328,69
 Sarpy,Precinct 1,Dir OPPD,3,NON,Krystle Craig,197,145,52,0
 Sarpy,Precinct 2,Dir OPPD,3,NON,Krystle Craig,205,174,29,2
 Sarpy,Precinct 3,Dir OPPD,3,NON,Krystle Craig,233,174,56,3
@@ -3684,7 +3684,7 @@ Sarpy,Precinct 39,Dir OPPD,3,NON,Krystle Craig,248,170,78,0
 Sarpy,Precinct 40,Dir OPPD,3,NON,Krystle Craig,239,164,75,0
 Sarpy,Precinct 41,Dir OPPD,3,NON,Krystle Craig,283,196,84,3
 Sarpy,Precinct 42,Dir OPPD,3,NON,Krystle Craig,227,143,78,6
-Sarpy,,Dir OPPD,3,NON,WRITE-IN,120,91,27,2
+Sarpy,Countywide,Dir OPPD,3,NON,WRITE-IN,120,91,27,2
 Sarpy,Precinct 1,Dir OPPD,3,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 2,Dir OPPD,3,NON,WRITE-IN,2,1,1,0
 Sarpy,Precinct 3,Dir OPPD,3,NON,WRITE-IN,5,3,2,0
@@ -3716,7 +3716,7 @@ Sarpy,Precinct 39,Dir OPPD,3,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 40,Dir OPPD,3,NON,WRITE-IN,6,6,0,0
 Sarpy,Precinct 41,Dir OPPD,3,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 42,Dir OPPD,3,NON,WRITE-IN,2,0,2,0
-Sarpy,,Dir MUD At-Lg,,NON,Tim Cavanaugh,13115,9522,3495,98
+Sarpy,Countywide,Dir MUD At-Lg,,NON,Tim Cavanaugh,13115,9522,3495,98
 Sarpy,Precinct 1,Dir MUD At-Lg,,NON,Tim Cavanaugh,235,171,64,0
 Sarpy,Precinct 2,Dir MUD At-Lg,,NON,Tim Cavanaugh,278,234,42,2
 Sarpy,Precinct 3,Dir MUD At-Lg,,NON,Tim Cavanaugh,335,233,101,1
@@ -3758,7 +3758,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg,,NON,Tim Cavanaugh,355,266,87,2
 Sarpy,Precinct 57,Dir MUD At-Lg,,NON,Tim Cavanaugh,309,255,54,0
 Sarpy,Precinct 61,Dir MUD At-Lg,,NON,Tim Cavanaugh,37,31,5,1
 Sarpy,Precinct 62,Dir MUD At-Lg,,NON,Tim Cavanaugh,39,24,14,1
-Sarpy,,Dir MUD At-Lg,,NON,Gwen Howard,9559,6566,2913,80
+Sarpy,Countywide,Dir MUD At-Lg,,NON,Gwen Howard,9559,6566,2913,80
 Sarpy,Precinct 1,Dir MUD At-Lg,,NON,Gwen Howard,181,126,53,2
 Sarpy,Precinct 2,Dir MUD At-Lg,,NON,Gwen Howard,218,167,50,1
 Sarpy,Precinct 3,Dir MUD At-Lg,,NON,Gwen Howard,242,174,63,5
@@ -3800,7 +3800,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg,,NON,Gwen Howard,212,151,60,1
 Sarpy,Precinct 57,Dir MUD At-Lg,,NON,Gwen Howard,189,136,52,1
 Sarpy,Precinct 61,Dir MUD At-Lg,,NON,Gwen Howard,23,16,6,1
 Sarpy,Precinct 62,Dir MUD At-Lg,,NON,Gwen Howard,33,18,14,1
-Sarpy,,Dir MUD At-Lg,,NON,Mike McGowan,7468,5388,2031,49
+Sarpy,Countywide,Dir MUD At-Lg,,NON,Mike McGowan,7468,5388,2031,49
 Sarpy,Precinct 1,Dir MUD At-Lg,,NON,Mike McGowan,104,74,30,0
 Sarpy,Precinct 2,Dir MUD At-Lg,,NON,Mike McGowan,170,147,23,0
 Sarpy,Precinct 3,Dir MUD At-Lg,,NON,Mike McGowan,211,144,66,1
@@ -3842,7 +3842,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg,,NON,Mike McGowan,188,136,52,0
 Sarpy,Precinct 57,Dir MUD At-Lg,,NON,Mike McGowan,150,121,29,0
 Sarpy,Precinct 61,Dir MUD At-Lg,,NON,Mike McGowan,29,28,1,0
 Sarpy,Precinct 62,Dir MUD At-Lg,,NON,Mike McGowan,19,11,6,2
-Sarpy,,Dir MUD At-Lg,,NON,Don Kroupa,7641,5720,1877,44
+Sarpy,Countywide,Dir MUD At-Lg,,NON,Don Kroupa,7641,5720,1877,44
 Sarpy,Precinct 1,Dir MUD At-Lg,,NON,Don Kroupa,156,124,30,2
 Sarpy,Precinct 2,Dir MUD At-Lg,,NON,Don Kroupa,158,138,19,1
 Sarpy,Precinct 3,Dir MUD At-Lg,,NON,Don Kroupa,208,146,60,2
@@ -3884,7 +3884,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg,,NON,Don Kroupa,259,200,56,3
 Sarpy,Precinct 57,Dir MUD At-Lg,,NON,Don Kroupa,244,205,39,0
 Sarpy,Precinct 61,Dir MUD At-Lg,,NON,Don Kroupa,18,18,0,0
 Sarpy,Precinct 62,Dir MUD At-Lg,,NON,Don Kroupa,27,18,9,0
-Sarpy,,Dir MUD At-Lg,,NON,WRITE-IN,213,158,53,2
+Sarpy,Countywide,Dir MUD At-Lg,,NON,WRITE-IN,213,158,53,2
 Sarpy,Precinct 1,Dir MUD At-Lg,,NON,WRITE-IN,6,6,0,0
 Sarpy,Precinct 2,Dir MUD At-Lg,,NON,WRITE-IN,7,4,3,0
 Sarpy,Precinct 3,Dir MUD At-Lg,,NON,WRITE-IN,12,8,4,0
@@ -3926,7 +3926,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg,,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 57,Dir MUD At-Lg,,NON,WRITE-IN,6,6,0,0
 Sarpy,Precinct 61,Dir MUD At-Lg,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,Dir MUD At-Lg,,NON,WRITE-IN,1,0,1,0
-Sarpy,,Dir MUD At-Lg Outside,,NON,Ron Wanek,7644,5558,2016,70
+Sarpy,Countywide,Dir MUD At-Lg Outside,,NON,Ron Wanek,7644,5558,2016,70
 Sarpy,Precinct 1,Dir MUD At-Lg Outside,,NON,Ron Wanek,144,111,33,0
 Sarpy,Precinct 2,Dir MUD At-Lg Outside,,NON,Ron Wanek,162,135,26,1
 Sarpy,Precinct 3,Dir MUD At-Lg Outside,,NON,Ron Wanek,195,141,51,3
@@ -3968,7 +3968,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg Outside,,NON,Ron Wanek,200,150,50,0
 Sarpy,Precinct 57,Dir MUD At-Lg Outside,,NON,Ron Wanek,163,136,27,0
 Sarpy,Precinct 61,Dir MUD At-Lg Outside,,NON,Ron Wanek,22,18,3,1
 Sarpy,Precinct 62,Dir MUD At-Lg Outside,,NON,Ron Wanek,26,17,8,1
-Sarpy,,Dir MUD At-Lg Outside,,NON,Tom Dowd,13067,9486,3484,97
+Sarpy,Countywide,Dir MUD At-Lg Outside,,NON,Tom Dowd,13067,9486,3484,97
 Sarpy,Precinct 1,Dir MUD At-Lg Outside,,NON,Tom Dowd,259,191,66,2
 Sarpy,Precinct 2,Dir MUD At-Lg Outside,,NON,Tom Dowd,300,255,43,2
 Sarpy,Precinct 3,Dir MUD At-Lg Outside,,NON,Tom Dowd,360,255,102,3
@@ -4010,7 +4010,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg Outside,,NON,Tom Dowd,317,238,76,3
 Sarpy,Precinct 57,Dir MUD At-Lg Outside,,NON,Tom Dowd,318,249,68,1
 Sarpy,Precinct 61,Dir MUD At-Lg Outside,,NON,Tom Dowd,32,29,3,0
 Sarpy,Precinct 62,Dir MUD At-Lg Outside,,NON,Tom Dowd,37,21,15,1
-Sarpy,,Dir MUD At-Lg Outside,,NON,WRITE-IN,186,136,48,2
+Sarpy,Countywide,Dir MUD At-Lg Outside,,NON,WRITE-IN,186,136,48,2
 Sarpy,Precinct 1,Dir MUD At-Lg Outside,,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 2,Dir MUD At-Lg Outside,,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 3,Dir MUD At-Lg Outside,,NON,WRITE-IN,8,5,3,0
@@ -4052,7 +4052,7 @@ Sarpy,Precinct 56,Dir MUD At-Lg Outside,,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 57,Dir MUD At-Lg Outside,,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 61,Dir MUD At-Lg Outside,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,Dir MUD At-Lg Outside,,NON,WRITE-IN,0,0,0,0
-Sarpy,,ESU 3 Member,5,NON,Brett Kuhn,2534,1891,621,22
+Sarpy,Countywide,ESU 3 Member,5,NON,Brett Kuhn,2534,1891,621,22
 Sarpy,Precinct 46,ESU 3 Member,5,NON,Brett Kuhn,108,66,41,1
 Sarpy,Precinct 51,ESU 3 Member,5,NON,Brett Kuhn,449,337,106,6
 Sarpy,Precinct 52,ESU 3 Member,5,NON,Brett Kuhn,467,346,119,2
@@ -4061,7 +4061,7 @@ Sarpy,Precinct 58,ESU 3 Member,5,NON,Brett Kuhn,278,223,52,3
 Sarpy,Precinct 59,ESU 3 Member,5,NON,Brett Kuhn,298,229,65,4
 Sarpy,Precinct 60,ESU 3 Member,5,NON,Brett Kuhn,314,249,62,3
 Sarpy,Precinct 61,ESU 3 Member,5,NON,Brett Kuhn,568,404,161,3
-Sarpy,,ESU 3 Member,5,NON,Bob Twiss,1345,965,374,6
+Sarpy,Countywide,ESU 3 Member,5,NON,Bob Twiss,1345,965,374,6
 Sarpy,Precinct 46,ESU 3 Member,5,NON,Bob Twiss,80,48,32,0
 Sarpy,Precinct 51,ESU 3 Member,5,NON,Bob Twiss,224,155,68,1
 Sarpy,Precinct 52,ESU 3 Member,5,NON,Bob Twiss,247,163,83,1
@@ -4070,7 +4070,7 @@ Sarpy,Precinct 58,ESU 3 Member,5,NON,Bob Twiss,115,92,23,0
 Sarpy,Precinct 59,ESU 3 Member,5,NON,Bob Twiss,187,142,44,1
 Sarpy,Precinct 60,ESU 3 Member,5,NON,Bob Twiss,149,121,28,0
 Sarpy,Precinct 61,ESU 3 Member,5,NON,Bob Twiss,304,215,86,3
-Sarpy,,ESU 3 Member,5,NON,WRITE-IN,23,19,4,0
+Sarpy,Countywide,ESU 3 Member,5,NON,WRITE-IN,23,19,4,0
 Sarpy,Precinct 46,ESU 3 Member,5,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 51,ESU 3 Member,5,NON,WRITE-IN,7,5,2,0
 Sarpy,Precinct 52,ESU 3 Member,5,NON,WRITE-IN,3,2,1,0
@@ -4079,7 +4079,7 @@ Sarpy,Precinct 58,ESU 3 Member,5,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 59,ESU 3 Member,5,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 60,ESU 3 Member,5,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 61,ESU 3 Member,5,NON,WRITE-IN,2,2,0,0
-Sarpy,,ESU 3 Member,7,NON,Phil Wright,5231,3812,1389,30
+Sarpy,Countywide,ESU 3 Member,7,NON,Phil Wright,5231,3812,1389,30
 Sarpy,Precinct 11,ESU 3 Member,7,NON,Phil Wright,52,30,21,1
 Sarpy,Precinct 12,ESU 3 Member,7,NON,Phil Wright,268,211,54,3
 Sarpy,Precinct 23,ESU 3 Member,7,NON,Phil Wright,706,473,225,8
@@ -4093,7 +4093,7 @@ Sarpy,Precinct 54,ESU 3 Member,7,NON,Phil Wright,644,467,175,2
 Sarpy,Precinct 55,ESU 3 Member,7,NON,Phil Wright,566,434,126,6
 Sarpy,Precinct 57,ESU 3 Member,7,NON,Phil Wright,237,207,29,1
 Sarpy,Precinct 62,ESU 3 Member,7,NON,Phil Wright,217,156,61,0
-Sarpy,,ESU 3 Member,7,NON,WRITE-IN,79,62,15,2
+Sarpy,Countywide,ESU 3 Member,7,NON,WRITE-IN,79,62,15,2
 Sarpy,Precinct 11,ESU 3 Member,7,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 12,ESU 3 Member,7,NON,WRITE-IN,7,6,1,0
 Sarpy,Precinct 23,ESU 3 Member,7,NON,WRITE-IN,6,4,2,0
@@ -4107,15 +4107,15 @@ Sarpy,Precinct 54,ESU 3 Member,7,NON,WRITE-IN,14,9,5,0
 Sarpy,Precinct 55,ESU 3 Member,7,NON,WRITE-IN,10,8,2,0
 Sarpy,Precinct 57,ESU 3 Member,7,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 62,ESU 3 Member,7,NON,WRITE-IN,3,3,0,0
-Sarpy,,Ashland-Greenwood Sch,1,NON,Tom Walsh,0,0,0,0
+Sarpy,Countywide,Ashland-Greenwood Sch,1,NON,Tom Walsh,0,0,0,0
 Sarpy,Precinct 46,Ashland-Greenwood Sch,1,NON,Tom Walsh,0,0,0,0
-Sarpy,,Ashland-Greenwood Sch,1,NON,Karen M. Stille,0,0,0,0
+Sarpy,Countywide,Ashland-Greenwood Sch,1,NON,Karen M. Stille,0,0,0,0
 Sarpy,Precinct 46,Ashland-Greenwood Sch,1,NON,Karen M. Stille,0,0,0,0
-Sarpy,,Ashland-Greenwood Sch,1,NON,Allyson Miller,0,0,0,0
+Sarpy,Countywide,Ashland-Greenwood Sch,1,NON,Allyson Miller,0,0,0,0
 Sarpy,Precinct 46,Ashland-Greenwood Sch,1,NON,Allyson Miller,0,0,0,0
-Sarpy,,Ashland-Greenwood Sch,1,NON,WRITE-IN,0,0,0,0
+Sarpy,Countywide,Ashland-Greenwood Sch,1,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 46,Ashland-Greenwood Sch,1,NON,WRITE-IN,0,0,0,0
-Sarpy,,BPS Bd Member,,NON,Frank Kumor,6393,4766,1579,48
+Sarpy,Countywide,BPS Bd Member,,NON,Frank Kumor,6393,4766,1579,48
 Sarpy,Precinct 2,BPS Bd Member,,NON,Frank Kumor,405,336,67,2
 Sarpy,Precinct 3,BPS Bd Member,,NON,Frank Kumor,397,278,117,2
 Sarpy,Precinct 4,BPS Bd Member,,NON,Frank Kumor,424,342,79,3
@@ -4134,7 +4134,7 @@ Sarpy,Precinct 22,BPS Bd Member,,NON,Frank Kumor,177,124,53,0
 Sarpy,Precinct 24,BPS Bd Member,,NON,Frank Kumor,304,243,60,1
 Sarpy,Precinct 25,BPS Bd Member,,NON,Frank Kumor,269,181,86,2
 Sarpy,Precinct 26,BPS Bd Member,,NON,Frank Kumor,476,349,126,1
-Sarpy,,BPS Bd Member,,NON,Mike Kinney,5890,4358,1485,47
+Sarpy,Countywide,BPS Bd Member,,NON,Mike Kinney,5890,4358,1485,47
 Sarpy,Precinct 2,BPS Bd Member,,NON,Mike Kinney,309,258,49,2
 Sarpy,Precinct 3,BPS Bd Member,,NON,Mike Kinney,381,270,108,3
 Sarpy,Precinct 4,BPS Bd Member,,NON,Mike Kinney,385,314,68,3
@@ -4153,7 +4153,7 @@ Sarpy,Precinct 22,BPS Bd Member,,NON,Mike Kinney,171,123,48,0
 Sarpy,Precinct 24,BPS Bd Member,,NON,Mike Kinney,306,239,66,1
 Sarpy,Precinct 25,BPS Bd Member,,NON,Mike Kinney,281,187,93,1
 Sarpy,Precinct 26,BPS Bd Member,,NON,Mike Kinney,456,337,118,1
-Sarpy,,BPS Bd Member,,NON,Nina Wolford,6658,4908,1683,67
+Sarpy,Countywide,BPS Bd Member,,NON,Nina Wolford,6658,4908,1683,67
 Sarpy,Precinct 2,BPS Bd Member,,NON,Nina Wolford,356,289,64,3
 Sarpy,Precinct 3,BPS Bd Member,,NON,Nina Wolford,436,312,119,5
 Sarpy,Precinct 4,BPS Bd Member,,NON,Nina Wolford,456,370,83,3
@@ -4172,7 +4172,7 @@ Sarpy,Precinct 22,BPS Bd Member,,NON,Nina Wolford,204,144,60,0
 Sarpy,Precinct 24,BPS Bd Member,,NON,Nina Wolford,341,261,77,3
 Sarpy,Precinct 25,BPS Bd Member,,NON,Nina Wolford,321,204,113,4
 Sarpy,Precinct 26,BPS Bd Member,,NON,Nina Wolford,533,391,139,3
-Sarpy,,BPS Bd Member,,NON,WRITE-IN,221,157,62,2
+Sarpy,Countywide,BPS Bd Member,,NON,WRITE-IN,221,157,62,2
 Sarpy,Precinct 2,BPS Bd Member,,NON,WRITE-IN,9,7,2,0
 Sarpy,Precinct 3,BPS Bd Member,,NON,WRITE-IN,27,15,10,2
 Sarpy,Precinct 4,BPS Bd Member,,NON,WRITE-IN,9,9,0,0
@@ -4191,7 +4191,7 @@ Sarpy,Precinct 22,BPS Bd Member,,NON,WRITE-IN,13,10,3,0
 Sarpy,Precinct 24,BPS Bd Member,,NON,WRITE-IN,12,6,6,0
 Sarpy,Precinct 25,BPS Bd Member,,NON,WRITE-IN,23,5,18,0
 Sarpy,Precinct 26,BPS Bd Member,,NON,WRITE-IN,11,7,4,0
-Sarpy,,Gretna School,37 Member,NON,Kevin Svec,2301,1713,576,12
+Sarpy,Countywide,Gretna School,37 Member,NON,Kevin Svec,2301,1713,576,12
 Sarpy,Precinct 46,Gretna School,37 Member,NON,Kevin Svec,140,85,54,1
 Sarpy,Precinct 51,Gretna School,37 Member,NON,Kevin Svec,171,122,48,1
 Sarpy,Precinct 52,Gretna School,37 Member,NON,Kevin Svec,281,203,77,1
@@ -4200,7 +4200,7 @@ Sarpy,Precinct 58,Gretna School,37 Member,NON,Kevin Svec,318,256,62,0
 Sarpy,Precinct 59,Gretna School,37 Member,NON,Kevin Svec,414,314,96,4
 Sarpy,Precinct 60,Gretna School,37 Member,NON,Kevin Svec,348,284,63,1
 Sarpy,Precinct 61,Gretna School,37 Member,NON,Kevin Svec,563,399,160,4
-Sarpy,,Gretna School,37 Member,NON,David Gulizia,2197,1609,573,15
+Sarpy,Countywide,Gretna School,37 Member,NON,David Gulizia,2197,1609,573,15
 Sarpy,Precinct 46,Gretna School,37 Member,NON,David Gulizia,120,67,52,1
 Sarpy,Precinct 51,Gretna School,37 Member,NON,David Gulizia,150,105,44,1
 Sarpy,Precinct 52,Gretna School,37 Member,NON,David Gulizia,340,226,112,2
@@ -4209,7 +4209,7 @@ Sarpy,Precinct 58,Gretna School,37 Member,NON,David Gulizia,305,248,54,3
 Sarpy,Precinct 59,Gretna School,37 Member,NON,David Gulizia,362,290,69,3
 Sarpy,Precinct 60,Gretna School,37 Member,NON,David Gulizia,314,256,57,1
 Sarpy,Precinct 61,Gretna School,37 Member,NON,David Gulizia,551,377,170,4
-Sarpy,,Gretna School,37 Member,NON,Nathan Johns,1691,1257,422,12
+Sarpy,Countywide,Gretna School,37 Member,NON,Nathan Johns,1691,1257,422,12
 Sarpy,Precinct 46,Gretna School,37 Member,NON,Nathan Johns,107,68,39,0
 Sarpy,Precinct 51,Gretna School,37 Member,NON,Nathan Johns,129,89,38,2
 Sarpy,Precinct 52,Gretna School,37 Member,NON,Nathan Johns,285,207,77,1
@@ -4218,7 +4218,7 @@ Sarpy,Precinct 58,Gretna School,37 Member,NON,Nathan Johns,208,166,40,2
 Sarpy,Precinct 59,Gretna School,37 Member,NON,Nathan Johns,255,185,66,4
 Sarpy,Precinct 60,Gretna School,37 Member,NON,Nathan Johns,242,185,55,2
 Sarpy,Precinct 61,Gretna School,37 Member,NON,Nathan Johns,412,315,96,1
-Sarpy,,Gretna School,37 Member,NON,Scott Beckler,1626,1193,415,18
+Sarpy,Countywide,Gretna School,37 Member,NON,Scott Beckler,1626,1193,415,18
 Sarpy,Precinct 46,Gretna School,37 Member,NON,Scott Beckler,89,57,31,1
 Sarpy,Precinct 51,Gretna School,37 Member,NON,Scott Beckler,121,92,27,2
 Sarpy,Precinct 52,Gretna School,37 Member,NON,Scott Beckler,272,203,68,1
@@ -4227,7 +4227,7 @@ Sarpy,Precinct 58,Gretna School,37 Member,NON,Scott Beckler,219,176,41,2
 Sarpy,Precinct 59,Gretna School,37 Member,NON,Scott Beckler,223,156,63,4
 Sarpy,Precinct 60,Gretna School,37 Member,NON,Scott Beckler,229,181,45,3
 Sarpy,Precinct 61,Gretna School,37 Member,NON,Scott Beckler,428,296,127,5
-Sarpy,,Gretna School,37 Member,NON,Ann M. Sackett,2458,1803,643,12
+Sarpy,Countywide,Gretna School,37 Member,NON,Ann M. Sackett,2458,1803,643,12
 Sarpy,Precinct 46,Gretna School,37 Member,NON,Ann M. Sackett,145,98,47,0
 Sarpy,Precinct 51,Gretna School,37 Member,NON,Ann M. Sackett,188,132,55,1
 Sarpy,Precinct 52,Gretna School,37 Member,NON,Ann M. Sackett,423,290,132,1
@@ -4236,7 +4236,7 @@ Sarpy,Precinct 58,Gretna School,37 Member,NON,Ann M. Sackett,282,227,52,3
 Sarpy,Precinct 59,Gretna School,37 Member,NON,Ann M. Sackett,383,280,100,3
 Sarpy,Precinct 60,Gretna School,37 Member,NON,Ann M. Sackett,342,279,62,1
 Sarpy,Precinct 61,Gretna School,37 Member,NON,Ann M. Sackett,640,454,183,3
-Sarpy,,Gretna School,37 Member,NON,WRITE-IN,52,37,14,1
+Sarpy,Countywide,Gretna School,37 Member,NON,WRITE-IN,52,37,14,1
 Sarpy,Precinct 46,Gretna School,37 Member,NON,WRITE-IN,7,7,0,0
 Sarpy,Precinct 51,Gretna School,37 Member,NON,WRITE-IN,7,4,3,0
 Sarpy,Precinct 52,Gretna School,37 Member,NON,WRITE-IN,1,1,0,0
@@ -4245,21 +4245,21 @@ Sarpy,Precinct 58,Gretna School,37 Member,NON,WRITE-IN,8,8,0,0
 Sarpy,Precinct 59,Gretna School,37 Member,NON,WRITE-IN,10,7,2,1
 Sarpy,Precinct 60,Gretna School,37 Member,NON,WRITE-IN,8,5,3,0
 Sarpy,Precinct 61,Gretna School,37 Member,NON,WRITE-IN,7,4,3,0
-Sarpy,,Louisville School Bd,32,NON,Dean A. Mason,1,1,0,0
+Sarpy,Countywide,Louisville School Bd,32,NON,Dean A. Mason,1,1,0,0
 Sarpy,Precinct 46,Louisville School Bd,32,NON,Dean A. Mason,1,1,0,0
-Sarpy,,Louisville School Bd,32,NON,Cindy Osterloh,1,1,0,0
+Sarpy,Countywide,Louisville School Bd,32,NON,Cindy Osterloh,1,1,0,0
 Sarpy,Precinct 46,Louisville School Bd,32,NON,Cindy Osterloh,1,1,0,0
-Sarpy,,Louisville School Bd,32,NON,Kara Habrock,1,1,0,0
+Sarpy,Countywide,Louisville School Bd,32,NON,Kara Habrock,1,1,0,0
 Sarpy,Precinct 46,Louisville School Bd,32,NON,Kara Habrock,1,1,0,0
-Sarpy,,Louisville School Bd,32,NON,Brian Sparks,1,1,0,0
+Sarpy,Countywide,Louisville School Bd,32,NON,Brian Sparks,1,1,0,0
 Sarpy,Precinct 46,Louisville School Bd,32,NON,Brian Sparks,1,1,0,0
-Sarpy,,Louisville School Bd,32,NON,Kim Stohlmann Roecker,2,2,0,0
+Sarpy,Countywide,Louisville School Bd,32,NON,Kim Stohlmann Roecker,2,2,0,0
 Sarpy,Precinct 46,Louisville School Bd,32,NON,Kim Stohlmann Roecker,2,2,0,0
-Sarpy,,Louisville School Bd,32,NON,Amy Kerans,0,0,0,0
+Sarpy,Countywide,Louisville School Bd,32,NON,Amy Kerans,0,0,0,0
 Sarpy,Precinct 46,Louisville School Bd,32,NON,Amy Kerans,0,0,0,0
-Sarpy,,Louisville School Bd,32,NON,WRITE-IN,0,0,0,0
+Sarpy,Countywide,Louisville School Bd,32,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 46,Louisville School Bd,32,NON,WRITE-IN,0,0,0,0
-Sarpy,,MPS Bd,17,NON,Mike Kennedy,2395,1728,651,16
+Sarpy,Countywide,MPS Bd,17,NON,Mike Kennedy,2395,1728,651,16
 Sarpy,Precinct 51,MPS Bd,17,NON,Mike Kennedy,314,243,68,3
 Sarpy,Precinct 52,MPS Bd,17,NON,Mike Kennedy,92,72,20,0
 Sarpy,Precinct 53,MPS Bd,17,NON,Mike Kennedy,393,245,146,2
@@ -4267,7 +4267,7 @@ Sarpy,Precinct 54,MPS Bd,17,NON,Mike Kennedy,506,342,161,3
 Sarpy,Precinct 55,MPS Bd,17,NON,Mike Kennedy,343,258,82,3
 Sarpy,Precinct 56,MPS Bd,17,NON,Mike Kennedy,376,280,92,4
 Sarpy,Precinct 57,MPS Bd,17,NON,Mike Kennedy,371,288,82,1
-Sarpy,,MPS Bd,17,NON,Pat Ricketts,2096,1655,426,15
+Sarpy,Countywide,MPS Bd,17,NON,Pat Ricketts,2096,1655,426,15
 Sarpy,Precinct 51,MPS Bd,17,NON,Pat Ricketts,304,238,62,4
 Sarpy,Precinct 52,MPS Bd,17,NON,Pat Ricketts,99,76,22,1
 Sarpy,Precinct 53,MPS Bd,17,NON,Pat Ricketts,372,284,87,1
@@ -4275,7 +4275,7 @@ Sarpy,Precinct 54,MPS Bd,17,NON,Pat Ricketts,407,313,93,1
 Sarpy,Precinct 55,MPS Bd,17,NON,Pat Ricketts,343,282,57,4
 Sarpy,Precinct 56,MPS Bd,17,NON,Pat Ricketts,321,252,65,4
 Sarpy,Precinct 57,MPS Bd,17,NON,Pat Ricketts,250,210,40,0
-Sarpy,,MPS Bd,17,NON,Dave Anderson,2387,1706,672,9
+Sarpy,Countywide,MPS Bd,17,NON,Dave Anderson,2387,1706,672,9
 Sarpy,Precinct 51,MPS Bd,17,NON,Dave Anderson,293,210,81,2
 Sarpy,Precinct 52,MPS Bd,17,NON,Dave Anderson,98,81,17,0
 Sarpy,Precinct 53,MPS Bd,17,NON,Dave Anderson,419,270,148,1
@@ -4283,7 +4283,7 @@ Sarpy,Precinct 54,MPS Bd,17,NON,Dave Anderson,537,370,165,2
 Sarpy,Precinct 55,MPS Bd,17,NON,Dave Anderson,350,254,93,3
 Sarpy,Precinct 56,MPS Bd,17,NON,Dave Anderson,375,278,96,1
 Sarpy,Precinct 57,MPS Bd,17,NON,Dave Anderson,315,243,72,0
-Sarpy,,MPS Bd,17,NON,John C. Vyhlidal,1277,882,385,10
+Sarpy,Countywide,MPS Bd,17,NON,John C. Vyhlidal,1277,882,385,10
 Sarpy,Precinct 51,MPS Bd,17,NON,John C. Vyhlidal,171,125,45,1
 Sarpy,Precinct 52,MPS Bd,17,NON,John C. Vyhlidal,67,50,17,0
 Sarpy,Precinct 53,MPS Bd,17,NON,John C. Vyhlidal,222,134,87,1
@@ -4291,7 +4291,7 @@ Sarpy,Precinct 54,MPS Bd,17,NON,John C. Vyhlidal,261,168,92,1
 Sarpy,Precinct 55,MPS Bd,17,NON,John C. Vyhlidal,197,137,55,5
 Sarpy,Precinct 56,MPS Bd,17,NON,John C. Vyhlidal,176,123,51,2
 Sarpy,Precinct 57,MPS Bd,17,NON,John C. Vyhlidal,183,145,38,0
-Sarpy,,MPS Bd,17,NON,Matt S. Reinsch,1609,1181,423,5
+Sarpy,Countywide,MPS Bd,17,NON,Matt S. Reinsch,1609,1181,423,5
 Sarpy,Precinct 51,MPS Bd,17,NON,Matt S. Reinsch,215,168,47,0
 Sarpy,Precinct 52,MPS Bd,17,NON,Matt S. Reinsch,73,55,18,0
 Sarpy,Precinct 53,MPS Bd,17,NON,Matt S. Reinsch,293,184,109,0
@@ -4299,7 +4299,7 @@ Sarpy,Precinct 54,MPS Bd,17,NON,Matt S. Reinsch,318,220,97,1
 Sarpy,Precinct 55,MPS Bd,17,NON,Matt S. Reinsch,223,170,50,3
 Sarpy,Precinct 56,MPS Bd,17,NON,Matt S. Reinsch,279,210,68,1
 Sarpy,Precinct 57,MPS Bd,17,NON,Matt S. Reinsch,208,174,34,0
-Sarpy,,MPS Bd,17,NON,WRITE-IN,61,45,16,0
+Sarpy,Countywide,MPS Bd,17,NON,WRITE-IN,61,45,16,0
 Sarpy,Precinct 51,MPS Bd,17,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 52,MPS Bd,17,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 53,MPS Bd,17,NON,WRITE-IN,12,10,2,0
@@ -4307,7 +4307,7 @@ Sarpy,Precinct 54,MPS Bd,17,NON,WRITE-IN,10,7,3,0
 Sarpy,Precinct 55,MPS Bd,17,NON,WRITE-IN,20,9,11,0
 Sarpy,Precinct 56,MPS Bd,17,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 57,MPS Bd,17,NON,WRITE-IN,8,8,0,0
-Sarpy,,OPS,8 Member,NON,Lacey Merica,1584,950,624,10
+Sarpy,Countywide,OPS,8 Member,NON,Lacey Merica,1584,950,624,10
 Sarpy,Precinct 1,OPS,8 Member,NON,Lacey Merica,186,126,58,2
 Sarpy,Precinct 4,OPS,8 Member,NON,Lacey Merica,10,5,5,0
 Sarpy,Precinct 13,OPS,8 Member,NON,Lacey Merica,2,1,1,0
@@ -4317,7 +4317,7 @@ Sarpy,Precinct 18,OPS,8 Member,NON,Lacey Merica,232,139,90,3
 Sarpy,Precinct 19,OPS,8 Member,NON,Lacey Merica,177,74,101,2
 Sarpy,Precinct 20,OPS,8 Member,NON,Lacey Merica,255,152,102,1
 Sarpy,Precinct 37,OPS,8 Member,NON,Lacey Merica,3,2,1,0
-Sarpy,,OPS,8 Member,NON,Marilyn Rickley,1594,1105,484,5
+Sarpy,Countywide,OPS,8 Member,NON,Marilyn Rickley,1594,1105,484,5
 Sarpy,Precinct 1,OPS,8 Member,NON,Marilyn Rickley,211,173,38,0
 Sarpy,Precinct 4,OPS,8 Member,NON,Marilyn Rickley,8,8,0,0
 Sarpy,Precinct 13,OPS,8 Member,NON,Marilyn Rickley,3,3,0,0
@@ -4327,7 +4327,7 @@ Sarpy,Precinct 18,OPS,8 Member,NON,Marilyn Rickley,252,175,77,0
 Sarpy,Precinct 19,OPS,8 Member,NON,Marilyn Rickley,136,70,66,0
 Sarpy,Precinct 20,OPS,8 Member,NON,Marilyn Rickley,260,184,72,4
 Sarpy,Precinct 37,OPS,8 Member,NON,Marilyn Rickley,0,0,0,0
-Sarpy,,OPS,8 Member,NON,WRITE-IN,24,18,5,1
+Sarpy,Countywide,OPS,8 Member,NON,WRITE-IN,24,18,5,1
 Sarpy,Precinct 1,OPS,8 Member,NON,WRITE-IN,5,3,2,0
 Sarpy,Precinct 4,OPS,8 Member,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 13,OPS,8 Member,NON,WRITE-IN,0,0,0,0
@@ -4337,7 +4337,7 @@ Sarpy,Precinct 18,OPS,8 Member,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 19,OPS,8 Member,NON,WRITE-IN,5,4,0,1
 Sarpy,Precinct 20,OPS,8 Member,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 37,OPS,8 Member,NON,WRITE-IN,0,0,0,0
-Sarpy,,PLS,27 Member,NON,Connie S. Bowne,6701,4499,2157,45
+Sarpy,Countywide,PLS,27 Member,NON,Connie S. Bowne,6701,4499,2157,45
 Sarpy,Precinct 19,PLS,27 Member,NON,Connie S. Bowne,315,153,160,2
 Sarpy,Precinct 21,PLS,27 Member,NON,Connie S. Bowne,377,222,150,5
 Sarpy,Precinct 22,PLS,27 Member,NON,Connie S. Bowne,187,128,58,1
@@ -4358,7 +4358,7 @@ Sarpy,Precinct 48,PLS,27 Member,NON,Connie S. Bowne,150,90,59,1
 Sarpy,Precinct 49,PLS,27 Member,NON,Connie S. Bowne,418,285,129,4
 Sarpy,Precinct 57,PLS,27 Member,NON,Connie S. Bowne,0,0,0,0
 Sarpy,Precinct 62,PLS,27 Member,NON,Connie S. Bowne,90,50,39,1
-Sarpy,,PLS,27 Member,NON,Rose Lippincott,4785,3307,1443,35
+Sarpy,Countywide,PLS,27 Member,NON,Rose Lippincott,4785,3307,1443,35
 Sarpy,Precinct 19,PLS,27 Member,NON,Rose Lippincott,227,124,101,2
 Sarpy,Precinct 21,PLS,27 Member,NON,Rose Lippincott,308,190,112,6
 Sarpy,Precinct 22,PLS,27 Member,NON,Rose Lippincott,145,105,39,1
@@ -4379,7 +4379,7 @@ Sarpy,Precinct 48,PLS,27 Member,NON,Rose Lippincott,93,57,36,0
 Sarpy,Precinct 49,PLS,27 Member,NON,Rose Lippincott,279,196,79,4
 Sarpy,Precinct 57,PLS,27 Member,NON,Rose Lippincott,0,0,0,0
 Sarpy,Precinct 62,PLS,27 Member,NON,Rose Lippincott,88,53,34,1
-Sarpy,,PLS,27 Member,NON,Patricia Conway-Boyd,6973,4752,2166,55
+Sarpy,Countywide,PLS,27 Member,NON,Patricia Conway-Boyd,6973,4752,2166,55
 Sarpy,Precinct 19,PLS,27 Member,NON,Patricia Conway-Boyd,314,164,146,4
 Sarpy,Precinct 21,PLS,27 Member,NON,Patricia Conway-Boyd,364,212,145,7
 Sarpy,Precinct 22,PLS,27 Member,NON,Patricia Conway-Boyd,193,144,49,0
@@ -4400,7 +4400,7 @@ Sarpy,Precinct 48,PLS,27 Member,NON,Patricia Conway-Boyd,138,85,52,1
 Sarpy,Precinct 49,PLS,27 Member,NON,Patricia Conway-Boyd,443,300,141,2
 Sarpy,Precinct 57,PLS,27 Member,NON,Patricia Conway-Boyd,0,0,0,0
 Sarpy,Precinct 62,PLS,27 Member,NON,Patricia Conway-Boyd,125,83,40,2
-Sarpy,,PLS,27 Member,NON,Matt Barrall,5776,4035,1695,46
+Sarpy,Countywide,PLS,27 Member,NON,Matt Barrall,5776,4035,1695,46
 Sarpy,Precinct 19,PLS,27 Member,NON,Matt Barrall,314,181,130,3
 Sarpy,Precinct 21,PLS,27 Member,NON,Matt Barrall,352,220,125,7
 Sarpy,Precinct 22,PLS,27 Member,NON,Matt Barrall,117,80,37,0
@@ -4421,7 +4421,7 @@ Sarpy,Precinct 48,PLS,27 Member,NON,Matt Barrall,162,102,58,2
 Sarpy,Precinct 49,PLS,27 Member,NON,Matt Barrall,357,243,112,2
 Sarpy,Precinct 57,PLS,27 Member,NON,Matt Barrall,0,0,0,0
 Sarpy,Precinct 62,PLS,27 Member,NON,Matt Barrall,95,68,25,2
-Sarpy,,PLS,27 Member,NON,Lee Denker,7915,5560,2295,60
+Sarpy,Countywide,PLS,27 Member,NON,Lee Denker,7915,5560,2295,60
 Sarpy,Precinct 19,PLS,27 Member,NON,Lee Denker,456,258,194,4
 Sarpy,Precinct 21,PLS,27 Member,NON,Lee Denker,391,245,140,6
 Sarpy,Precinct 22,PLS,27 Member,NON,Lee Denker,166,122,44,0
@@ -4442,7 +4442,7 @@ Sarpy,Precinct 48,PLS,27 Member,NON,Lee Denker,225,132,91,2
 Sarpy,Precinct 49,PLS,27 Member,NON,Lee Denker,521,368,150,3
 Sarpy,Precinct 57,PLS,27 Member,NON,Lee Denker,0,0,0,0
 Sarpy,Precinct 62,PLS,27 Member,NON,Lee Denker,120,86,31,3
-Sarpy,,PLS,27 Member,NON,WRITE-IN,196,149,46,1
+Sarpy,Countywide,PLS,27 Member,NON,WRITE-IN,196,149,46,1
 Sarpy,Precinct 19,PLS,27 Member,NON,WRITE-IN,8,6,2,0
 Sarpy,Precinct 21,PLS,27 Member,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 22,PLS,27 Member,NON,WRITE-IN,6,5,0,1
@@ -4463,7 +4463,7 @@ Sarpy,Precinct 48,PLS,27 Member,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 49,PLS,27 Member,NON,WRITE-IN,13,13,0,0
 Sarpy,Precinct 57,PLS,27 Member,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,PLS,27 Member,NON,WRITE-IN,0,0,0,0
-Sarpy,,Springfield Platteview Bd Member,,NON,Brian H. Wichman,1236,904,328,4
+Sarpy,Countywide,Springfield Platteview Bd Member,,NON,Brian H. Wichman,1236,904,328,4
 Sarpy,Precinct 11,Springfield Platteview Bd Member,,NON,Brian H. Wichman,24,13,11,0
 Sarpy,Precinct 12,Springfield Platteview Bd Member,,NON,Brian H. Wichman,151,114,36,1
 Sarpy,Precinct 21,Springfield Platteview Bd Member,,NON,Brian H. Wichman,9,2,7,0
@@ -4475,7 +4475,7 @@ Sarpy,Precinct 48,Springfield Platteview Bd Member,,NON,Brian H. Wichman,303,187
 Sarpy,Precinct 49,Springfield Platteview Bd Member,,NON,Brian H. Wichman,2,2,0,0
 Sarpy,Precinct 55,Springfield Platteview Bd Member,,NON,Brian H. Wichman,52,39,13,0
 Sarpy,Precinct 62,Springfield Platteview Bd Member,,NON,Brian H. Wichman,140,99,40,1
-Sarpy,,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,1222,889,328,5
+Sarpy,Countywide,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,1222,889,328,5
 Sarpy,Precinct 11,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,39,16,23,0
 Sarpy,Precinct 12,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,132,105,24,3
 Sarpy,Precinct 21,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,15,5,10,0
@@ -4487,7 +4487,7 @@ Sarpy,Precinct 48,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,348,228,1
 Sarpy,Precinct 49,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,2,1,1,0
 Sarpy,Precinct 55,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,54,38,16,0
 Sarpy,Precinct 62,Springfield Platteview Bd Member,,NON,Kyle R. Fisher,170,120,49,1
-Sarpy,,Springfield Platteview Bd Member,,NON,Brian Osborn,1404,1030,371,3
+Sarpy,Countywide,Springfield Platteview Bd Member,,NON,Brian Osborn,1404,1030,371,3
 Sarpy,Precinct 11,Springfield Platteview Bd Member,,NON,Brian Osborn,41,27,14,0
 Sarpy,Precinct 12,Springfield Platteview Bd Member,,NON,Brian Osborn,164,125,38,1
 Sarpy,Precinct 21,Springfield Platteview Bd Member,,NON,Brian Osborn,12,2,10,0
@@ -4499,7 +4499,7 @@ Sarpy,Precinct 48,Springfield Platteview Bd Member,,NON,Brian Osborn,420,277,142
 Sarpy,Precinct 49,Springfield Platteview Bd Member,,NON,Brian Osborn,3,2,1,0
 Sarpy,Precinct 55,Springfield Platteview Bd Member,,NON,Brian Osborn,50,35,15,0
 Sarpy,Precinct 62,Springfield Platteview Bd Member,,NON,Brian Osborn,136,97,39,0
-Sarpy,,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,1702,1251,446,5
+Sarpy,Countywide,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,1702,1251,446,5
 Sarpy,Precinct 11,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,58,35,22,1
 Sarpy,Precinct 12,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,223,175,46,2
 Sarpy,Precinct 21,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,18,5,13,0
@@ -4511,7 +4511,7 @@ Sarpy,Precinct 48,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,491,32
 Sarpy,Precinct 49,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,5,4,1,0
 Sarpy,Precinct 55,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,65,48,17,0
 Sarpy,Precinct 62,Springfield Platteview Bd Member,,NON,Jennifer Kreifels,186,140,45,1
-Sarpy,,Springfield Platteview Bd Member,,NON,WRITE-IN,52,43,9,0
+Sarpy,Countywide,Springfield Platteview Bd Member,,NON,WRITE-IN,52,43,9,0
 Sarpy,Precinct 11,Springfield Platteview Bd Member,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 12,Springfield Platteview Bd Member,,NON,WRITE-IN,15,12,3,0
 Sarpy,Precinct 21,Springfield Platteview Bd Member,,NON,WRITE-IN,0,0,0,0
@@ -4523,7 +4523,7 @@ Sarpy,Precinct 48,Springfield Platteview Bd Member,,NON,WRITE-IN,16,12,4,0
 Sarpy,Precinct 49,Springfield Platteview Bd Member,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 55,Springfield Platteview Bd Member,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,Springfield Platteview Bd Member,,NON,WRITE-IN,7,7,0,0
-Sarpy,,Bellevue Mayor,,NON,Rita Sanders,8017,5690,2268,59
+Sarpy,Countywide,Bellevue Mayor,,NON,Rita Sanders,8017,5690,2268,59
 Sarpy,Precinct 1,Bellevue Mayor,,NON,Rita Sanders,261,212,49,0
 Sarpy,Precinct 2,Bellevue Mayor,,NON,Rita Sanders,347,287,58,2
 Sarpy,Precinct 3,Bellevue Mayor,,NON,Rita Sanders,328,245,79,4
@@ -4546,7 +4546,7 @@ Sarpy,Precinct 22,Bellevue Mayor,,NON,Rita Sanders,462,328,134,0
 Sarpy,Precinct 24,Bellevue Mayor,,NON,Rita Sanders,171,122,48,1
 Sarpy,Precinct 25,Bellevue Mayor,,NON,Rita Sanders,274,184,90,0
 Sarpy,Precinct 26,Bellevue Mayor,,NON,Rita Sanders,281,199,81,1
-Sarpy,,Bellevue Mayor,,NON,Chuck Fredrick,4450,3401,1016,33
+Sarpy,Countywide,Bellevue Mayor,,NON,Chuck Fredrick,4450,3401,1016,33
 Sarpy,Precinct 1,Bellevue Mayor,,NON,Chuck Fredrick,159,131,26,2
 Sarpy,Precinct 2,Bellevue Mayor,,NON,Chuck Fredrick,236,205,30,1
 Sarpy,Precinct 3,Bellevue Mayor,,NON,Chuck Fredrick,231,165,63,3
@@ -4569,7 +4569,7 @@ Sarpy,Precinct 22,Bellevue Mayor,,NON,Chuck Fredrick,226,170,53,3
 Sarpy,Precinct 24,Bellevue Mayor,,NON,Chuck Fredrick,104,88,16,0
 Sarpy,Precinct 25,Bellevue Mayor,,NON,Chuck Fredrick,138,94,43,1
 Sarpy,Precinct 26,Bellevue Mayor,,NON,Chuck Fredrick,128,89,37,2
-Sarpy,,Bellevue Mayor,,NON,WRITE-IN,75,59,15,1
+Sarpy,Countywide,Bellevue Mayor,,NON,WRITE-IN,75,59,15,1
 Sarpy,Precinct 1,Bellevue Mayor,,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 2,Bellevue Mayor,,NON,WRITE-IN,4,2,2,0
 Sarpy,Precinct 3,Bellevue Mayor,,NON,WRITE-IN,8,5,2,1
@@ -4592,7 +4592,7 @@ Sarpy,Precinct 22,Bellevue Mayor,,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 24,Bellevue Mayor,,NON,WRITE-IN,4,0,4,0
 Sarpy,Precinct 25,Bellevue Mayor,,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 26,Bellevue Mayor,,NON,WRITE-IN,1,1,0,0
-Sarpy,,Papillion Mayor,,NON,David P. Black,5119,3562,1535,22
+Sarpy,Countywide,Papillion Mayor,,NON,David P. Black,5119,3562,1535,22
 Sarpy,Precinct 23,Papillion Mayor,,NON,David P. Black,267,174,90,3
 Sarpy,Precinct 36,Papillion Mayor,,NON,David P. Black,847,604,238,5
 Sarpy,Precinct 37,Papillion Mayor,,NON,David P. Black,642,445,196,1
@@ -4603,7 +4603,7 @@ Sarpy,Precinct 42,Papillion Mayor,,NON,David P. Black,752,487,257,8
 Sarpy,Precinct 48,Papillion Mayor,,NON,David P. Black,2,2,0,0
 Sarpy,Precinct 49,Papillion Mayor,,NON,David P. Black,206,142,63,1
 Sarpy,Precinct 62,Papillion Mayor,,NON,David P. Black,34,25,9,0
-Sarpy,,Papillion Mayor,,NON,John Strawn,805,561,234,10
+Sarpy,Countywide,Papillion Mayor,,NON,John Strawn,805,561,234,10
 Sarpy,Precinct 23,Papillion Mayor,,NON,John Strawn,46,23,21,2
 Sarpy,Precinct 36,Papillion Mayor,,NON,John Strawn,103,69,33,1
 Sarpy,Precinct 37,Papillion Mayor,,NON,John Strawn,125,93,32,0
@@ -4614,7 +4614,7 @@ Sarpy,Precinct 42,Papillion Mayor,,NON,John Strawn,116,73,39,4
 Sarpy,Precinct 48,Papillion Mayor,,NON,John Strawn,0,0,0,0
 Sarpy,Precinct 49,Papillion Mayor,,NON,John Strawn,33,30,2,1
 Sarpy,Precinct 62,Papillion Mayor,,NON,John Strawn,2,1,1,0
-Sarpy,,Papillion Mayor,,NON,WRITE-IN,19,15,3,1
+Sarpy,Countywide,Papillion Mayor,,NON,WRITE-IN,19,15,3,1
 Sarpy,Precinct 23,Papillion Mayor,,NON,WRITE-IN,2,2,0,0
 Sarpy,Precinct 36,Papillion Mayor,,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 37,Papillion Mayor,,NON,WRITE-IN,2,2,0,0
@@ -4625,144 +4625,144 @@ Sarpy,Precinct 42,Papillion Mayor,,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 48,Papillion Mayor,,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 49,Papillion Mayor,,NON,WRITE-IN,1,0,0,1
 Sarpy,Precinct 62,Papillion Mayor,,NON,WRITE-IN,0,0,0,0
-Sarpy,,Springfield Mayor,,NON,Mike Dill,351,298,53,0
+Sarpy,Countywide,Springfield Mayor,,NON,Mike Dill,351,298,53,0
 Sarpy,Precinct 47,Springfield Mayor,,NON,Mike Dill,351,298,53,0
-Sarpy,,Springfield Mayor,,NON,Randy L. Fleming,153,131,22,0
+Sarpy,Countywide,Springfield Mayor,,NON,Randy L. Fleming,153,131,22,0
 Sarpy,Precinct 47,Springfield Mayor,,NON,Randy L. Fleming,153,131,22,0
-Sarpy,,Springfield Mayor,,NON,WRITE-IN,3,3,0,0
+Sarpy,Countywide,Springfield Mayor,,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 47,Springfield Mayor,,NON,WRITE-IN,3,3,0,0
-Sarpy,,Bellevue Council,2,NON,John F. Hansen,1534,1085,442,7
+Sarpy,Countywide,Bellevue Council,2,NON,John F. Hansen,1534,1085,442,7
 Sarpy,Precinct 5,Bellevue Council,2,NON,John F. Hansen,336,216,117,3
 Sarpy,Precinct 6,Bellevue Council,2,NON,John F. Hansen,399,304,93,2
 Sarpy,Precinct 8,Bellevue Council,2,NON,John F. Hansen,4,3,1,0
 Sarpy,Precinct 13,Bellevue Council,2,NON,John F. Hansen,540,382,156,2
 Sarpy,Precinct 22,Bellevue Council,2,NON,John F. Hansen,255,180,75,0
-Sarpy,,Bellevue Council,2,NON,Michael Lemieux,1072,777,288,7
+Sarpy,Countywide,Bellevue Council,2,NON,Michael Lemieux,1072,777,288,7
 Sarpy,Precinct 5,Bellevue Council,2,NON,Michael Lemieux,217,142,74,1
 Sarpy,Precinct 6,Bellevue Council,2,NON,Michael Lemieux,270,212,55,3
 Sarpy,Precinct 8,Bellevue Council,2,NON,Michael Lemieux,2,1,1,0
 Sarpy,Precinct 13,Bellevue Council,2,NON,Michael Lemieux,432,313,117,2
 Sarpy,Precinct 22,Bellevue Council,2,NON,Michael Lemieux,151,109,41,1
-Sarpy,,Bellevue Council,2,NON,WRITE-IN,21,18,3,0
+Sarpy,Countywide,Bellevue Council,2,NON,WRITE-IN,21,18,3,0
 Sarpy,Precinct 5,Bellevue Council,2,NON,WRITE-IN,1,0,1,0
 Sarpy,Precinct 6,Bellevue Council,2,NON,WRITE-IN,7,7,0,0
 Sarpy,Precinct 8,Bellevue Council,2,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 13,Bellevue Council,2,NON,WRITE-IN,8,7,1,0
 Sarpy,Precinct 22,Bellevue Council,2,NON,WRITE-IN,5,4,1,0
-Sarpy,,Bellevue Council,4,NON,Jim Moudry,1155,889,259,7
+Sarpy,Countywide,Bellevue Council,4,NON,Jim Moudry,1155,889,259,7
 Sarpy,Precinct 1,Bellevue Council,4,NON,Jim Moudry,193,159,34,0
 Sarpy,Precinct 3,Bellevue Council,4,NON,Jim Moudry,300,210,88,2
 Sarpy,Precinct 4,Bellevue Council,4,NON,Jim Moudry,423,354,67,2
 Sarpy,Precinct 13,Bellevue Council,4,NON,Jim Moudry,4,3,1,0
 Sarpy,Precinct 19,Bellevue Council,4,NON,Jim Moudry,1,1,0,0
 Sarpy,Precinct 20,Bellevue Council,4,NON,Jim Moudry,234,162,69,3
-Sarpy,,Bellevue Council,4,NON,Sharon Hansen,953,709,234,10
+Sarpy,Countywide,Bellevue Council,4,NON,Sharon Hansen,953,709,234,10
 Sarpy,Precinct 1,Bellevue Council,4,NON,Sharon Hansen,210,166,42,2
 Sarpy,Precinct 3,Bellevue Council,4,NON,Sharon Hansen,222,167,50,5
 Sarpy,Precinct 4,Bellevue Council,4,NON,Sharon Hansen,315,244,70,1
 Sarpy,Precinct 13,Bellevue Council,4,NON,Sharon Hansen,2,1,1,0
 Sarpy,Precinct 19,Bellevue Council,4,NON,Sharon Hansen,3,3,0,0
 Sarpy,Precinct 20,Bellevue Council,4,NON,Sharon Hansen,201,128,71,2
-Sarpy,,Bellevue Council,4,NON,WRITE-IN,12,10,2,0
+Sarpy,Countywide,Bellevue Council,4,NON,WRITE-IN,12,10,2,0
 Sarpy,Precinct 1,Bellevue Council,4,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 3,Bellevue Council,4,NON,WRITE-IN,4,2,2,0
 Sarpy,Precinct 4,Bellevue Council,4,NON,WRITE-IN,3,3,0,0
 Sarpy,Precinct 13,Bellevue Council,4,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 19,Bellevue Council,4,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 20,Bellevue Council,4,NON,WRITE-IN,4,4,0,0
-Sarpy,,Gretna Council,1,NON,Jason C. Stahr,458,373,82,3
+Sarpy,Countywide,Gretna Council,1,NON,Jason C. Stahr,458,373,82,3
 Sarpy,Precinct 60,Gretna Council,1,NON,Jason C. Stahr,458,373,82,3
-Sarpy,,Gretna Council,1,NON,WRITE-IN,6,5,1,0
+Sarpy,Countywide,Gretna Council,1,NON,WRITE-IN,6,5,1,0
 Sarpy,Precinct 60,Gretna Council,1,NON,WRITE-IN,6,5,1,0
-Sarpy,,Gretna Council,2,NON,Gregg A. Dahlheim,525,405,115,5
+Sarpy,Countywide,Gretna Council,2,NON,Gregg A. Dahlheim,525,405,115,5
 Sarpy,Precinct 59,Gretna Council,2,NON,Gregg A. Dahlheim,525,405,115,5
-Sarpy,,Gretna Council,2,NON,WRITE-IN,10,9,1,0
+Sarpy,Countywide,Gretna Council,2,NON,WRITE-IN,10,9,1,0
 Sarpy,Precinct 59,Gretna Council,2,NON,WRITE-IN,10,9,1,0
-Sarpy,,La Vista Council,1,NON,Kim J. Thomas,629,496,131,2
+Sarpy,Countywide,La Vista Council,1,NON,Kim J. Thomas,629,496,131,2
 Sarpy,Precinct 34,La Vista Council,1,NON,Kim J. Thomas,139,107,30,2
 Sarpy,Precinct 35,La Vista Council,1,NON,Kim J. Thomas,490,389,101,0
-Sarpy,,La Vista Council,1,NON,WRITE-IN,14,10,4,0
+Sarpy,Countywide,La Vista Council,1,NON,WRITE-IN,14,10,4,0
 Sarpy,Precinct 34,La Vista Council,1,NON,WRITE-IN,4,1,3,0
 Sarpy,Precinct 35,La Vista Council,1,NON,WRITE-IN,10,9,1,0
-Sarpy,,La Vista Council,2,NON,Terrilyn Quick,427,298,127,2
+Sarpy,Countywide,La Vista Council,2,NON,Terrilyn Quick,427,298,127,2
 Sarpy,Precinct 32,La Vista Council,2,NON,Terrilyn Quick,148,99,48,1
 Sarpy,Precinct 34,La Vista Council,2,NON,Terrilyn Quick,279,199,79,1
-Sarpy,,La Vista Council,2,NON,Troy White,358,261,95,2
+Sarpy,Countywide,La Vista Council,2,NON,Troy White,358,261,95,2
 Sarpy,Precinct 32,La Vista Council,2,NON,Troy White,102,72,29,1
 Sarpy,Precinct 34,La Vista Council,2,NON,Troy White,256,189,66,1
-Sarpy,,La Vista Council,2,NON,WRITE-IN,7,5,2,0
+Sarpy,Countywide,La Vista Council,2,NON,WRITE-IN,7,5,2,0
 Sarpy,Precinct 32,La Vista Council,2,NON,WRITE-IN,5,4,1,0
 Sarpy,Precinct 34,La Vista Council,2,NON,WRITE-IN,2,1,1,0
-Sarpy,,La Vista Council,3,NON,Alan W. Ronan,659,489,162,8
+Sarpy,Countywide,La Vista Council,3,NON,Alan W. Ronan,659,489,162,8
 Sarpy,Precinct 32,La Vista Council,3,NON,Alan W. Ronan,283,202,79,2
 Sarpy,Precinct 33,La Vista Council,3,NON,Alan W. Ronan,293,217,70,6
 Sarpy,Precinct 35,La Vista Council,3,NON,Alan W. Ronan,83,70,13,0
-Sarpy,,La Vista Council,3,NON,WRITE-IN,14,12,2,0
+Sarpy,Countywide,La Vista Council,3,NON,WRITE-IN,14,12,2,0
 Sarpy,Precinct 32,La Vista Council,3,NON,WRITE-IN,5,5,0,0
 Sarpy,Precinct 33,La Vista Council,3,NON,WRITE-IN,6,5,1,0
 Sarpy,Precinct 35,La Vista Council,3,NON,WRITE-IN,3,2,1,0
-Sarpy,,La Vista Council,4,NON,Kelly R. Sell,615,418,192,5
+Sarpy,Countywide,La Vista Council,4,NON,Kelly R. Sell,615,418,192,5
 Sarpy,Precinct 31,La Vista Council,4,NON,Kelly R. Sell,375,277,97,1
 Sarpy,Precinct 33,La Vista Council,4,NON,Kelly R. Sell,197,116,78,3
 Sarpy,Precinct 57,La Vista Council,4,NON,Kelly R. Sell,0,0,0,0
 Sarpy,Precinct 62,La Vista Council,4,NON,Kelly R. Sell,43,25,17,1
-Sarpy,,La Vista Council,4,NON,Mark White,362,277,80,5
+Sarpy,Countywide,La Vista Council,4,NON,Mark White,362,277,80,5
 Sarpy,Precinct 31,La Vista Council,4,NON,Mark White,224,176,47,1
 Sarpy,Precinct 33,La Vista Council,4,NON,Mark White,113,83,27,3
 Sarpy,Precinct 57,La Vista Council,4,NON,Mark White,0,0,0,0
 Sarpy,Precinct 62,La Vista Council,4,NON,Mark White,25,18,6,1
-Sarpy,,La Vista Council,4,NON,WRITE-IN,4,3,1,0
+Sarpy,Countywide,La Vista Council,4,NON,WRITE-IN,4,3,1,0
 Sarpy,Precinct 31,La Vista Council,4,NON,WRITE-IN,1,1,0,0
 Sarpy,Precinct 33,La Vista Council,4,NON,WRITE-IN,3,2,1,0
 Sarpy,Precinct 57,La Vista Council,4,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 62,La Vista Council,4,NON,WRITE-IN,0,0,0,0
-Sarpy,,Papillion Council,1,NON,Gene Jaworski,1266,922,341,3
+Sarpy,Countywide,Papillion Council,1,NON,Gene Jaworski,1266,922,341,3
 Sarpy,Precinct 37,Papillion Council,1,NON,Gene Jaworski,408,294,114,0
 Sarpy,Precinct 38,Papillion Council,1,NON,Gene Jaworski,684,506,175,3
 Sarpy,Precinct 40,Papillion Council,1,NON,Gene Jaworski,174,122,52,0
-Sarpy,,Papillion Council,1,NON,WRITE-IN,22,20,2,0
+Sarpy,Countywide,Papillion Council,1,NON,WRITE-IN,22,20,2,0
 Sarpy,Precinct 37,Papillion Council,1,NON,WRITE-IN,10,9,1,0
 Sarpy,Precinct 38,Papillion Council,1,NON,WRITE-IN,9,8,1,0
 Sarpy,Precinct 40,Papillion Council,1,NON,WRITE-IN,3,3,0,0
-Sarpy,,Papillion Council,2,NON,Steve Engberg,902,607,287,8
+Sarpy,Countywide,Papillion Council,2,NON,Steve Engberg,902,607,287,8
 Sarpy,Precinct 40,Papillion Council,2,NON,Steve Engberg,211,153,58,0
 Sarpy,Precinct 42,Papillion Council,2,NON,Steve Engberg,691,454,229,8
-Sarpy,,Papillion Council,2,NON,WRITE-IN,28,19,9,0
+Sarpy,Countywide,Papillion Council,2,NON,WRITE-IN,28,19,9,0
 Sarpy,Precinct 40,Papillion Council,2,NON,WRITE-IN,12,10,2,0
 Sarpy,Precinct 42,Papillion Council,2,NON,WRITE-IN,16,9,7,0
-Sarpy,,Papillion Council,3,NON,Troy Florance,977,697,273,7
+Sarpy,Countywide,Papillion Council,3,NON,Troy Florance,977,697,273,7
 Sarpy,Precinct 23,Papillion Council,3,NON,Troy Florance,244,152,88,4
 Sarpy,Precinct 39,Papillion Council,3,NON,Troy Florance,544,403,139,2
 Sarpy,Precinct 48,Papillion Council,3,NON,Troy Florance,2,2,0,0
 Sarpy,Precinct 49,Papillion Council,3,NON,Troy Florance,161,121,39,1
 Sarpy,Precinct 62,Papillion Council,3,NON,Troy Florance,26,19,7,0
-Sarpy,,Papillion Council,3,NON,WRITE-IN,20,15,4,1
+Sarpy,Countywide,Papillion Council,3,NON,WRITE-IN,20,15,4,1
 Sarpy,Precinct 23,Papillion Council,3,NON,WRITE-IN,4,3,1,0
 Sarpy,Precinct 39,Papillion Council,3,NON,WRITE-IN,11,9,2,0
 Sarpy,Precinct 48,Papillion Council,3,NON,WRITE-IN,0,0,0,0
 Sarpy,Precinct 49,Papillion Council,3,NON,WRITE-IN,5,3,1,1
 Sarpy,Precinct 62,Papillion Council,3,NON,WRITE-IN,0,0,0,0
-Sarpy,,Papillion Council,4,NON,Tom Mumgaard,1427,982,438,7
+Sarpy,Countywide,Papillion Council,4,NON,Tom Mumgaard,1427,982,438,7
 Sarpy,Precinct 36,Papillion Council,4,NON,Tom Mumgaard,772,545,222,5
 Sarpy,Precinct 37,Papillion Council,4,NON,Tom Mumgaard,181,126,54,1
 Sarpy,Precinct 39,Papillion Council,4,NON,Tom Mumgaard,175,92,83,0
 Sarpy,Precinct 40,Papillion Council,4,NON,Tom Mumgaard,299,219,79,1
-Sarpy,,Papillion Council,4,NON,WRITE-IN,36,24,12,0
+Sarpy,Countywide,Papillion Council,4,NON,WRITE-IN,36,24,12,0
 Sarpy,Precinct 36,Papillion Council,4,NON,WRITE-IN,15,11,4,0
 Sarpy,Precinct 37,Papillion Council,4,NON,WRITE-IN,4,4,0,0
 Sarpy,Precinct 39,Papillion Council,4,NON,WRITE-IN,4,0,4,0
 Sarpy,Precinct 40,Papillion Council,4,NON,WRITE-IN,13,9,4,0
-Sarpy,,Springfield Council,,NON,Chad Nolte,341,287,54,0
+Sarpy,Countywide,Springfield Council,,NON,Chad Nolte,341,287,54,0
 Sarpy,Precinct 47,Springfield Council,,NON,Chad Nolte,341,287,54,0
-Sarpy,,Springfield Council,,NON,Darren Carlson,362,305,57,0
+Sarpy,Countywide,Springfield Council,,NON,Darren Carlson,362,305,57,0
 Sarpy,Precinct 47,Springfield Council,,NON,Darren Carlson,362,305,57,0
-Sarpy,,Springfield Council,,NON,WRITE-IN,6,6,0,0
+Sarpy,Countywide,Springfield Council,,NON,WRITE-IN,6,6,0,0
 Sarpy,Precinct 47,Springfield Council,,NON,WRITE-IN,6,6,0,0
-Sarpy,,LPS Dist 32 School Bond,,NON,For,2,2,0,0
+Sarpy,Countywide,LPS Dist 32 School Bond,,NON,For,2,2,0,0
 Sarpy,Precinct 46,LPS Dist 32 School Bond,,NON,For,2,2,0,0
-Sarpy,,LPS Dist 32 School Bond,,NON,Against,1,1,0,0
+Sarpy,Countywide,LPS Dist 32 School Bond,,NON,Against,1,1,0,0
 Sarpy,Precinct 46,LPS Dist 32 School Bond,,NON,Against,1,1,0,0
-Sarpy,,OPS Dist 1 School Bond,,NON,Yes,1914,1265,632,17
+Sarpy,Countywide,OPS Dist 1 School Bond,,NON,Yes,1914,1265,632,17
 Sarpy,Precinct 1,OPS Dist 1 School Bond,,NON,Yes,256,198,56,2
 Sarpy,Precinct 4,OPS Dist 1 School Bond,,NON,Yes,16,12,4,0
 Sarpy,Precinct 13,OPS Dist 1 School Bond,,NON,Yes,3,1,2,0
@@ -4772,7 +4772,7 @@ Sarpy,Precinct 18,OPS Dist 1 School Bond,,NON,Yes,290,186,101,3
 Sarpy,Precinct 19,OPS Dist 1 School Bond,,NON,Yes,175,85,87,3
 Sarpy,Precinct 20,OPS Dist 1 School Bond,,NON,Yes,326,213,108,5
 Sarpy,Precinct 37,OPS Dist 1 School Bond,,NON,Yes,3,2,1,0
-Sarpy,,OPS Dist 1 School Bond,,NON,No,1940,1285,652,3
+Sarpy,Countywide,OPS Dist 1 School Bond,,NON,No,1940,1285,652,3
 Sarpy,Precinct 1,OPS Dist 1 School Bond,,NON,No,243,185,58,0
 Sarpy,Precinct 4,OPS Dist 1 School Bond,,NON,No,10,8,2,0
 Sarpy,Precinct 13,OPS Dist 1 School Bond,,NON,No,3,3,0,0
@@ -4782,7 +4782,7 @@ Sarpy,Precinct 18,OPS Dist 1 School Bond,,NON,No,311,208,102,1
 Sarpy,Precinct 19,OPS Dist 1 School Bond,,NON,No,221,118,102,1
 Sarpy,Precinct 20,OPS Dist 1 School Bond,,NON,No,303,206,97,0
 Sarpy,Precinct 37,OPS Dist 1 School Bond,,NON,No,0,0,0,0
-Sarpy,,City of Bellevue Proposition No. 1,,NON,Yes,7020,5145,1809,66
+Sarpy,Countywide,City of Bellevue Proposition No. 1,,NON,Yes,7020,5145,1809,66
 Sarpy,Precinct 1,City of Bellevue Proposition No. 1,,NON,Yes,224,190,32,2
 Sarpy,Precinct 2,City of Bellevue Proposition No. 1,,NON,Yes,317,257,58,2
 Sarpy,Precinct 3,City of Bellevue Proposition No. 1,,NON,Yes,307,229,72,6
@@ -4805,7 +4805,7 @@ Sarpy,Precinct 22,City of Bellevue Proposition No. 1,,NON,Yes,436,302,132,2
 Sarpy,Precinct 24,City of Bellevue Proposition No. 1,,NON,Yes,153,110,42,1
 Sarpy,Precinct 25,City of Bellevue Proposition No. 1,,NON,Yes,252,161,90,1
 Sarpy,Precinct 26,City of Bellevue Proposition No. 1,,NON,Yes,235,163,69,3
-Sarpy,,City of Bellevue Proposition No. 1,,NON,No,5619,4088,1500,31
+Sarpy,Countywide,City of Bellevue Proposition No. 1,,NON,No,5619,4088,1500,31
 Sarpy,Precinct 1,City of Bellevue Proposition No. 1,,NON,No,212,167,45,0
 Sarpy,Precinct 2,City of Bellevue Proposition No. 1,,NON,No,274,240,33,1
 Sarpy,Precinct 3,City of Bellevue Proposition No. 1,,NON,No,272,192,78,2
@@ -4828,7 +4828,7 @@ Sarpy,Precinct 22,City of Bellevue Proposition No. 1,,NON,No,277,211,64,2
 Sarpy,Precinct 24,City of Bellevue Proposition No. 1,,NON,No,123,97,26,0
 Sarpy,Precinct 25,City of Bellevue Proposition No. 1,,NON,No,174,123,50,1
 Sarpy,Precinct 26,City of Bellevue Proposition No. 1,,NON,No,177,127,50,0
-Sarpy,,Initiative Measure 425,,NON,For,25824,17709,7913,202
+Sarpy,Countywide,Initiative Measure 425,,NON,For,25824,17709,7913,202
 Sarpy,Precinct 1,Initiative Measure 425,,NON,For,352,259,91,2
 Sarpy,Precinct 2,Initiative Measure 425,,NON,For,324,261,61,2
 Sarpy,Precinct 3,Initiative Measure 425,,NON,For,438,320,109,9
@@ -4881,7 +4881,7 @@ Sarpy,Precinct 59,Initiative Measure 425,,NON,For,393,287,100,6
 Sarpy,Precinct 60,Initiative Measure 425,,NON,For,368,290,77,1
 Sarpy,Precinct 61,Initiative Measure 425,,NON,For,695,474,216,5
 Sarpy,Precinct 62,Initiative Measure 425,,NON,For,322,213,107,2
-Sarpy,,Initiative Measure 425,,NON,Against,18289,14016,4150,123
+Sarpy,Countywide,Initiative Measure 425,,NON,Against,18289,14016,4150,123
 Sarpy,Precinct 1,Initiative Measure 425,,NON,Against,168,137,31,0
 Sarpy,Precinct 2,Initiative Measure 425,,NON,Against,286,252,33,1
 Sarpy,Precinct 3,Initiative Measure 425,,NON,Against,298,213,85,0

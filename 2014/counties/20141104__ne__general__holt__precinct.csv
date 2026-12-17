@@ -14,7 +14,6 @@ Holt,10 O'Neill Ward I,U.S. Senate,3,DEM,Dave Domina,108
 Holt,11 O'Neill Ward II,U.S. Senate,3,DEM,Dave Domina,47
 Holt,12 O'Neill Ward III,U.S. Senate,3,DEM,Dave Domina,34
 Holt,13 O'Neill Ward IV,U.S. Senate,3,DEM,Dave Domina,38
-Holt,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Holt,Provisional,U.S. Senate,3,DEM,Dave Domina,6
 Holt,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Holt,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,11
@@ -31,7 +30,6 @@ Holt,10 O'Neill Ward I,U.S. Senate,3,,Jim Jenkins,3
 Holt,11 O'Neill Ward II,U.S. Senate,3,,Jim Jenkins,6
 Holt,12 O'Neill Ward III,U.S. Senate,3,,Jim Jenkins,4
 Holt,13 O'Neill Ward IV,U.S. Senate,3,,Jim Jenkins,2
-Holt,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Holt,Provisional,U.S. Senate,3,,Jim Jenkins,1
 Holt,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Holt,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,471
@@ -48,7 +46,6 @@ Holt,10 O'Neill Ward I,U.S. Senate,3,REP,Ben Sasse,218
 Holt,11 O'Neill Ward II,U.S. Senate,3,REP,Ben Sasse,194
 Holt,12 O'Neill Ward III,U.S. Senate,3,REP,Ben Sasse,120
 Holt,13 O'Neill Ward IV,U.S. Senate,3,REP,Ben Sasse,102
-Holt,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Holt,Provisional,U.S. Senate,3,REP,Ben Sasse,10
 Holt,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Holt,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,7
@@ -65,7 +62,6 @@ Holt,10 O'Neill Ward I,U.S. Senate,3,,Todd F. Watson,5
 Holt,11 O'Neill Ward II,U.S. Senate,3,,Todd F. Watson,4
 Holt,12 O'Neill Ward III,U.S. Senate,3,,Todd F. Watson,4
 Holt,13 O'Neill Ward IV,U.S. Senate,3,,Todd F. Watson,2
-Holt,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Holt,Provisional,U.S. Senate,3,,Todd F. Watson,4
 Holt,Countywide,U.S. House,3,REP,Adrian Smith,0
 Holt,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,512
@@ -82,7 +78,6 @@ Holt,10 O'Neill Ward I,U.S. House,3,REP,Adrian Smith,259
 Holt,11 O'Neill Ward II,U.S. House,3,REP,Adrian Smith,223
 Holt,12 O'Neill Ward III,U.S. House,3,REP,Adrian Smith,138
 Holt,13 O'Neill Ward IV,U.S. House,3,REP,Adrian Smith,121
-Holt,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Holt,Provisional,U.S. House,3,REP,Adrian Smith,17
 Holt,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Holt,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,92
@@ -99,7 +94,6 @@ Holt,10 O'Neill Ward I,U.S. House,3,DEM,Mark Sullivan,66
 Holt,11 O'Neill Ward II,U.S. House,3,DEM,Mark Sullivan,27
 Holt,12 O'Neill Ward III,U.S. House,3,DEM,Mark Sullivan,23
 Holt,13 O'Neill Ward IV,U.S. House,3,DEM,Mark Sullivan,24
-Holt,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Holt,Provisional,U.S. House,3,DEM,Mark Sullivan,3
 Holt,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Holt,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,153
@@ -116,7 +110,6 @@ Holt,10 O'Neill Ward I,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,113
 Holt,11 O'Neill Ward II,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,64
 Holt,12 O'Neill Ward III,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,45
 Holt,13 O'Neill Ward IV,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,44
-Holt,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Holt,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,5
 Holt,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Holt,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,434
@@ -133,7 +126,6 @@ Holt,10 O'Neill Ward I,Governor,3,REP,Pete Ricketts and Mike Foley,206
 Holt,11 O'Neill Ward II,Governor,3,REP,Pete Ricketts and Mike Foley,184
 Holt,12 O'Neill Ward III,Governor,3,REP,Pete Ricketts and Mike Foley,104
 Holt,13 O'Neill Ward IV,Governor,3,REP,Pete Ricketts and Mike Foley,95
-Holt,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Holt,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,14
 Holt,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Holt,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,22
@@ -150,7 +142,6 @@ Holt,10 O'Neill Ward I,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,11
 Holt,11 O'Neill Ward II,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,2
 Holt,12 O'Neill Ward III,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,11
 Holt,13 O'Neill Ward IV,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,5
-Holt,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Holt,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,2
 Holt,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Holt,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,70
@@ -167,7 +158,6 @@ Holt,10 O'Neill Ward I,Secretary of State,3,LIB,Ben Backus,42
 Holt,11 O'Neill Ward II,Secretary of State,3,LIB,Ben Backus,27
 Holt,12 O'Neill Ward III,Secretary of State,3,LIB,Ben Backus,29
 Holt,13 O'Neill Ward IV,Secretary of State,3,LIB,Ben Backus,24
-Holt,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Holt,Provisional,Secretary of State,3,LIB,Ben Backus,7
 Holt,Countywide,Secretary of State,3,REP,John A. Gale,0
 Holt,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,491
@@ -184,7 +174,6 @@ Holt,10 O'Neill Ward I,Secretary of State,3,REP,John A. Gale,262
 Holt,11 O'Neill Ward II,Secretary of State,3,REP,John A. Gale,212
 Holt,12 O'Neill Ward III,Secretary of State,3,REP,John A. Gale,120
 Holt,13 O'Neill Ward IV,Secretary of State,3,REP,John A. Gale,113
-Holt,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Holt,Provisional,Secretary of State,3,REP,John A. Gale,14
 Holt,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Holt,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,23
@@ -201,7 +190,6 @@ Holt,10 O'Neill Ward I,State Treasurer,3,LIB,Michael Knebel,11
 Holt,11 O'Neill Ward II,State Treasurer,3,LIB,Michael Knebel,4
 Holt,12 O'Neill Ward III,State Treasurer,3,LIB,Michael Knebel,9
 Holt,13 O'Neill Ward IV,State Treasurer,3,LIB,Michael Knebel,10
-Holt,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Holt,Provisional,State Treasurer,3,LIB,Michael Knebel,5
 Holt,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Holt,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,63
@@ -218,7 +206,6 @@ Holt,10 O'Neill Ward I,State Treasurer,3,DEM,Michael J. O'Hara,46
 Holt,11 O'Neill Ward II,State Treasurer,3,DEM,Michael J. O'Hara,18
 Holt,12 O'Neill Ward III,State Treasurer,3,DEM,Michael J. O'Hara,17
 Holt,13 O'Neill Ward IV,State Treasurer,3,DEM,Michael J. O'Hara,9
-Holt,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Holt,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,1
 Holt,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Holt,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,506
@@ -235,7 +222,6 @@ Holt,10 O'Neill Ward I,State Treasurer,3,REP,Don Stenberg,266
 Holt,11 O'Neill Ward II,State Treasurer,3,REP,Don Stenberg,227
 Holt,12 O'Neill Ward III,State Treasurer,3,REP,Don Stenberg,128
 Holt,13 O'Neill Ward IV,State Treasurer,3,REP,Don Stenberg,126
-Holt,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Holt,Provisional,State Treasurer,3,REP,Don Stenberg,15
 Holt,Countywide,Attorney General,3,REP,Doug Peterson,0
 Holt,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,482
@@ -252,7 +238,6 @@ Holt,10 O'Neill Ward I,Attorney General,3,REP,Doug Peterson,240
 Holt,11 O'Neill Ward II,Attorney General,3,REP,Doug Peterson,211
 Holt,12 O'Neill Ward III,Attorney General,3,REP,Doug Peterson,126
 Holt,13 O'Neill Ward IV,Attorney General,3,REP,Doug Peterson,114
-Holt,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Holt,Provisional,Attorney General,3,REP,Doug Peterson,16
 Holt,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Holt,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,86
@@ -269,7 +254,6 @@ Holt,10 O'Neill Ward I,Attorney General,3,DEM,Janet Stewart,66
 Holt,11 O'Neill Ward II,Attorney General,3,DEM,Janet Stewart,31
 Holt,12 O'Neill Ward III,Attorney General,3,DEM,Janet Stewart,25
 Holt,13 O'Neill Ward IV,Attorney General,3,DEM,Janet Stewart,27
-Holt,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Holt,Provisional,Attorney General,3,DEM,Janet Stewart,3
 Holt,Countywide,Auditor,3,REP,Charlie Janssen,0
 Holt,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,422
@@ -286,7 +270,6 @@ Holt,10 O'Neill Ward I,Auditor,3,REP,Charlie Janssen,214
 Holt,11 O'Neill Ward II,Auditor,3,REP,Charlie Janssen,195
 Holt,12 O'Neill Ward III,Auditor,3,REP,Charlie Janssen,108
 Holt,13 O'Neill Ward IV,Auditor,3,REP,Charlie Janssen,100
-Holt,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Holt,Provisional,Auditor,3,REP,Charlie Janssen,14
 Holt,Countywide,Auditor,3,DEM,Amanda McGill,0
 Holt,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,122
@@ -303,7 +286,6 @@ Holt,10 O'Neill Ward I,Auditor,3,DEM,Amanda McGill,83
 Holt,11 O'Neill Ward II,Auditor,3,DEM,Amanda McGill,39
 Holt,12 O'Neill Ward III,Auditor,3,DEM,Amanda McGill,32
 Holt,13 O'Neill Ward IV,Auditor,3,DEM,Amanda McGill,36
-Holt,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Holt,Provisional,Auditor,3,DEM,Amanda McGill,5
 Holt,Countywide,Legislature,LD0040,NON,Keith F. Kube,0
 Holt,Absentee/Early Vote,Legislature,LD0040,NON,Keith F. Kube,205
@@ -320,7 +302,6 @@ Holt,10 O'Neill Ward I,Legislature,LD0040,NON,Keith F. Kube,131
 Holt,11 O'Neill Ward II,Legislature,LD0040,NON,Keith F. Kube,93
 Holt,12 O'Neill Ward III,Legislature,LD0040,NON,Keith F. Kube,55
 Holt,13 O'Neill Ward IV,Legislature,LD0040,NON,Keith F. Kube,48
-Holt,Absentee/Early Vote,Legislature,LD0040,NON,Keith F. Kube,0
 Holt,Provisional,Legislature,LD0040,NON,Keith F. Kube,9
 Holt,Countywide,Legislature,LD0040,NON,Tyson Rope Larson,0
 Holt,Absentee/Early Vote,Legislature,LD0040,NON,Tyson Rope Larson,363
@@ -337,5 +318,4 @@ Holt,10 O'Neill Ward I,Legislature,LD0040,NON,Tyson Rope Larson,189
 Holt,11 O'Neill Ward II,Legislature,LD0040,NON,Tyson Rope Larson,151
 Holt,12 O'Neill Ward III,Legislature,LD0040,NON,Tyson Rope Larson,99
 Holt,13 O'Neill Ward IV,Legislature,LD0040,NON,Tyson Rope Larson,96
-Holt,Absentee/Early Vote,Legislature,LD0040,NON,Tyson Rope Larson,0
 Holt,Provisional,Legislature,LD0040,NON,Tyson Rope Larson,10

@@ -13,7 +13,6 @@ Keith,PAXTON,President,3,LIB,Gary Johnson and James P. Gray,7
 Keith,RURAL OGALLALA,President,3,LIB,Gary Johnson and James P. Gray,2
 Keith,WHITETAIL,President,3,LIB,Gary Johnson and James P. Gray,1
 Keith,WHEAT BELT PUBLIC POWER,President,3,LIB,Gary Johnson and James P. Gray,0
-Keith,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
 Keith,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Keith,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Keith,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -30,7 +29,6 @@ Keith,PAXTON,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",72
 Keith,RURAL OGALLALA,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",56
 Keith,WHITETAIL,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",33
 Keith,WHEAT BELT PUBLIC POWER,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Keith,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Keith,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Keith,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Keith,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -47,7 +45,6 @@ Keith,PAXTON,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
 Keith,RURAL OGALLALA,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Keith,WHITETAIL,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Keith,WHEAT BELT PUBLIC POWER,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Keith,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Keith,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Keith,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Keith,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -64,7 +61,6 @@ Keith,PAXTON,President,3,REP,Mitt Romney and Paul Ryan,318
 Keith,RURAL OGALLALA,President,3,REP,Mitt Romney and Paul Ryan,281
 Keith,WHITETAIL,President,3,REP,Mitt Romney and Paul Ryan,108
 Keith,WHEAT BELT PUBLIC POWER,President,3,REP,Mitt Romney and Paul Ryan,0
-Keith,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
 Keith,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Keith,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Keith,Countywide,Senator,3,REP,Deb Fischer,0
@@ -81,7 +77,6 @@ Keith,PAXTON,Senator,3,REP,Deb Fischer,318
 Keith,RURAL OGALLALA,Senator,3,REP,Deb Fischer,264
 Keith,WHITETAIL,Senator,3,REP,Deb Fischer,107
 Keith,WHEAT BELT PUBLIC POWER,Senator,3,REP,Deb Fischer,0
-Keith,EV/AB,Senator,3,REP,Deb Fischer,0
 Keith,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Keith,Provisional,Senator,3,REP,Deb Fischer,0
 Keith,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -98,7 +93,6 @@ Keith,PAXTON,Senator,3,DEM,Bob Kerrey,84
 Keith,RURAL OGALLALA,Senator,3,DEM,Bob Kerrey,74
 Keith,WHITETAIL,Senator,3,DEM,Bob Kerrey,34
 Keith,WHEAT BELT PUBLIC POWER,Senator,3,DEM,Bob Kerrey,0
-Keith,EV/AB,Senator,3,DEM,Bob Kerrey,0
 Keith,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Keith,Provisional,Senator,3,DEM,Bob Kerrey,0
 Keith,Countywide,Representative,3,REP,Adrian Smith,0
@@ -115,7 +109,6 @@ Keith,PAXTON,Representative,3,REP,Adrian Smith,331
 Keith,RURAL OGALLALA,Representative,3,REP,Adrian Smith,284
 Keith,WHITETAIL,Representative,3,REP,Adrian Smith,114
 Keith,WHEAT BELT PUBLIC POWER,Representative,3,REP,Adrian Smith,0
-Keith,EV/AB,Representative,3,REP,Adrian Smith,0
 Keith,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Keith,Provisional,Representative,3,REP,Adrian Smith,0
 Keith,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -132,7 +125,6 @@ Keith,PAXTON,Representative,3,DEM,Mark Sullivan,60
 Keith,RURAL OGALLALA,Representative,3,DEM,Mark Sullivan,50
 Keith,WHITETAIL,Representative,3,DEM,Mark Sullivan,25
 Keith,WHEAT BELT PUBLIC POWER,Representative,3,DEM,Mark Sullivan,0
-Keith,EV/AB,Representative,3,DEM,Mark Sullivan,0
 Keith,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Keith,Provisional,Representative,3,DEM,Mark Sullivan,0
 Keith,Countywide,Legislature,LD0047,NON,Ken Schilz,0
@@ -149,6 +141,5 @@ Keith,PAXTON,Legislature,LD0047,NON,Ken Schilz,326
 Keith,RURAL OGALLALA,Legislature,LD0047,NON,Ken Schilz,296
 Keith,WHITETAIL,Legislature,LD0047,NON,Ken Schilz,123
 Keith,WHEAT BELT PUBLIC POWER,Legislature,LD0047,NON,Ken Schilz,0
-Keith,EV/AB,Legislature,LD0047,NON,Ken Schilz,0
 Keith,New/Former Resident,Legislature,LD0047,NON,Ken Schilz,0
 Keith,Provisional,Legislature,LD0047,NON,Ken Schilz,0

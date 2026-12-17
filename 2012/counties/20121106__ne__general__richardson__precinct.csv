@@ -16,8 +16,6 @@ Richardson,Liberty,President,3,LIB,Gary Johnson and James P. Gray,12
 Richardson,East Muddy,President,3,LIB,Gary Johnson and James P. Gray,0
 Richardson,WMuddy/Porter,President,3,LIB,Gary Johnson and James P. Gray,3
 Richardson,Salem,President,3,LIB,Gary Johnson and James P. Gray,0
-Richardson,EV/AB,President,3,LIB,Gary Johnson and James P. Gray,0
-Richardson,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Richardson,New/Former Resident,President,3,LIB,Gary Johnson and James P. Gray,0
 Richardson,Provisional,President,3,LIB,Gary Johnson and James P. Gray,0
 Richardson,Countywide,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
@@ -37,8 +35,6 @@ Richardson,Liberty,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",36
 Richardson,East Muddy,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",45
 Richardson,WMuddy/Porter,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",59
 Richardson,Salem,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",24
-Richardson,EV/AB,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
-Richardson,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Richardson,New/Former Resident,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Richardson,Provisional,President,3,DEM,"Barack Obama and Joseph R. Biden, Jr.",0
 Richardson,Countywide,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
@@ -58,8 +54,6 @@ Richardson,Liberty,President,3,ZZZ,Randall A. Terry and Marjorie Smith,4
 Richardson,East Muddy,President,3,ZZZ,Randall A. Terry and Marjorie Smith,1
 Richardson,WMuddy/Porter,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Richardson,Salem,President,3,ZZZ,Randall A. Terry and Marjorie Smith,2
-Richardson,EV/AB,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
-Richardson,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Richardson,New/Former Resident,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Richardson,Provisional,President,3,ZZZ,Randall A. Terry and Marjorie Smith,0
 Richardson,Countywide,President,3,REP,Mitt Romney and Paul Ryan,0
@@ -79,8 +73,6 @@ Richardson,Liberty,President,3,REP,Mitt Romney and Paul Ryan,105
 Richardson,East Muddy,President,3,REP,Mitt Romney and Paul Ryan,63
 Richardson,WMuddy/Porter,President,3,REP,Mitt Romney and Paul Ryan,138
 Richardson,Salem,President,3,REP,Mitt Romney and Paul Ryan,67
-Richardson,EV/AB,President,3,REP,Mitt Romney and Paul Ryan,0
-Richardson,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Richardson,New/Former Resident,President,3,REP,Mitt Romney and Paul Ryan,0
 Richardson,Provisional,President,3,REP,Mitt Romney and Paul Ryan,0
 Richardson,Countywide,Senator,3,REP,Deb Fischer,0
@@ -100,8 +92,6 @@ Richardson,Liberty,Senator,3,REP,Deb Fischer,110
 Richardson,East Muddy,Senator,3,REP,Deb Fischer,55
 Richardson,WMuddy/Porter,Senator,3,REP,Deb Fischer,125
 Richardson,Salem,Senator,3,REP,Deb Fischer,64
-Richardson,EV/AB,Senator,3,REP,Deb Fischer,0
-Richardson,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Richardson,New/Former Resident,Senator,3,REP,Deb Fischer,0
 Richardson,Provisional,Senator,3,REP,Deb Fischer,0
 Richardson,Countywide,Senator,3,DEM,Bob Kerrey,0
@@ -121,8 +111,6 @@ Richardson,Liberty,Senator,3,DEM,Bob Kerrey,47
 Richardson,East Muddy,Senator,3,DEM,Bob Kerrey,52
 Richardson,WMuddy/Porter,Senator,3,DEM,Bob Kerrey,74
 Richardson,Salem,Senator,3,DEM,Bob Kerrey,27
-Richardson,EV/AB,Senator,3,DEM,Bob Kerrey,0
-Richardson,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Richardson,New/Former Resident,Senator,3,DEM,Bob Kerrey,0
 Richardson,Provisional,Senator,3,DEM,Bob Kerrey,0
 Richardson,Countywide,Representative,3,REP,Adrian Smith,0
@@ -142,8 +130,6 @@ Richardson,Liberty,Representative,3,REP,Adrian Smith,102
 Richardson,East Muddy,Representative,3,REP,Adrian Smith,59
 Richardson,WMuddy/Porter,Representative,3,REP,Adrian Smith,122
 Richardson,Salem,Representative,3,REP,Adrian Smith,57
-Richardson,EV/AB,Representative,3,REP,Adrian Smith,0
-Richardson,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Richardson,New/Former Resident,Representative,3,REP,Adrian Smith,0
 Richardson,Provisional,Representative,3,REP,Adrian Smith,0
 Richardson,Countywide,Representative,3,DEM,Mark Sullivan,0
@@ -163,8 +149,6 @@ Richardson,Liberty,Representative,3,DEM,Mark Sullivan,45
 Richardson,East Muddy,Representative,3,DEM,Mark Sullivan,35
 Richardson,WMuddy/Porter,Representative,3,DEM,Mark Sullivan,56
 Richardson,Salem,Representative,3,DEM,Mark Sullivan,23
-Richardson,EV/AB,Representative,3,DEM,Mark Sullivan,0
-Richardson,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Richardson,New/Former Resident,Representative,3,DEM,Mark Sullivan,0
 Richardson,Provisional,Representative,3,DEM,Mark Sullivan,0
 Richardson,Countywide,Legislature,LD0001,NON,Jerry Joy,0
@@ -184,8 +168,6 @@ Richardson,Liberty,Legislature,LD0001,NON,Jerry Joy,84
 Richardson,East Muddy,Legislature,LD0001,NON,Jerry Joy,85
 Richardson,WMuddy/Porter,Legislature,LD0001,NON,Jerry Joy,128
 Richardson,Salem,Legislature,LD0001,NON,Jerry Joy,46
-Richardson,EV/AB,Legislature,LD0001,NON,Jerry Joy,0
-Richardson,New/Former Resident,Legislature,LD0001,NON,Jerry Joy,0
 Richardson,New/Former Resident,Legislature,LD0001,NON,Jerry Joy,0
 Richardson,Provisional,Legislature,LD0001,NON,Jerry Joy,0
 Richardson,Countywide,Legislature,LD0001,NON,Dan Watermeier,0
@@ -205,7 +187,5 @@ Richardson,Liberty,Legislature,LD0001,NON,Dan Watermeier,71
 Richardson,East Muddy,Legislature,LD0001,NON,Dan Watermeier,23
 Richardson,WMuddy/Porter,Legislature,LD0001,NON,Dan Watermeier,69
 Richardson,Salem,Legislature,LD0001,NON,Dan Watermeier,45
-Richardson,EV/AB,Legislature,LD0001,NON,Dan Watermeier,0
-Richardson,New/Former Resident,Legislature,LD0001,NON,Dan Watermeier,0
 Richardson,New/Former Resident,Legislature,LD0001,NON,Dan Watermeier,0
 Richardson,Provisional,Legislature,LD0001,NON,Dan Watermeier,0

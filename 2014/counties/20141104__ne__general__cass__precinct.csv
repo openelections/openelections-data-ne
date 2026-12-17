@@ -31,7 +31,6 @@ Cass,3rd Ward - 2nd Precinct,U.S. Senate,1,DEM,Dave Domina,54
 Cass,4th Ward - 1st Precinct,U.S. Senate,1,DEM,Dave Domina,62
 Cass,4th Ward - 2nd Precinct,U.S. Senate,1,DEM,Dave Domina,76
 Cass,NPPD,U.S. Senate,1,DEM,Dave Domina,0
-Cass,Absentee/Early Vote,U.S. Senate,1,DEM,Dave Domina,0
 Cass,Provisional,U.S. Senate,1,DEM,Dave Domina,0
 Cass,Countywide,U.S. Senate,1,,Jim Jenkins,0
 Cass,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,0
@@ -65,7 +64,6 @@ Cass,3rd Ward - 2nd Precinct,U.S. Senate,1,,Jim Jenkins,6
 Cass,4th Ward - 1st Precinct,U.S. Senate,1,,Jim Jenkins,7
 Cass,4th Ward - 2nd Precinct,U.S. Senate,1,,Jim Jenkins,6
 Cass,NPPD,U.S. Senate,1,,Jim Jenkins,0
-Cass,Absentee/Early Vote,U.S. Senate,1,,Jim Jenkins,0
 Cass,Provisional,U.S. Senate,1,,Jim Jenkins,0
 Cass,Countywide,U.S. Senate,1,REP,Ben Sasse,0
 Cass,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,0
@@ -99,7 +97,6 @@ Cass,3rd Ward - 2nd Precinct,U.S. Senate,1,REP,Ben Sasse,118
 Cass,4th Ward - 1st Precinct,U.S. Senate,1,REP,Ben Sasse,88
 Cass,4th Ward - 2nd Precinct,U.S. Senate,1,REP,Ben Sasse,131
 Cass,NPPD,U.S. Senate,1,REP,Ben Sasse,0
-Cass,Absentee/Early Vote,U.S. Senate,1,REP,Ben Sasse,0
 Cass,Provisional,U.S. Senate,1,REP,Ben Sasse,0
 Cass,Countywide,U.S. Senate,1,,Todd F. Watson,0
 Cass,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,0
@@ -133,7 +130,6 @@ Cass,3rd Ward - 2nd Precinct,U.S. Senate,1,,Todd F. Watson,5
 Cass,4th Ward - 1st Precinct,U.S. Senate,1,,Todd F. Watson,3
 Cass,4th Ward - 2nd Precinct,U.S. Senate,1,,Todd F. Watson,6
 Cass,NPPD,U.S. Senate,1,,Todd F. Watson,0
-Cass,Absentee/Early Vote,U.S. Senate,1,,Todd F. Watson,0
 Cass,Provisional,U.S. Senate,1,,Todd F. Watson,0
 Cass,Countywide,U.S. House,1,DEM,Dennis P. Crawford,0
 Cass,Absentee/Early Vote,U.S. House,1,DEM,Dennis P. Crawford,0
@@ -167,7 +163,6 @@ Cass,3rd Ward - 2nd Precinct,U.S. House,1,DEM,Dennis P. Crawford,58
 Cass,4th Ward - 1st Precinct,U.S. House,1,DEM,Dennis P. Crawford,65
 Cass,4th Ward - 2nd Precinct,U.S. House,1,DEM,Dennis P. Crawford,87
 Cass,NPPD,U.S. House,1,DEM,Dennis P. Crawford,0
-Cass,Absentee/Early Vote,U.S. House,1,DEM,Dennis P. Crawford,0
 Cass,Provisional,U.S. House,1,DEM,Dennis P. Crawford,0
 Cass,Countywide,U.S. House,1,REP,Jeff Fortenberry,0
 Cass,Absentee/Early Vote,U.S. House,1,REP,Jeff Fortenberry,0
@@ -201,7 +196,6 @@ Cass,3rd Ward - 2nd Precinct,U.S. House,1,REP,Jeff Fortenberry,119
 Cass,4th Ward - 1st Precinct,U.S. House,1,REP,Jeff Fortenberry,94
 Cass,4th Ward - 2nd Precinct,U.S. House,1,REP,Jeff Fortenberry,134
 Cass,NPPD,U.S. House,1,REP,Jeff Fortenberry,0
-Cass,Absentee/Early Vote,U.S. House,1,REP,Jeff Fortenberry,0
 Cass,Provisional,U.S. House,1,REP,Jeff Fortenberry,0
 Cass,Countywide,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Cass,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
@@ -235,7 +229,6 @@ Cass,3rd Ward - 2nd Precinct,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,6
 Cass,4th Ward - 1st Precinct,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,74
 Cass,4th Ward - 2nd Precinct,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,95
 Cass,NPPD,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
-Cass,Absentee/Early Vote,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Cass,Provisional,Governor,1,DEM,Chuck Hassebrook and Jane Raybould,0
 Cass,Countywide,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Cass,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,0
@@ -269,7 +262,6 @@ Cass,3rd Ward - 2nd Precinct,Governor,1,REP,Pete Ricketts and Mike Foley,96
 Cass,4th Ward - 1st Precinct,Governor,1,REP,Pete Ricketts and Mike Foley,73
 Cass,4th Ward - 2nd Precinct,Governor,1,REP,Pete Ricketts and Mike Foley,115
 Cass,NPPD,Governor,1,REP,Pete Ricketts and Mike Foley,0
-Cass,Absentee/Early Vote,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Cass,Provisional,Governor,1,REP,Pete Ricketts and Mike Foley,0
 Cass,Countywide,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cass,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
@@ -303,7 +295,6 @@ Cass,3rd Ward - 2nd Precinct,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmer
 Cass,4th Ward - 1st Precinct,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,11
 Cass,4th Ward - 2nd Precinct,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,14
 Cass,NPPD,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
-Cass,Absentee/Early Vote,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cass,Provisional,Governor,1,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Cass,Countywide,Secretary of State,1,LIB,Ben Backus,0
 Cass,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,0
@@ -337,7 +328,6 @@ Cass,3rd Ward - 2nd Precinct,Secretary of State,1,LIB,Ben Backus,48
 Cass,4th Ward - 1st Precinct,Secretary of State,1,LIB,Ben Backus,58
 Cass,4th Ward - 2nd Precinct,Secretary of State,1,LIB,Ben Backus,72
 Cass,NPPD,Secretary of State,1,LIB,Ben Backus,0
-Cass,Absentee/Early Vote,Secretary of State,1,LIB,Ben Backus,0
 Cass,Provisional,Secretary of State,1,LIB,Ben Backus,0
 Cass,Countywide,Secretary of State,1,REP,John A. Gale,0
 Cass,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,0
@@ -371,7 +361,6 @@ Cass,3rd Ward - 2nd Precinct,Secretary of State,1,REP,John A. Gale,107
 Cass,4th Ward - 1st Precinct,Secretary of State,1,REP,John A. Gale,83
 Cass,4th Ward - 2nd Precinct,Secretary of State,1,REP,John A. Gale,129
 Cass,NPPD,Secretary of State,1,REP,John A. Gale,0
-Cass,Absentee/Early Vote,Secretary of State,1,REP,John A. Gale,0
 Cass,Provisional,Secretary of State,1,REP,John A. Gale,0
 Cass,Countywide,State Treasurer,1,LIB,Michael Knebel,0
 Cass,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,0
@@ -405,7 +394,6 @@ Cass,3rd Ward - 2nd Precinct,State Treasurer,1,LIB,Michael Knebel,18
 Cass,4th Ward - 1st Precinct,State Treasurer,1,LIB,Michael Knebel,14
 Cass,4th Ward - 2nd Precinct,State Treasurer,1,LIB,Michael Knebel,15
 Cass,NPPD,State Treasurer,1,LIB,Michael Knebel,0
-Cass,Absentee/Early Vote,State Treasurer,1,LIB,Michael Knebel,0
 Cass,Provisional,State Treasurer,1,LIB,Michael Knebel,0
 Cass,Countywide,State Treasurer,1,DEM,Michael J. O'Hara,0
 Cass,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,0
@@ -439,7 +427,6 @@ Cass,3rd Ward - 2nd Precinct,State Treasurer,1,DEM,Michael J. O'Hara,42
 Cass,4th Ward - 1st Precinct,State Treasurer,1,DEM,Michael J. O'Hara,53
 Cass,4th Ward - 2nd Precinct,State Treasurer,1,DEM,Michael J. O'Hara,71
 Cass,NPPD,State Treasurer,1,DEM,Michael J. O'Hara,0
-Cass,Absentee/Early Vote,State Treasurer,1,DEM,Michael J. O'Hara,0
 Cass,Provisional,State Treasurer,1,DEM,Michael J. O'Hara,0
 Cass,Countywide,State Treasurer,1,REP,Don Stenberg,0
 Cass,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,0
@@ -473,7 +460,6 @@ Cass,3rd Ward - 2nd Precinct,State Treasurer,1,REP,Don Stenberg,114
 Cass,4th Ward - 1st Precinct,State Treasurer,1,REP,Don Stenberg,87
 Cass,4th Ward - 2nd Precinct,State Treasurer,1,REP,Don Stenberg,130
 Cass,NPPD,State Treasurer,1,REP,Don Stenberg,0
-Cass,Absentee/Early Vote,State Treasurer,1,REP,Don Stenberg,0
 Cass,Provisional,State Treasurer,1,REP,Don Stenberg,0
 Cass,Countywide,Attorney General,1,REP,Doug Peterson,0
 Cass,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,0
@@ -507,7 +493,6 @@ Cass,3rd Ward - 2nd Precinct,Attorney General,1,REP,Doug Peterson,105
 Cass,4th Ward - 1st Precinct,Attorney General,1,REP,Doug Peterson,75
 Cass,4th Ward - 2nd Precinct,Attorney General,1,REP,Doug Peterson,118
 Cass,NPPD,Attorney General,1,REP,Doug Peterson,0
-Cass,Absentee/Early Vote,Attorney General,1,REP,Doug Peterson,0
 Cass,Provisional,Attorney General,1,REP,Doug Peterson,0
 Cass,Countywide,Attorney General,1,DEM,Janet Stewart,0
 Cass,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,0
@@ -541,7 +526,6 @@ Cass,3rd Ward - 2nd Precinct,Attorney General,1,DEM,Janet Stewart,61
 Cass,4th Ward - 1st Precinct,Attorney General,1,DEM,Janet Stewart,79
 Cass,4th Ward - 2nd Precinct,Attorney General,1,DEM,Janet Stewart,93
 Cass,NPPD,Attorney General,1,DEM,Janet Stewart,0
-Cass,Absentee/Early Vote,Attorney General,1,DEM,Janet Stewart,0
 Cass,Provisional,Attorney General,1,DEM,Janet Stewart,0
 Cass,Countywide,Auditor,1,REP,Charlie Janssen,0
 Cass,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,0
@@ -575,7 +559,6 @@ Cass,3rd Ward - 2nd Precinct,Auditor,1,REP,Charlie Janssen,102
 Cass,4th Ward - 1st Precinct,Auditor,1,REP,Charlie Janssen,79
 Cass,4th Ward - 2nd Precinct,Auditor,1,REP,Charlie Janssen,108
 Cass,NPPD,Auditor,1,REP,Charlie Janssen,0
-Cass,Absentee/Early Vote,Auditor,1,REP,Charlie Janssen,0
 Cass,Provisional,Auditor,1,REP,Charlie Janssen,0
 Cass,Countywide,Auditor,1,DEM,Amanda McGill,0
 Cass,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,0
@@ -609,7 +592,6 @@ Cass,3rd Ward - 2nd Precinct,Auditor,1,DEM,Amanda McGill,65
 Cass,4th Ward - 1st Precinct,Auditor,1,DEM,Amanda McGill,72
 Cass,4th Ward - 2nd Precinct,Auditor,1,DEM,Amanda McGill,106
 Cass,NPPD,Auditor,1,DEM,Amanda McGill,0
-Cass,Absentee/Early Vote,Auditor,1,DEM,Amanda McGill,0
 Cass,Provisional,Auditor,1,DEM,Amanda McGill,0
 Cass,Countywide,Legislature,LD0002,NON,Bill Kintner,0
 Cass,Absentee/Early Vote,Legislature,LD0002,NON,Bill Kintner,0
@@ -643,7 +625,6 @@ Cass,3rd Ward - 2nd Precinct,Legislature,LD0002,NON,Bill Kintner,93
 Cass,4th Ward - 1st Precinct,Legislature,LD0002,NON,Bill Kintner,80
 Cass,4th Ward - 2nd Precinct,Legislature,LD0002,NON,Bill Kintner,110
 Cass,NPPD,Legislature,LD0002,NON,Bill Kintner,0
-Cass,Absentee/Early Vote,Legislature,LD0002,NON,Bill Kintner,0
 Cass,Provisional,Legislature,LD0002,NON,Bill Kintner,0
 Cass,Countywide,Legislature,LD0002,NON,Ron Nolte,0
 Cass,Absentee/Early Vote,Legislature,LD0002,NON,Ron Nolte,0
@@ -677,5 +658,4 @@ Cass,3rd Ward - 2nd Precinct,Legislature,LD0002,NON,Ron Nolte,70
 Cass,4th Ward - 1st Precinct,Legislature,LD0002,NON,Ron Nolte,63
 Cass,4th Ward - 2nd Precinct,Legislature,LD0002,NON,Ron Nolte,87
 Cass,NPPD,Legislature,LD0002,NON,Ron Nolte,0
-Cass,Absentee/Early Vote,Legislature,LD0002,NON,Ron Nolte,0
 Cass,Provisional,Legislature,LD0002,NON,Ron Nolte,0

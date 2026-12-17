@@ -5,7 +5,6 @@ Garden,Lisco,U.S. Senate,3,DEM,Dave Domina,11
 Garden,Oshkosh 1,U.S. Senate,3,DEM,Dave Domina,20
 Garden,Lost Creek,U.S. Senate,3,DEM,Dave Domina,32
 Garden,Blue Creek,U.S. Senate,3,DEM,Dave Domina,21
-Garden,Absentee/Early Vote,U.S. Senate,3,DEM,Dave Domina,0
 Garden,Provisional,U.S. Senate,3,DEM,Dave Domina,0
 Garden,Countywide,U.S. Senate,3,,Jim Jenkins,0
 Garden,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
@@ -13,7 +12,6 @@ Garden,Lisco,U.S. Senate,3,,Jim Jenkins,4
 Garden,Oshkosh 1,U.S. Senate,3,,Jim Jenkins,8
 Garden,Lost Creek,U.S. Senate,3,,Jim Jenkins,12
 Garden,Blue Creek,U.S. Senate,3,,Jim Jenkins,9
-Garden,Absentee/Early Vote,U.S. Senate,3,,Jim Jenkins,0
 Garden,Provisional,U.S. Senate,3,,Jim Jenkins,0
 Garden,Countywide,U.S. Senate,3,REP,Ben Sasse,0
 Garden,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
@@ -21,7 +19,6 @@ Garden,Lisco,U.S. Senate,3,REP,Ben Sasse,45
 Garden,Oshkosh 1,U.S. Senate,3,REP,Ben Sasse,146
 Garden,Lost Creek,U.S. Senate,3,REP,Ben Sasse,194
 Garden,Blue Creek,U.S. Senate,3,REP,Ben Sasse,123
-Garden,Absentee/Early Vote,U.S. Senate,3,REP,Ben Sasse,0
 Garden,Provisional,U.S. Senate,3,REP,Ben Sasse,0
 Garden,Countywide,U.S. Senate,3,,Todd F. Watson,0
 Garden,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
@@ -29,7 +26,6 @@ Garden,Lisco,U.S. Senate,3,,Todd F. Watson,1
 Garden,Oshkosh 1,U.S. Senate,3,,Todd F. Watson,2
 Garden,Lost Creek,U.S. Senate,3,,Todd F. Watson,3
 Garden,Blue Creek,U.S. Senate,3,,Todd F. Watson,2
-Garden,Absentee/Early Vote,U.S. Senate,3,,Todd F. Watson,0
 Garden,Provisional,U.S. Senate,3,,Todd F. Watson,0
 Garden,Countywide,U.S. House,3,REP,Adrian Smith,0
 Garden,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
@@ -37,7 +33,6 @@ Garden,Lisco,U.S. House,3,REP,Adrian Smith,48
 Garden,Oshkosh 1,U.S. House,3,REP,Adrian Smith,154
 Garden,Lost Creek,U.S. House,3,REP,Adrian Smith,207
 Garden,Blue Creek,U.S. House,3,REP,Adrian Smith,135
-Garden,Absentee/Early Vote,U.S. House,3,REP,Adrian Smith,0
 Garden,Provisional,U.S. House,3,REP,Adrian Smith,0
 Garden,Countywide,U.S. House,3,DEM,Mark Sullivan,0
 Garden,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
@@ -45,7 +40,6 @@ Garden,Lisco,U.S. House,3,DEM,Mark Sullivan,13
 Garden,Oshkosh 1,U.S. House,3,DEM,Mark Sullivan,22
 Garden,Lost Creek,U.S. House,3,DEM,Mark Sullivan,36
 Garden,Blue Creek,U.S. House,3,DEM,Mark Sullivan,19
-Garden,Absentee/Early Vote,U.S. House,3,DEM,Mark Sullivan,0
 Garden,Provisional,U.S. House,3,DEM,Mark Sullivan,0
 Garden,Countywide,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Garden,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
@@ -53,7 +47,6 @@ Garden,Lisco,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,13
 Garden,Oshkosh 1,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,31
 Garden,Lost Creek,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,45
 Garden,Blue Creek,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,23
-Garden,Absentee/Early Vote,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Garden,Provisional,Governor,3,DEM,Chuck Hassebrook and Jane Raybould,0
 Garden,Countywide,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Garden,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
@@ -61,7 +54,6 @@ Garden,Lisco,Governor,3,REP,Pete Ricketts and Mike Foley,48
 Garden,Oshkosh 1,Governor,3,REP,Pete Ricketts and Mike Foley,138
 Garden,Lost Creek,Governor,3,REP,Pete Ricketts and Mike Foley,187
 Garden,Blue Creek,Governor,3,REP,Pete Ricketts and Mike Foley,125
-Garden,Absentee/Early Vote,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Garden,Provisional,Governor,3,REP,Pete Ricketts and Mike Foley,0
 Garden,Countywide,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Garden,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
@@ -69,7 +61,6 @@ Garden,Lisco,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Garden,Oshkosh 1,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,6
 Garden,Lost Creek,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,10
 Garden,Blue Creek,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,8
-Garden,Absentee/Early Vote,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Garden,Provisional,Governor,3,LIB,Mark G. Elworth Jr. and Scott Zimmerman,0
 Garden,Countywide,Secretary of State,3,LIB,Ben Backus,0
 Garden,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
@@ -77,7 +68,6 @@ Garden,Lisco,Secretary of State,3,LIB,Ben Backus,8
 Garden,Oshkosh 1,Secretary of State,3,LIB,Ben Backus,21
 Garden,Lost Creek,Secretary of State,3,LIB,Ben Backus,39
 Garden,Blue Creek,Secretary of State,3,LIB,Ben Backus,16
-Garden,Absentee/Early Vote,Secretary of State,3,LIB,Ben Backus,0
 Garden,Provisional,Secretary of State,3,LIB,Ben Backus,0
 Garden,Countywide,Secretary of State,3,REP,John A. Gale,0
 Garden,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
@@ -85,7 +75,6 @@ Garden,Lisco,Secretary of State,3,REP,John A. Gale,52
 Garden,Oshkosh 1,Secretary of State,3,REP,John A. Gale,146
 Garden,Lost Creek,Secretary of State,3,REP,John A. Gale,192
 Garden,Blue Creek,Secretary of State,3,REP,John A. Gale,128
-Garden,Absentee/Early Vote,Secretary of State,3,REP,John A. Gale,0
 Garden,Provisional,Secretary of State,3,REP,John A. Gale,0
 Garden,Countywide,State Treasurer,3,LIB,Michael Knebel,0
 Garden,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
@@ -93,7 +82,6 @@ Garden,Lisco,State Treasurer,3,LIB,Michael Knebel,1
 Garden,Oshkosh 1,State Treasurer,3,LIB,Michael Knebel,9
 Garden,Lost Creek,State Treasurer,3,LIB,Michael Knebel,14
 Garden,Blue Creek,State Treasurer,3,LIB,Michael Knebel,7
-Garden,Absentee/Early Vote,State Treasurer,3,LIB,Michael Knebel,0
 Garden,Provisional,State Treasurer,3,LIB,Michael Knebel,0
 Garden,Countywide,State Treasurer,3,DEM,Michael J. O'Hara,0
 Garden,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
@@ -101,7 +89,6 @@ Garden,Lisco,State Treasurer,3,DEM,Michael J. O'Hara,9
 Garden,Oshkosh 1,State Treasurer,3,DEM,Michael J. O'Hara,20
 Garden,Lost Creek,State Treasurer,3,DEM,Michael J. O'Hara,31
 Garden,Blue Creek,State Treasurer,3,DEM,Michael J. O'Hara,11
-Garden,Absentee/Early Vote,State Treasurer,3,DEM,Michael J. O'Hara,0
 Garden,Provisional,State Treasurer,3,DEM,Michael J. O'Hara,0
 Garden,Countywide,State Treasurer,3,REP,Don Stenberg,0
 Garden,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
@@ -109,7 +96,6 @@ Garden,Lisco,State Treasurer,3,REP,Don Stenberg,51
 Garden,Oshkosh 1,State Treasurer,3,REP,Don Stenberg,144
 Garden,Lost Creek,State Treasurer,3,REP,Don Stenberg,189
 Garden,Blue Creek,State Treasurer,3,REP,Don Stenberg,130
-Garden,Absentee/Early Vote,State Treasurer,3,REP,Don Stenberg,0
 Garden,Provisional,State Treasurer,3,REP,Don Stenberg,0
 Garden,Countywide,Attorney General,3,REP,Doug Peterson,0
 Garden,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
@@ -117,7 +103,6 @@ Garden,Lisco,Attorney General,3,REP,Doug Peterson,50
 Garden,Oshkosh 1,Attorney General,3,REP,Doug Peterson,144
 Garden,Lost Creek,Attorney General,3,REP,Doug Peterson,187
 Garden,Blue Creek,Attorney General,3,REP,Doug Peterson,125
-Garden,Absentee/Early Vote,Attorney General,3,REP,Doug Peterson,0
 Garden,Provisional,Attorney General,3,REP,Doug Peterson,0
 Garden,Countywide,Attorney General,3,DEM,Janet Stewart,0
 Garden,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
@@ -125,7 +110,6 @@ Garden,Lisco,Attorney General,3,DEM,Janet Stewart,11
 Garden,Oshkosh 1,Attorney General,3,DEM,Janet Stewart,24
 Garden,Lost Creek,Attorney General,3,DEM,Janet Stewart,37
 Garden,Blue Creek,Attorney General,3,DEM,Janet Stewart,21
-Garden,Absentee/Early Vote,Attorney General,3,DEM,Janet Stewart,0
 Garden,Provisional,Attorney General,3,DEM,Janet Stewart,0
 Garden,Countywide,Auditor,3,REP,Charlie Janssen,0
 Garden,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
@@ -133,7 +117,6 @@ Garden,Lisco,Auditor,3,REP,Charlie Janssen,44
 Garden,Oshkosh 1,Auditor,3,REP,Charlie Janssen,137
 Garden,Lost Creek,Auditor,3,REP,Charlie Janssen,178
 Garden,Blue Creek,Auditor,3,REP,Charlie Janssen,116
-Garden,Absentee/Early Vote,Auditor,3,REP,Charlie Janssen,0
 Garden,Provisional,Auditor,3,REP,Charlie Janssen,0
 Garden,Countywide,Auditor,3,DEM,Amanda McGill,0
 Garden,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
@@ -141,5 +124,4 @@ Garden,Lisco,Auditor,3,DEM,Amanda McGill,14
 Garden,Oshkosh 1,Auditor,3,DEM,Amanda McGill,29
 Garden,Lost Creek,Auditor,3,DEM,Amanda McGill,41
 Garden,Blue Creek,Auditor,3,DEM,Amanda McGill,25
-Garden,Absentee/Early Vote,Auditor,3,DEM,Amanda McGill,0
 Garden,Provisional,Auditor,3,DEM,Amanda McGill,0

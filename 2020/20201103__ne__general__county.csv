@@ -1,0 +1,668 @@
+county,office,district,party,candidate,votes
+Douglas,U.S. Senate,,,Ben Sasse,136745
+Douglas,U.S. Senate,,,Gene Siadek,16019
+Lancaster,U.S. Senate,,,Chris Janicek,48756
+Lancaster,U.S. Senate,,,Ben Sasse,79436
+Lancaster,U.S. Senate,,,Gene Siadek,8405
+Gage,U.S. Senate,,,Chris Janicek,2240
+Gage,U.S. Senate,,,Ben Sasse,7656
+Gage,U.S. Senate,,,Gene Siadek,620
+Custer,U.S. Senate,,,Chris Janicek,531
+Custer,U.S. Senate,,,Ben Sasse,4824
+Custer,U.S. Senate,,,Gene Siadek,361
+Dodge,U.S. Senate,,,Chris Janicek,3408
+Dodge,U.S. Senate,,,Ben Sasse,11397
+Dodge,U.S. Senate,,,Gene Siadek,1074
+Saunders,U.S. Senate,,,Chris Janicek,1997
+Saunders,U.S. Senate,,,Ben Sasse,9210
+Saunders,U.S. Senate,,,Gene Siadek,768
+Madison,U.S. Senate,,,Chris Janicek,2399
+Madison,U.S. Senate,,,Ben Sasse,11552
+Madison,U.S. Senate,,,Gene Siadek,943
+Hall,U.S. Senate,,,Chris Janicek,5180
+Hall,U.S. Senate,,,Ben Sasse,16231
+Hall,U.S. Senate,,,Gene Siadek,1489
+Buffalo,U.S. Senate,,,Chris Janicek,3851
+Buffalo,U.S. Senate,,,Ben Sasse,16729
+Buffalo,U.S. Senate,,,Gene Siadek,1605
+Platte,U.S. Senate,,,Chris Janicek,2183
+Platte,U.S. Senate,,,Ben Sasse,12055
+Platte,U.S. Senate,,,Gene Siadek,725
+Otoe,U.S. Senate,,,Chris Janicek,1501
+Otoe,U.S. Senate,,,Ben Sasse,5961
+Otoe,U.S. Senate,,,Gene Siadek,455
+Knox,U.S. Senate,,,Chris Janicek,708
+Knox,U.S. Senate,,,Ben Sasse,3376
+Knox,U.S. Senate,,,Gene Siadek,288
+Cedar,U.S. Senate,,,Chris Janicek,545
+Cedar,U.S. Senate,,,Ben Sasse,3902
+Cedar,U.S. Senate,,,Gene Siadek,272
+Adams,U.S. Senate,,,Chris Janicek,2583
+Adams,U.S. Senate,,,Ben Sasse,9995
+Adams,U.S. Senate,,,Gene Siadek,897
+Lincoln,U.S. Senate,,,Chris Janicek,2626
+Lincoln,U.S. Senate,,,Ben Sasse,12679
+Lincoln,U.S. Senate,,,Gene Siadek,1113
+Seward,U.S. Senate,,,Chris Janicek,1464
+Seward,U.S. Senate,,,Ben Sasse,6718
+Seward,U.S. Senate,,,Gene Siadek,455
+York,U.S. Senate,,,Chris Janicek,1017
+York,U.S. Senate,,,Ben Sasse,5406
+York,U.S. Senate,,,Gene Siadek,379
+Dawson,U.S. Senate,,,Chris Janicek,1830
+Dawson,U.S. Senate,,,Ben Sasse,6460
+Dawson,U.S. Senate,,,Gene Siadek,479
+Richardson,U.S. Senate,,,Chris Janicek,680
+Richardson,U.S. Senate,,,Ben Sasse,3023
+Richardson,U.S. Senate,,,Gene Siadek,196
+Cass,U.S. Senate,,,Chris Janicek,2874
+Cass,U.S. Senate,,,Ben Sasse,10493
+Cass,U.S. Senate,,,Gene Siadek,886
+Scotts Bluff,U.S. Senate,,,Chris Janicek,3042
+Scotts Bluff,U.S. Senate,,,Ben Sasse,10820
+Scotts Bluff,U.S. Senate,,,Gene Siadek,953
+Saline,U.S. Senate,,,Chris Janicek,1410
+Saline,U.S. Senate,,,Ben Sasse,3675
+Saline,U.S. Senate,,,Gene Siadek,380
+Boone,U.S. Senate,,,Chris Janicek,351
+Boone,U.S. Senate,,,Ben Sasse,2402
+Boone,U.S. Senate,,,Gene Siadek,178
+Cuming,U.S. Senate,,,Chris Janicek,509
+Cuming,U.S. Senate,,,Ben Sasse,3566
+Cuming,U.S. Senate,,,Gene Siadek,198
+Butler,U.S. Senate,,,Chris Janicek,613
+Butler,U.S. Senate,,,Ben Sasse,3512
+Butler,U.S. Senate,,,Gene Siadek,198
+Antelope,U.S. Senate,,,Chris Janicek,354
+Antelope,U.S. Senate,,,Ben Sasse,2828
+Antelope,U.S. Senate,,,Gene Siadek,184
+Wayne,U.S. Senate,,,Chris Janicek,638
+Wayne,U.S. Senate,,,Ben Sasse,3000
+Wayne,U.S. Senate,,,Gene Siadek,276
+Hamilton,U.S. Senate,,,Chris Janicek,678
+Hamilton,U.S. Senate,,,Ben Sasse,4114
+Hamilton,U.S. Senate,,,Gene Siadek,374
+Washington,U.S. Senate,,,Chris Janicek,1981
+Washington,U.S. Senate,,,Ben Sasse,8808
+Washington,U.S. Senate,,,Gene Siadek,761
+Clay,U.S. Senate,,,Chris Janicek,432
+Clay,U.S. Senate,,,Ben Sasse,2660
+Clay,U.S. Senate,,,Gene Siadek,243
+Burt,U.S. Senate,,,Chris Janicek,678
+Burt,U.S. Senate,,,Ben Sasse,2639
+Burt,U.S. Senate,,,Gene Siadek,187
+Thayer,U.S. Senate,,,Chris Janicek,372
+Thayer,U.S. Senate,,,Ben Sasse,2356
+Thayer,U.S. Senate,,,Gene Siadek,123
+Jefferson,U.S. Senate,,,Chris Janicek,664
+Jefferson,U.S. Senate,,,Ben Sasse,2764
+Jefferson,U.S. Senate,,,Gene Siadek,191
+Fillmore,U.S. Senate,,,Chris Janicek,435
+Fillmore,U.S. Senate,,,Ben Sasse,2418
+Fillmore,U.S. Senate,,,Gene Siadek,156
+Dixon,U.S. Senate,,,Chris Janicek,501
+Dixon,U.S. Senate,,,Ben Sasse,2206
+Dixon,U.S. Senate,,,Gene Siadek,206
+Holt,U.S. Senate,,,Chris Janicek,603
+Holt,U.S. Senate,,,Ben Sasse,4165
+Holt,U.S. Senate,,,Gene Siadek,373
+Phelps,U.S. Senate,,,Chris Janicek,488
+Phelps,U.S. Senate,,,Ben Sasse,3896
+Phelps,U.S. Senate,,,Gene Siadek,324
+Furnas,U.S. Senate,,,Chris Janicek,277
+Furnas,U.S. Senate,,,Ben Sasse,2079
+Furnas,U.S. Senate,,,Gene Siadek,161
+Cheyenne,U.S. Senate,,,Chris Janicek,718
+Cheyenne,U.S. Senate,,,Ben Sasse,3505
+Cheyenne,U.S. Senate,,,Gene Siadek,323
+Pierce,U.S. Senate,,,Chris Janicek,353
+Pierce,U.S. Senate,,,Ben Sasse,3261
+Pierce,U.S. Senate,,,Gene Siadek,204
+Polk,U.S. Senate,,,Chris Janicek,355
+Polk,U.S. Senate,,,Ben Sasse,2276
+Polk,U.S. Senate,,,Gene Siadek,131
+Nuckolls,U.S. Senate,,,Chris Janicek,255
+Nuckolls,U.S. Senate,,,Ben Sasse,1856
+Nuckolls,U.S. Senate,,,Gene Siadek,107
+Colfax,U.S. Senate,,,Chris Janicek,747
+Colfax,U.S. Senate,,,Ben Sasse,2652
+Colfax,U.S. Senate,,,Gene Siadek,156
+Nemaha,U.S. Senate,,,Chris Janicek,524
+Nemaha,U.S. Senate,,,Ben Sasse,2511
+Nemaha,U.S. Senate,,,Gene Siadek,206
+Webster,U.S. Senate,,,Chris Janicek,230
+Webster,U.S. Senate,,,Ben Sasse,1443
+Webster,U.S. Senate,,,Gene Siadek,89
+Merrick,U.S. Senate,,,Chris Janicek,511
+Merrick,U.S. Senate,,,Ben Sasse,3242
+Merrick,U.S. Senate,,,Gene Siadek,267
+Valley,U.S. Senate,,,Chris Janicek,280
+Valley,U.S. Senate,,,Ben Sasse,1821
+Valley,U.S. Senate,,,Gene Siadek,122
+Red Willow,U.S. Senate,,,Chris Janicek,574
+Red Willow,U.S. Senate,,,Ben Sasse,4290
+Red Willow,U.S. Senate,,,Gene Siadek,340
+Howard,U.S. Senate,,,Chris Janicek,446
+Howard,U.S. Senate,,,Ben Sasse,2660
+Howard,U.S. Senate,,,Gene Siadek,207
+Franklin,U.S. Senate,,,Chris Janicek,190
+Franklin,U.S. Senate,,,Ben Sasse,1398
+Franklin,U.S. Senate,,,Gene Siadek,71
+Harlan,U.S. Senate,,,Chris Janicek,208
+Harlan,U.S. Senate,,,Ben Sasse,1529
+Harlan,U.S. Senate,,,Gene Siadek,105
+Kearney,U.S. Senate,,,Chris Janicek,412
+Kearney,U.S. Senate,,,Ben Sasse,2790
+Kearney,U.S. Senate,,,Gene Siadek,220
+Stanton,U.S. Senate,,,Chris Janicek,374
+Stanton,U.S. Senate,,,Ben Sasse,2304
+Stanton,U.S. Senate,,,Gene Siadek,242
+Pawnee,U.S. Senate,,,Chris Janicek,217
+Pawnee,U.S. Senate,,,Ben Sasse,1072
+Pawnee,U.S. Senate,,,Gene Siadek,65
+Thurston,U.S. Senate,,,Chris Janicek,885
+Thurston,U.S. Senate,,,Ben Sasse,1218
+Thurston,U.S. Senate,,,Gene Siadek,74
+Sherman,U.S. Senate,,,Chris Janicek,247
+Sherman,U.S. Senate,,,Ben Sasse,1233
+Sherman,U.S. Senate,,,Gene Siadek,128
+Johnson,U.S. Senate,,,Chris Janicek,417
+Johnson,U.S. Senate,,,Ben Sasse,1576
+Johnson,U.S. Senate,,,Gene Siadek,125
+Nance,U.S. Senate,,,Chris Janicek,242
+Nance,U.S. Senate,,,Ben Sasse,1353
+Nance,U.S. Senate,,,Gene Siadek,90
+Sarpy,U.S. Senate,,,Chris Janicek,23500
+Sarpy,U.S. Senate,,,Ben Sasse,57763
+Sarpy,U.S. Senate,,,Gene Siadek,5826
+Frontier,U.S. Senate,,,Chris Janicek,129
+Frontier,U.S. Senate,,,Ben Sasse,1183
+Frontier,U.S. Senate,,,Gene Siadek,73
+Sheridan,U.S. Senate,,,Chris Janicek,290
+Sheridan,U.S. Senate,,,Ben Sasse,2042
+Sheridan,U.S. Senate,,,Gene Siadek,209
+Greeley,U.S. Senate,,,Chris Janicek,166
+Greeley,U.S. Senate,,,Ben Sasse,938
+Greeley,U.S. Senate,,,Gene Siadek,56
+Boyd,U.S. Senate,,,Chris Janicek,89
+Boyd,U.S. Senate,,,Ben Sasse,883
+Boyd,U.S. Senate,,,Gene Siadek,75
+Morrill,U.S. Senate,,,Chris Janicek,325
+Morrill,U.S. Senate,,,Ben Sasse,1870
+Morrill,U.S. Senate,,,Gene Siadek,221
+Box Butte,U.S. Senate,,,Chris Janicek,822
+Box Butte,U.S. Senate,,,Ben Sasse,3840
+Box Butte,U.S. Senate,,,Gene Siadek,326
+Cherry,U.S. Senate,,,Chris Janicek,283
+Cherry,U.S. Senate,,,Ben Sasse,2365
+Cherry,U.S. Senate,,,Gene Siadek,274
+Hitchcock,U.S. Senate,,,Chris Janicek,144
+Hitchcock,U.S. Senate,,,Ben Sasse,1179
+Hitchcock,U.S. Senate,,,Gene Siadek,109
+Keith,U.S. Senate,,,Chris Janicek,553
+Keith,U.S. Senate,,,Ben Sasse,3355
+Keith,U.S. Senate,,,Gene Siadek,254
+Dawes,U.S. Senate,,,Chris Janicek,785
+Dawes,U.S. Senate,,,Ben Sasse,2883
+Dawes,U.S. Senate,,,Gene Siadek,250
+Dakota,U.S. Senate,,,Chris Janicek,2235
+Dakota,U.S. Senate,,,Ben Sasse,3951
+Dakota,U.S. Senate,,,Gene Siadek,240
+Kimball,U.S. Senate,,,Chris Janicek,244
+Kimball,U.S. Senate,,,Ben Sasse,1458
+Kimball,U.S. Senate,,,Gene Siadek,112
+Chase,U.S. Senate,,,Chris Janicek,173
+Chase,U.S. Senate,,,Ben Sasse,1666
+Chase,U.S. Senate,,,Gene Siadek,79
+Gosper,U.S. Senate,,,Chris Janicek,111
+Gosper,U.S. Senate,,,Ben Sasse,900
+Gosper,U.S. Senate,,,Gene Siadek,59
+Perkins,U.S. Senate,,,Chris Janicek,138
+Perkins,U.S. Senate,,,Ben Sasse,1270
+Perkins,U.S. Senate,,,Gene Siadek,69
+Brown,U.S. Senate,,,Chris Janicek,125
+Brown,U.S. Senate,,,Ben Sasse,1387
+Brown,U.S. Senate,,,Gene Siadek,93
+Dundy,U.S. Senate,,,Chris Janicek,77
+Dundy,U.S. Senate,,,Ben Sasse,835
+Dundy,U.S. Senate,,,Gene Siadek,48
+Garden,U.S. Senate,,,Chris Janicek,127
+Garden,U.S. Senate,,,Ben Sasse,938
+Garden,U.S. Senate,,,Gene Siadek,74
+Deuel,U.S. Senate,,,Chris Janicek,104
+Deuel,U.S. Senate,,,Ben Sasse,837
+Deuel,U.S. Senate,,,Gene Siadek,62
+Hayes,U.S. Senate,,,Chris Janicek,30
+Hayes,U.S. Senate,,,Ben Sasse,457
+Hayes,U.S. Senate,,,Gene Siadek,23
+Sioux,U.S. Senate,,,Chris Janicek,52
+Sioux,U.S. Senate,,,Ben Sasse,597
+Sioux,U.S. Senate,,,Gene Siadek,47
+Rock,U.S. Senate,,,Chris Janicek,43
+Rock,U.S. Senate,,,Ben Sasse,699
+Rock,U.S. Senate,,,Gene Siadek,48
+Keya Paha,U.S. Senate,,,Chris Janicek,41
+Keya Paha,U.S. Senate,,,Ben Sasse,427
+Keya Paha,U.S. Senate,,,Gene Siadek,34
+Garfield,U.S. Senate,,,Chris Janicek,91
+Garfield,U.S. Senate,,,Ben Sasse,868
+Garfield,U.S. Senate,,,Gene Siadek,50
+Wheeler,U.S. Senate,,,Chris Janicek,49
+Wheeler,U.S. Senate,,,Ben Sasse,387
+Wheeler,U.S. Senate,,,Gene Siadek,36
+Banner,U.S. Senate,,,Chris Janicek,39
+Banner,U.S. Senate,,,Ben Sasse,335
+Banner,U.S. Senate,,,Gene Siadek,21
+Blaine,U.S. Senate,,,Chris Janicek,35
+Blaine,U.S. Senate,,,Ben Sasse,222
+Blaine,U.S. Senate,,,Gene Siadek,34
+Logan,U.S. Senate,,,Chris Janicek,36
+Logan,U.S. Senate,,,Ben Sasse,369
+Logan,U.S. Senate,,,Gene Siadek,22
+Loup,U.S. Senate,,,Chris Janicek,28
+Loup,U.S. Senate,,,Ben Sasse,370
+Loup,U.S. Senate,,,Gene Siadek,21
+Thomas,U.S. Senate,,,Chris Janicek,40
+Thomas,U.S. Senate,,,Ben Sasse,329
+Thomas,U.S. Senate,,,Gene Siadek,21
+McPherson,U.S. Senate,,,Chris Janicek,12
+McPherson,U.S. Senate,,,Ben Sasse,260
+McPherson,U.S. Senate,,,Gene Siadek,19
+Arthur,U.S. Senate,,,Chris Janicek,21
+Arthur,U.S. Senate,,,Ben Sasse,228
+Arthur,U.S. Senate,,,Gene Siadek,21
+Grant,U.S. Senate,,,Chris Janicek,14
+Grant,U.S. Senate,,,Ben Sasse,321
+Grant,U.S. Senate,,,Gene Siadek,25
+Hooker,U.S. Senate,,,Chris Janicek,48
+Hooker,U.S. Senate,,,Ben Sasse,349
+Hooker,U.S. Senate,,,Gene Siadek,17
+Otoe,State House,01,,Janet Palmtag,2916
+Otoe,State House,01,,Julie Slama,3850
+Richardson,State House,01,,Janet Palmtag,1084
+Richardson,State House,01,,Julie Slama,2892
+Nemaha,State House,01,,Janet Palmtag,662
+Nemaha,State House,01,,Julie Slama,2723
+Pawnee,State House,01,,Janet Palmtag,371
+Pawnee,State House,01,,Julie Slama,1009
+Johnson,State House,01,,Janet Palmtag,594
+Johnson,State House,01,,Julie Slama,1559
+Sarpy,State House,03,,Rick Holdcroft,9036
+Sarpy,State House,03,,Carol Blood,9196
+Douglas,State House,05,,Mike McDonnell,6947
+Douglas,State House,05,,Gilbert Ayala,4053
+Douglas,State House,07,,Tony Vargas,7386
+Douglas,State House,07,,Jorge Sotolongo,2098
+Douglas,State House,09,,Marque Snow,7170
+Douglas,State House,09,,John Cavanaugh,8461
+Douglas,State House,11,,Terrell McKinney,6359
+Douglas,State House,11,,Fred Conley,3601
+Douglas,State House,13,,Justin T. Wayne,11771
+Dodge,State House,15,,David Rogers,6223
+Dodge,State House,15,,Lynne M. Walz,9186
+Wayne,State House,17,,Joni Albrecht,2746
+Wayne,State House,17,,Sheryl Lindau,1242
+Thurston,State House,17,,Joni Albrecht,1409
+Thurston,State House,17,,Sheryl Lindau,736
+Dakota,State House,17,,Joni Albrecht,4155
+Dakota,State House,17,,Sheryl Lindau,1929
+Madison,State House,19,,Mike Flood,14451
+Stanton,State House,19,,Mike Flood,1068
+Lancaster,State House,21,,Mike Hilgers,10157
+Lancaster,State House,21,,Brodey Weber,8325
+Saunders,State House,23,,Bruce Bostelman,6600
+Saunders,State House,23,,Helen Raikes,4827
+Butler,State House,23,,Bruce Bostelman,3103
+Butler,State House,23,,Helen Raikes,1091
+Colfax,State House,23,,Bruce Bostelman,1634
+Colfax,State House,23,,Helen Raikes,987
+Lancaster,State House,25,,Suzanne Geist,16443
+Lancaster,State House,25,,Stephany Pleasant,8207
+Lancaster,State House,27,,Anna Wishart,10173
+Lancaster,State House,27,,Brenda Bickford,5612
+Lancaster,State House,29,,Eliot Bostar,11167
+Lancaster,State House,29,,Jacob Campbell,9869
+Douglas,State House,31,,Tim Royers,9608
+Douglas,State House,31,,Rich Pahls,10727
+Hall,State House,33,,Steve Halloran,2263
+Adams,State House,33,,Steve Halloran,10630
+Hall,State House,35,,Dan Quick,5777
+Hall,State House,35,,Raymond M. Aguilar,6683
+Buffalo,State House,37,,John S. Lowe Sr.,12903
+Buffalo,State House,37,,Mercadies Damratowski,4134
+Douglas,State House,39,,Lou Ann Linehan,15367
+Douglas,State House,39,,Allison Heimes,12087
+Boone,State House,41,,Tom Briese,2824
+Antelope,State House,41,,Tom Briese,2603
+Pierce,State House,41,,Tom Briese,2988
+Valley,State House,41,,Tom Briese,1737
+Howard,State House,41,,Tom Briese,2543
+Sherman,State House,41,,Tom Briese,1172
+Greeley,State House,41,,Tom Briese,864
+Garfield,State House,41,,Tom Briese,755
+Wheeler,State House,41,,Tom Briese,369
+Sheridan,State House,43,,Tom Brewer,1626
+Sheridan,State House,43,,Tanya Storer,1012
+Box Butte,State House,43,,Tom Brewer,1947
+Box Butte,State House,43,,Tanya Storer,1893
+Cherry,State House,43,,Tom Brewer,2100
+Cherry,State House,43,,Tanya Storer,1119
+Dawes,State House,43,,Tom Brewer,1897
+Dawes,State House,43,,Tanya Storer,2033
+Brown,State House,43,,Tom Brewer,991
+Brown,State House,43,,Tanya Storer,642
+Keya Paha,State House,43,,Tom Brewer,374
+Keya Paha,State House,43,,Tanya Storer,126
+Blaine,State House,43,,Tom Brewer,234
+Blaine,State House,43,,Tanya Storer,79
+Logan,State House,43,,Tom Brewer,304
+Logan,State House,43,,Tanya Storer,132
+Loup,State House,43,,Tom Brewer,297
+Loup,State House,43,,Tanya Storer,116
+Thomas,State House,43,,Tom Brewer,315
+Thomas,State House,43,,Tanya Storer,101
+McPherson,State House,43,,Tom Brewer,176
+McPherson,State House,43,,Tanya Storer,121
+Grant,State House,43,,Tom Brewer,217
+Grant,State House,43,,Tanya Storer,172
+Hooker,State House,43,,Tom Brewer,210
+Hooker,State House,43,,Tanya Storer,214
+Sarpy,State House,45,,Susan Hester,7919
+Sarpy,State House,45,,Rita Sanders,9224
+Cheyenne,State House,47,,Steve Erdman,3947
+Morrill,State House,47,,Steve Erdman,1994
+Box Butte,State House,47,,Steve Erdman,949
+Keith,State House,47,,Steve Erdman,3539
+Kimball,State House,47,,Steve Erdman,1547
+Garden,State House,47,,Steve Erdman,964
+Deuel,State House,47,,Steve Erdman,850
+Sioux,State House,47,,Steve Erdman,601
+Banner,State House,47,,Steve Erdman,339
+Arthur,State House,47,,Steve Erdman,234
+Sarpy,State House,49,,Jen Day,12524
+Sarpy,State House,49,,Andrew LaGrone,12258
+Lancaster,U.S. House,1,,Dennis B. Grace,4195
+Lancaster,U.S. House,1,,Jeff Fortenberry,75474
+Lancaster,U.S. House,1,,Kate Bolz,76220
+Dodge,U.S. House,1,,Dennis B. Grace,508
+Dodge,U.S. House,1,,Jeff Fortenberry,11551
+Dodge,U.S. House,1,,Kate Bolz,4577
+Saunders,U.S. House,1,,Dennis B. Grace,372
+Saunders,U.S. House,1,,Jeff Fortenberry,9262
+Saunders,U.S. House,1,,Kate Bolz,2950
+Madison,U.S. House,1,,Dennis B. Grace,423
+Madison,U.S. House,1,,Jeff Fortenberry,12104
+Madison,U.S. House,1,,Kate Bolz,3073
+Platte,U.S. House,1,,Dennis B. Grace,344
+Platte,U.S. House,1,,Jeff Fortenberry,12267
+Platte,U.S. House,1,,Kate Bolz,2813
+Otoe,U.S. House,1,,Dennis B. Grace,195
+Otoe,U.S. House,1,,Jeff Fortenberry,5744
+Otoe,U.S. House,1,,Kate Bolz,2287
+Seward,U.S. House,1,,Dennis B. Grace,249
+Seward,U.S. House,1,,Jeff Fortenberry,6627
+Seward,U.S. House,1,,Kate Bolz,2218
+Cass,U.S. House,1,,Dennis B. Grace,473
+Cass,U.S. House,1,,Jeff Fortenberry,10350
+Cass,U.S. House,1,,Kate Bolz,4145
+Cuming,U.S. House,1,,Dennis B. Grace,88
+Cuming,U.S. House,1,,Jeff Fortenberry,3606
+Cuming,U.S. House,1,,Kate Bolz,706
+Butler,U.S. House,1,,Dennis B. Grace,88
+Butler,U.S. House,1,,Jeff Fortenberry,3585
+Butler,U.S. House,1,,Kate Bolz,781
+Washington,U.S. House,1,,Dennis B. Grace,347
+Washington,U.S. House,1,,Jeff Fortenberry,8869
+Washington,U.S. House,1,,Kate Bolz,3029
+Burt,U.S. House,1,,Dennis B. Grace,105
+Burt,U.S. House,1,,Jeff Fortenberry,2657
+Burt,U.S. House,1,,Kate Bolz,893
+Dixon,U.S. House,1,,Dennis B. Grace,4
+Dixon,U.S. House,1,,Jeff Fortenberry,83
+Dixon,U.S. House,1,,Kate Bolz,31
+Polk,U.S. House,1,,Dennis B. Grace,62
+Polk,U.S. House,1,,Jeff Fortenberry,2295
+Polk,U.S. House,1,,Kate Bolz,493
+Colfax,U.S. House,1,,Dennis B. Grace,80
+Colfax,U.S. House,1,,Jeff Fortenberry,2720
+Colfax,U.S. House,1,,Kate Bolz,856
+Stanton,U.S. House,1,,Dennis B. Grace,83
+Stanton,U.S. House,1,,Jeff Fortenberry,2525
+Stanton,U.S. House,1,,Kate Bolz,490
+Thurston,U.S. House,1,,Dennis B. Grace,45
+Thurston,U.S. House,1,,Jeff Fortenberry,1254
+Thurston,U.S. House,1,,Kate Bolz,953
+Sarpy,U.S. House,1,,Dennis B. Grace,1277
+Sarpy,U.S. House,1,,Jeff Fortenberry,18033
+Sarpy,U.S. House,1,,Kate Bolz,13107
+Douglas,U.S. House,2,,Kara Eastman,133827
+Douglas,U.S. House,2,,Donald Bacon,132230
+Douglas,U.S. House,2,,Tyler Schaeffer,8252
+Sarpy,U.S. House,2,,Kara Eastman,21879
+Sarpy,U.S. House,2,,Donald Bacon,38841
+Sarpy,U.S. House,2,,Tyler Schaeffer,1933
+Gage,U.S. House,3,,Adrian Smith,7737
+Gage,U.S. House,3,,Dustin C. Hobbs,480
+Gage,U.S. House,3,,Mark Elworth Jr.,2529
+Custer,U.S. House,3,,Adrian Smith,5101
+Custer,U.S. House,3,,Dustin C. Hobbs,199
+Custer,U.S. House,3,,Mark Elworth Jr.,584
+Hall,U.S. House,3,,Adrian Smith,16729
+Hall,U.S. House,3,,Dustin C. Hobbs,1015
+Hall,U.S. House,3,,Mark Elworth Jr.,5985
+Buffalo,U.S. House,3,,Adrian Smith,17477
+Buffalo,U.S. House,3,,Dustin C. Hobbs,999
+Buffalo,U.S. House,3,,Mark Elworth Jr.,4673
+Knox,U.S. House,3,,Adrian Smith,3662
+Knox,U.S. House,3,,Dustin C. Hobbs,146
+Knox,U.S. House,3,,Mark Elworth Jr.,699
+Cedar,U.S. House,3,,Adrian Smith,4083
+Cedar,U.S. House,3,,Dustin C. Hobbs,135
+Cedar,U.S. House,3,,Mark Elworth Jr.,583
+Adams,U.S. House,3,,Adrian Smith,10450
+Adams,U.S. House,3,,Dustin C. Hobbs,605
+Adams,U.S. House,3,,Mark Elworth Jr.,3126
+Lincoln,U.S. House,3,,Adrian Smith,13231
+Lincoln,U.S. House,3,,Dustin C. Hobbs,651
+Lincoln,U.S. House,3,,Mark Elworth Jr.,3009
+York,U.S. House,3,,Adrian Smith,5584
+York,U.S. House,3,,Dustin C. Hobbs,249
+York,U.S. House,3,,Mark Elworth Jr.,1124
+Dawson,U.S. House,3,,Adrian Smith,6783
+Dawson,U.S. House,3,,Dustin C. Hobbs,281
+Dawson,U.S. House,3,,Mark Elworth Jr.,1946
+Richardson,U.S. House,3,,Adrian Smith,3007
+Richardson,U.S. House,3,,Dustin C. Hobbs,130
+Richardson,U.S. House,3,,Mark Elworth Jr.,791
+Scotts Bluff,U.S. House,3,,Adrian Smith,10796
+Scotts Bluff,U.S. House,3,,Dustin C. Hobbs,858
+Scotts Bluff,U.S. House,3,,Mark Elworth Jr.,3564
+Saline,U.S. House,3,,Adrian Smith,3759
+Saline,U.S. House,3,,Dustin C. Hobbs,261
+Saline,U.S. House,3,,Mark Elworth Jr.,1563
+Boone,U.S. House,3,,Adrian Smith,2622
+Boone,U.S. House,3,,Dustin C. Hobbs,98
+Boone,U.S. House,3,,Mark Elworth Jr.,354
+Antelope,U.S. House,3,,Adrian Smith,2990
+Antelope,U.S. House,3,,Dustin C. Hobbs,102
+Antelope,U.S. House,3,,Mark Elworth Jr.,358
+Wayne,U.S. House,3,,Adrian Smith,3133
+Wayne,U.S. House,3,,Dustin C. Hobbs,144
+Wayne,U.S. House,3,,Mark Elworth Jr.,794
+Hamilton,U.S. House,3,,Adrian Smith,4347
+Hamilton,U.S. House,3,,Dustin C. Hobbs,241
+Hamilton,U.S. House,3,,Mark Elworth Jr.,802
+Clay,U.S. House,3,,Adrian Smith,2879
+Clay,U.S. House,3,,Dustin C. Hobbs,131
+Clay,U.S. House,3,,Mark Elworth Jr.,480
+Thayer,U.S. House,3,,Adrian Smith,2398
+Thayer,U.S. House,3,,Dustin C. Hobbs,78
+Thayer,U.S. House,3,,Mark Elworth Jr.,423
+Jefferson,U.S. House,3,,Adrian Smith,2811
+Jefferson,U.S. House,3,,Dustin C. Hobbs,156
+Jefferson,U.S. House,3,,Mark Elworth Jr.,702
+Fillmore,U.S. House,3,,Adrian Smith,2460
+Fillmore,U.S. House,3,,Dustin C. Hobbs,106
+Fillmore,U.S. House,3,,Mark Elworth Jr.,497
+Dixon,U.S. House,3,,Adrian Smith,2215
+Dixon,U.S. House,3,,Dustin C. Hobbs,101
+Dixon,U.S. House,3,,Mark Elworth Jr.,537
+Holt,U.S. House,3,,Adrian Smith,4706
+Holt,U.S. House,3,,Dustin C. Hobbs,193
+Holt,U.S. House,3,,Mark Elworth Jr.,503
+Phelps,U.S. House,3,,Adrian Smith,4251
+Phelps,U.S. House,3,,Dustin C. Hobbs,159
+Phelps,U.S. House,3,,Mark Elworth Jr.,551
+Furnas,U.S. House,3,,Adrian Smith,2199
+Furnas,U.S. House,3,,Dustin C. Hobbs,81
+Furnas,U.S. House,3,,Mark Elworth Jr.,293
+Cheyenne,U.S. House,3,,Adrian Smith,3839
+Cheyenne,U.S. House,3,,Dustin C. Hobbs,182
+Cheyenne,U.S. House,3,,Mark Elworth Jr.,689
+Pierce,U.S. House,3,,Adrian Smith,3402
+Pierce,U.S. House,3,,Dustin C. Hobbs,113
+Pierce,U.S. House,3,,Mark Elworth Jr.,366
+Nuckolls,U.S. House,3,,Adrian Smith,1911
+Nuckolls,U.S. House,3,,Dustin C. Hobbs,56
+Nuckolls,U.S. House,3,,Mark Elworth Jr.,283
+Nemaha,U.S. House,3,,Adrian Smith,2527
+Nemaha,U.S. House,3,,Dustin C. Hobbs,129
+Nemaha,U.S. House,3,,Mark Elworth Jr.,644
+Webster,U.S. House,3,,Adrian Smith,1532
+Webster,U.S. House,3,,Dustin C. Hobbs,51
+Webster,U.S. House,3,,Mark Elworth Jr.,245
+Merrick,U.S. House,3,,Adrian Smith,3411
+Merrick,U.S. House,3,,Dustin C. Hobbs,172
+Merrick,U.S. House,3,,Mark Elworth Jr.,578
+Valley,U.S. House,3,,Adrian Smith,1953
+Valley,U.S. House,3,,Dustin C. Hobbs,51
+Valley,U.S. House,3,,Mark Elworth Jr.,297
+Red Willow,U.S. House,3,,Adrian Smith,4570
+Red Willow,U.S. House,3,,Dustin C. Hobbs,148
+Red Willow,U.S. House,3,,Mark Elworth Jr.,663
+Howard,U.S. House,3,,Adrian Smith,2764
+Howard,U.S. House,3,,Dustin C. Hobbs,154
+Howard,U.S. House,3,,Mark Elworth Jr.,500
+Franklin,U.S. House,3,,Adrian Smith,1457
+Franklin,U.S. House,3,,Dustin C. Hobbs,38
+Franklin,U.S. House,3,,Mark Elworth Jr.,208
+Harlan,U.S. House,3,,Adrian Smith,1642
+Harlan,U.S. House,3,,Dustin C. Hobbs,34
+Harlan,U.S. House,3,,Mark Elworth Jr.,217
+Kearney,U.S. House,3,,Adrian Smith,2927
+Kearney,U.S. House,3,,Dustin C. Hobbs,136
+Kearney,U.S. House,3,,Mark Elworth Jr.,481
+Pawnee,U.S. House,3,,Adrian Smith,1094
+Pawnee,U.S. House,3,,Dustin C. Hobbs,40
+Pawnee,U.S. House,3,,Mark Elworth Jr.,238
+Sherman,U.S. House,3,,Adrian Smith,1334
+Sherman,U.S. House,3,,Dustin C. Hobbs,52
+Sherman,U.S. House,3,,Mark Elworth Jr.,265
+Johnson,U.S. House,3,,Adrian Smith,1624
+Johnson,U.S. House,3,,Dustin C. Hobbs,75
+Johnson,U.S. House,3,,Mark Elworth Jr.,446
+Nance,U.S. House,3,,Adrian Smith,1397
+Nance,U.S. House,3,,Dustin C. Hobbs,60
+Nance,U.S. House,3,,Mark Elworth Jr.,282
+Frontier,U.S. House,3,,Adrian Smith,1248
+Frontier,U.S. House,3,,Dustin C. Hobbs,25
+Frontier,U.S. House,3,,Mark Elworth Jr.,142
+Sheridan,U.S. House,3,,Adrian Smith,2219
+Sheridan,U.S. House,3,,Dustin C. Hobbs,108
+Sheridan,U.S. House,3,,Mark Elworth Jr.,280
+Greeley,U.S. House,3,,Adrian Smith,997
+Greeley,U.S. House,3,,Dustin C. Hobbs,29
+Greeley,U.S. House,3,,Mark Elworth Jr.,176
+Boyd,U.S. House,3,,Adrian Smith,966
+Boyd,U.S. House,3,,Dustin C. Hobbs,40
+Boyd,U.S. House,3,,Mark Elworth Jr.,89
+Morrill,U.S. House,3,,Adrian Smith,2072
+Morrill,U.S. House,3,,Dustin C. Hobbs,129
+Morrill,U.S. House,3,,Mark Elworth Jr.,302
+Box Butte,U.S. House,3,,Adrian Smith,3964
+Box Butte,U.S. House,3,,Dustin C. Hobbs,247
+Box Butte,U.S. House,3,,Mark Elworth Jr.,894
+Cherry,U.S. House,3,,Adrian Smith,2673
+Cherry,U.S. House,3,,Dustin C. Hobbs,135
+Cherry,U.S. House,3,,Mark Elworth Jr.,277
+Hitchcock,U.S. House,3,,Adrian Smith,1250
+Hitchcock,U.S. House,3,,Dustin C. Hobbs,53
+Hitchcock,U.S. House,3,,Mark Elworth Jr.,141
+Keith,U.S. House,3,,Adrian Smith,3557
+Keith,U.S. House,3,,Dustin C. Hobbs,140
+Keith,U.S. House,3,,Mark Elworth Jr.,598
+Dawes,U.S. House,3,,Adrian Smith,2975
+Dawes,U.S. House,3,,Dustin C. Hobbs,164
+Dawes,U.S. House,3,,Mark Elworth Jr.,892
+Dakota,U.S. House,3,,Adrian Smith,3872
+Dakota,U.S. House,3,,Dustin C. Hobbs,232
+Dakota,U.S. House,3,,Mark Elworth Jr.,2385
+Kimball,U.S. House,3,,Adrian Smith,1562
+Kimball,U.S. House,3,,Dustin C. Hobbs,77
+Kimball,U.S. House,3,,Mark Elworth Jr.,207
+Chase,U.S. House,3,,Adrian Smith,1780
+Chase,U.S. House,3,,Dustin C. Hobbs,35
+Chase,U.S. House,3,,Mark Elworth Jr.,154
+Gosper,U.S. House,3,,Adrian Smith,963
+Gosper,U.S. House,3,,Dustin C. Hobbs,21
+Gosper,U.S. House,3,,Mark Elworth Jr.,124
+Perkins,U.S. House,3,,Adrian Smith,1344
+Perkins,U.S. House,3,,Dustin C. Hobbs,40
+Perkins,U.S. House,3,,Mark Elworth Jr.,140
+Brown,U.S. House,3,,Adrian Smith,1461
+Brown,U.S. House,3,,Dustin C. Hobbs,49
+Brown,U.S. House,3,,Mark Elworth Jr.,129
+Dundy,U.S. House,3,,Adrian Smith,893
+Dundy,U.S. House,3,,Dustin C. Hobbs,20
+Dundy,U.S. House,3,,Mark Elworth Jr.,73
+Garden,U.S. House,3,,Adrian Smith,982
+Garden,U.S. House,3,,Dustin C. Hobbs,44
+Garden,U.S. House,3,,Mark Elworth Jr.,136
+Deuel,U.S. House,3,,Adrian Smith,872
+Deuel,U.S. House,3,,Dustin C. Hobbs,37
+Deuel,U.S. House,3,,Mark Elworth Jr.,105
+Hayes,U.S. House,3,,Adrian Smith,493
+Hayes,U.S. House,3,,Dustin C. Hobbs,11
+Hayes,U.S. House,3,,Mark Elworth Jr.,21
+Sioux,U.S. House,3,,Adrian Smith,638
+Sioux,U.S. House,3,,Dustin C. Hobbs,20
+Sioux,U.S. House,3,,Mark Elworth Jr.,60
+Rock,U.S. House,3,,Adrian Smith,747
+Rock,U.S. House,3,,Dustin C. Hobbs,18
+Rock,U.S. House,3,,Mark Elworth Jr.,53
+Keya Paha,U.S. House,3,,Adrian Smith,464
+Keya Paha,U.S. House,3,,Dustin C. Hobbs,12
+Keya Paha,U.S. House,3,,Mark Elworth Jr.,34
+Garfield,U.S. House,3,,Adrian Smith,929
+Garfield,U.S. House,3,,Dustin C. Hobbs,24
+Garfield,U.S. House,3,,Mark Elworth Jr.,89
+Wheeler,U.S. House,3,,Adrian Smith,432
+Wheeler,U.S. House,3,,Dustin C. Hobbs,12
+Wheeler,U.S. House,3,,Mark Elworth Jr.,43
+Banner,U.S. House,3,,Adrian Smith,342
+Banner,U.S. House,3,,Dustin C. Hobbs,16
+Banner,U.S. House,3,,Mark Elworth Jr.,45
+Blaine,U.S. House,3,,Adrian Smith,265
+Blaine,U.S. House,3,,Dustin C. Hobbs,17
+Blaine,U.S. House,3,,Mark Elworth Jr.,23
+Logan,U.S. House,3,,Adrian Smith,395
+Logan,U.S. House,3,,Dustin C. Hobbs,13
+Logan,U.S. House,3,,Mark Elworth Jr.,30
+Loup,U.S. House,3,,Adrian Smith,383
+Loup,U.S. House,3,,Dustin C. Hobbs,12
+Loup,U.S. House,3,,Mark Elworth Jr.,45
+Thomas,U.S. House,3,,Adrian Smith,360
+Thomas,U.S. House,3,,Dustin C. Hobbs,12
+Thomas,U.S. House,3,,Mark Elworth Jr.,41
+McPherson,U.S. House,3,,Adrian Smith,271
+McPherson,U.S. House,3,,Dustin C. Hobbs,9
+McPherson,U.S. House,3,,Mark Elworth Jr.,19
+Arthur,U.S. House,3,,Adrian Smith,261
+Arthur,U.S. House,3,,Dustin C. Hobbs,8
+Arthur,U.S. House,3,,Mark Elworth Jr.,14
+Grant,U.S. House,3,,Adrian Smith,360
+Grant,U.S. House,3,,Dustin C. Hobbs,10
+Grant,U.S. House,3,,Mark Elworth Jr.,14
+Hooker,U.S. House,3,,Adrian Smith,373
+Hooker,U.S. House,3,,Dustin C. Hobbs,14
+Hooker,U.S. House,3,,Mark Elworth Jr.,43
